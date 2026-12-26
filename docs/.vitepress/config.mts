@@ -4,15 +4,34 @@ export default defineConfig({
   base: '/pert3/',
   lang: 'zh-CN',
   title: 'PETS-3 语法考点',
-  description: 'PETS-3 英语语法考点精讲：从句专题、互动测验与高频词库',
+  description: 'PETS-3 英语语法考点精讲：从句、时态、语态、虚拟语气、非谓语动词专题',
   lastUpdated: true,
   cleanUrls: false,
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: '定语从句', link: '/lessons/attributive-clause.html' },
-      { text: '宾语从句', link: '/lessons/object-clause.html' },
-      { text: '状语从句', link: '/lessons/adverbial-clause.html' }
+      {
+        text: '从句专题',
+        items: [
+          { text: '定语从句', link: '/lessons/attributive-clause.html' },
+          { text: '宾语从句', link: '/lessons/object-clause.html' },
+          { text: '状语从句', link: '/lessons/adverbial-clause.html' }
+        ]
+      },
+      {
+        text: '时态与语态',
+        items: [
+          { text: '十二时态', link: '/lessons/tenses.html' },
+          { text: '被动语态', link: '/lessons/passive-voice.html' }
+        ]
+      },
+      {
+        text: '语气与非谓语',
+        items: [
+          { text: '虚拟语气', link: '/lessons/subjunctive.html' },
+          { text: '非谓语动词', link: '/lessons/non-finite.html' }
+        ]
+      }
     ],
     sidebar: [
       {
@@ -21,6 +40,20 @@ export default defineConfig({
           { text: '定语从句', link: '/lessons/attributive-clause.html' },
           { text: '宾语从句', link: '/lessons/object-clause.html' },
           { text: '状语从句', link: '/lessons/adverbial-clause.html' }
+        ]
+      },
+      {
+        text: '时态与语态',
+        items: [
+          { text: '十二时态', link: '/lessons/tenses.html' },
+          { text: '被动语态', link: '/lessons/passive-voice.html' }
+        ]
+      },
+      {
+        text: '语气与非谓语',
+        items: [
+          { text: '虚拟语气', link: '/lessons/subjunctive.html' },
+          { text: '非谓语动词', link: '/lessons/non-finite.html' }
         ]
       }
     ],

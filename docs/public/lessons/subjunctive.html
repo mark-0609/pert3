@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PETS-3 虚拟语气考点全解 · if 条件句 / 混合与含蓄 / wish 系列 / 建议命令 / 精练</title>
+<meta name="description" content="覆盖 PETS-3 虚拟语气全部考点：if 条件句三类、混合与含蓄条件、wish/would rather/if only/as if、建议命令要求类 (should) do、It is time、lest/in case、倒装、情态动词 + have done、易错对照与 20 题精练。">
+<style>
+:root{
+  --bg:#f4f5f9; --card:#fff; --ink:#18203a; --ink2:#46506a; --muted:#7a8499;
+  --line:#e2e7f0; --line2:#eef1f6;
+  --brand:#4a3aa8; --brand-d:#2c2470; --brand-l:#efedfb; --brand-b:#d9d5f4;
+  --accent:#c05a1e; --accent-l:#fdf1e7; --accent-b:#f0d0b8;
+  --ok:#1c6b3c; --ok-l:#e8f4ec; --bad:#b02a2a; --bad-l:#fbeaea; --gold:#946310; --gold-l:#fbf3dd;
+  --serif:Georgia,"Times New Roman","Songti SC","SimSun",serif;
+  --sans:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,"Segoe UI",sans-serif;
+  --sh:0 1px 2px rgba(24,32,58,.04),0 10px 28px -18px rgba(24,32,58,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased}
+::selection{background:var(--brand);color:#fff}
+.en{font-family:var(--serif)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,rgba(0,0,0,.30),rgba(0,0,0,0) 58%),radial-gradient(circle at 88% 8%,rgba(255,255,255,.18),transparent 46%),var(--brand)}
+.hero::after{content:"";position:absolute;left:-120px;bottom:-180px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 65%)}
+.hero-in{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:56px 26px 50px;display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.16em;font-weight:700;color:#e6e2ff;text-transform:uppercase}
+.kicker::before{content:"";width:26px;height:2px;background:#ffc27a}
+.hero h1{font-family:var(--serif);font-size:clamp(40px,5.2vw,64px);line-height:1.12;margin:16px 0 0;font-weight:700;letter-spacing:.01em}
+.hero h1 em{font-style:italic;color:#ffd28f;font-weight:600}
+.lede{margin:18px 0 0;font-size:16px;color:rgba(255,255,255,.86);max-width:540px;line-height:1.85}
+.stats{display:flex;margin-top:28px;border-top:1px solid rgba(255,255,255,.22);padding-top:18px;max-width:520px}
+.stat{flex:1}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:#fff}
+.stat span{display:block;font-size:12px;color:rgba(255,255,255,.72);letter-spacing:.06em;margin-top:3px}
+.hcard{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:18px;padding:22px 24px;backdrop-filter:blur(6px)}
+.hcard .lab{font-size:11.5px;letter-spacing:.2em;color:#e6e2ff;font-weight:700}
+.hcard .f{font-family:var(--serif);font-size:20px;line-height:1.55;margin:10px 0 6px}
+.hcard .f b{color:#ffd28f;font-weight:700;border-bottom:1px dashed rgba(255,210,143,.7);padding-bottom:1px}
+.hcard .f small{display:block;font-size:13.5px;color:rgba(255,255,255,.78);margin-top:5px;line-height:1.65;font-family:var(--sans)}
+.hcard .note{font-size:12.5px;color:rgba(255,255,255,.78);line-height:1.7;border-top:1px dashed rgba(255,255,255,.25);margin:12px 0 0;padding-top:10px}
+.toc{position:sticky;top:0;z-index:50;background:rgba(244,245,249,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.toc-in{max-width:1120px;margin:0 auto;padding:9px 20px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.toc-in::-webkit-scrollbar{display:none}
+.toc a{flex:none;font-size:13px;color:var(--ink2);text-decoration:none;padding:5px 11px;border-radius:99px;white-space:nowrap;transition:.18s}
+.toc a:hover{background:var(--brand-l);color:var(--brand)}
+.toc a.on{background:var(--brand);color:#fff;font-weight:600}
+main{max-width:1120px;margin:0 auto;padding:10px 26px 80px}
+section{scroll-margin-top:60px}
+.sh{display:flex;align-items:baseline;gap:14px;margin:58px 0 6px}
+.sh .n{font-family:var(--serif);font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--accent)}
+.sh h2{font-family:var(--serif);font-size:30px;line-height:1.3;margin:0}
+.sub{color:var(--muted);font-size:14.5px;margin:0 0 22px;max-width:820px}
+.ovs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ov{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px 16px;box-shadow:var(--sh);transition:transform .2s,border-color .2s}
+.ov:hover{transform:translateY(-3px);border-color:var(--brand)}
+.ov .no{font-family:var(--serif);font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.12em}
+.ov h3{font-size:17.5px;margin:4px 0;line-height:1.4}
+.ov p{font-size:13.5px;color:var(--ink2);margin:0;line-height:1.7}
+.ov .go{display:block;margin-top:8px;font-size:12px;color:var(--brand);font-weight:600}
+.pt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px 24px;margin-bottom:16px;box-shadow:var(--sh)}
+.pt h3{display:flex;align-items:center;gap:10px;font-size:19px;line-height:1.45;margin:0 0 8px}
+.pt h3 .idx{flex:none;width:28px;height:28px;border-radius:9px;background:var(--brand);color:#fff;font-family:var(--serif);font-size:13.5px;display:grid;place-items:center;font-weight:700}
+.pt h4{font-size:15px;margin:16px 0 4px;color:var(--brand)}
+.pt p{margin:6px 0}
+.lead{color:var(--ink2);font-size:15px}
+ul.rules{margin:6px 0 4px;padding-left:0;list-style:none}
+ul.rules li{position:relative;padding-left:18px;margin-bottom:4px;font-size:15px}
+ul.rules li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+ul.rules li b{color:var(--brand);font-weight:700}
+.ex{margin:10px 0 0;padding:11px 15px;background:linear-gradient(90deg,var(--brand-l),rgba(255,255,255,0));border-left:3px solid var(--brand);border-radius:0 10px 10px 0}
+.ex .e{font-family:var(--serif);font-size:16.5px;line-height:1.62;margin:0 0 1px}
+.ex .e b{color:var(--brand);font-weight:700;background:linear-gradient(transparent 62%,var(--brand-b) 0);padding:0 1px}
+.ex .c{font-size:13.5px;color:var(--muted);margin:0;line-height:1.6}
+.warn,.tip{margin-top:12px;padding:10px 14px;border-radius:10px;font-size:14px;line-height:1.75}
+.warn{background:var(--accent-l);border:1px dashed var(--accent-b);color:#7a3a18}
+.tip{background:var(--gold-l);color:#5f4410}
+.warn .tag,.tip .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;padding:1px 8px;border-radius:5px;margin-right:7px;vertical-align:1.5px}
+.warn .tag{background:var(--accent)}
+.tip .tag{background:var(--gold)}
+.warn .e,.tip .e{font-family:var(--serif);font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 4px}
+.chip{font-family:var(--serif);font-size:14px;padding:2px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);color:var(--ink2);line-height:1.65}
+.chip.hot{background:var(--brand-l);border-color:var(--brand-b);color:var(--brand-d);font-weight:700}
+.lab{font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:700;margin:10px 0 2px}
+.tw{overflow-x:auto;margin:10px 0 4px;border:1px solid var(--line);border-radius:12px}
+table.t{width:100%;border-collapse:collapse;font-size:14px;min-width:560px;background:var(--card)}
+table.t th{background:var(--brand);color:#fff;text-align:left;padding:9px 14px;font-size:13px;font-weight:600;letter-spacing:.04em;white-space:nowrap}
+table.t td{padding:9px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+table.t tr:last-child td{border-bottom:none}
+table.t tbody tr:nth-child(even) td{background:#fafbfe}
+table.t td:first-child{font-weight:700;color:var(--brand-d);white-space:nowrap}
+table.t td .e{font-family:var(--serif);font-size:14px}
+table.t td b{color:var(--brand);font-weight:700}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.trap{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 17px 13px;box-shadow:var(--sh)}
+.trap .t{font-size:13px;color:var(--muted);margin:0 0 7px;line-height:1.6}
+.trap .t b{color:var(--accent);font-family:var(--serif);margin-right:6px}
+.trap .x,.trap .v{font-family:var(--serif);font-size:14.5px;margin:0;line-height:1.65}
+.trap .x{color:var(--bad);margin-bottom:3px}
+.trap .v{color:var(--ok)}
+.trap .x::before{content:"✗";font-family:var(--sans);font-weight:700;margin-right:7px}
+.trap .v::before{content:"✓";font-family:var(--sans);font-weight:700;margin-right:7px}
+.trap .x span{text-decoration:line-through;text-decoration-color:rgba(176,42,42,.55)}
+.trap .v span{font-weight:700}
+.qb{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--brand);color:#fff;border-radius:14px;padding:13px 20px;margin-bottom:16px}
+.qb .sc{font-size:13px;color:rgba(255,255,255,.82)}
+.qb .sc b{font-family:var(--serif);font-size:23px;color:#fff;margin:0 2px}
+.qb .grow{flex:1}
+.qb button{background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:12.5px;padding:5px 14px;border-radius:99px;cursor:pointer;font-family:inherit}
+.qb button:hover{background:rgba(255,255,255,.14)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px 22px 18px;margin-bottom:12px;box-shadow:var(--sh)}
+.qh{display:flex;gap:11px;align-items:flex-start;margin-bottom:10px}
+.qn{flex:none;font-family:var(--serif);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:6px;padding:1px 8px;margin-top:4px}
+.qt{font-family:var(--serif);font-size:17px;line-height:1.6;margin:0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{display:flex;align-items:center;gap:8px;text-align:left;font-family:var(--serif);font-size:15.5px;background:#fbfcfe;border:1px solid var(--line);border-radius:10px;padding:8px 13px;cursor:pointer;color:var(--ink);line-height:1.5;transition:.15s}
+.opt:hover{border-color:var(--brand);background:var(--brand-l)}
+.opt b{color:var(--muted);font-size:13px;font-family:var(--sans)}
+.opt.correct{background:var(--ok-l);border-color:var(--ok);color:#17572f;font-weight:700}
+.opt.correct b{color:var(--ok)}
+.opt.wrong{background:var(--bad-l);border-color:var(--bad);color:#8a2323}
+.opt.wrong b{color:var(--bad)}
+.opt:disabled{cursor:default}
+.exp{display:none;margin-top:11px;padding:10px 14px;background:var(--gold-l);border-radius:10px;font-size:14px;color:#5a4212;line-height:1.75}
+.q.done .exp{display:block}
+.exp b{color:var(--brand-d)}
+footer{background:#171c30;color:#a9b1c8;padding:36px 26px 40px}
+.fin{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-end}
+.fin b{display:block;font-family:var(--serif);font-size:19px;color:#fff;margin-bottom:5px}
+.fin p{margin:0;font-size:13px;line-height:1.8;max-width:600px}
+.fmeta{font-size:12px;letter-spacing:.1em;color:#6f7891;text-align:right;line-height:2}
+.totop{position:fixed;right:22px;bottom:22px;width:40px;height:40px;border-radius:50%;background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:16px;box-shadow:0 10px 22px -10px rgba(20,24,50,.7);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--accent)}
+@media (max-width:980px){
+  .hero-in{grid-template-columns:1fr;gap:30px;padding:44px 22px 40px}
+  .ovs{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  main{padding:6px 16px 64px}
+  .hero-in{padding:36px 18px 34px}
+  .ovs,.tg,.opts{grid-template-columns:1fr}
+  .pt{padding:18px 16px 20px}
+  .sh{margin-top:46px}
+  .sh h2{font-size:24px}
+  .qt{font-size:15.5px}
+  .q{padding:15px 15px 16px}
+  .fin{flex-direction:column;align-items:flex-start}
+  .fmeta{text-align:left}
+}
+@media print{
+  .toc,.totop,.qb{display:none}
+  body{background:#fff}
+  .exp{display:block}
+  .pt,.trap,.q,.ov{break-inside:avoid}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <div class="kicker">PETS-3 · 全国公共英语等级考试三级 · 语法专项</div>
+      <h1>虚拟语气<br><em>考点全解</em></h1>
+      <p class="lede">虚拟语气用“过去的形式”表达与事实相反的假设、难以实现的愿望和委婉的建议。本页按「条件句 → 混合与含蓄 → 愿望与比较 → 建议命令 → 特殊句型 → 情态动词 + have done」的顺序，覆盖 PETS-3 全部考点与高频陷阱。</p>
+      <div class="stats">
+        <div class="stat"><b>14</b><span>考点卡片</span></div>
+        <div class="stat"><b>100+</b><span>配套例句</span></div>
+        <div class="stat"><b>20</b><span>题当堂精练</span></div>
+      </div>
+    </div>
+    <div class="hcard">
+      <div class="lab">CORE PATTERN · 核心公式</div>
+      <p class="f">If + <b>had done</b>, … <b>would have done</b>.<small>与过去事实相反：从句用过去完成时，主句用 would / could / might / should + have done</small></p>
+      <p class="f" style="font-size:16px">If + <b>did / were</b>, … <b>would do</b>.<small>与现在或将来事实相反：从句用一般过去时（be 一律用 were），主句用 would / could / might / should + 动词原形</small></p>
+      <p class="note">判断口诀：先看“真假”（与事实相反才用虚拟），再看“时间”（现在 / 过去 / 将来），最后套公式。</p>
+    </div>
+  </div>
+</header>
+
+<nav class="toc"><div class="toc-in">
+  <a href="#map">考点地图</a>
+  <a href="#s-if">if 条件句</a>
+  <a href="#s-mix">混合与含蓄</a>
+  <a href="#s-wish">wish 系列</a>
+  <a href="#s-sug">建议命令要求</a>
+  <a href="#s-other">time / lest / 祝愿</a>
+  <a href="#s-modal">情态 + have done</a>
+  <a href="#s-quick">速查表</a>
+  <a href="#s-trap">易错对照</a>
+  <a href="#s-quiz">精练 20 题</a>
+</div></nav>
+
+<main>
+
+<section id="map">
+  <div class="sh"><span class="n">OVERVIEW</span><h2>考点地图：虚拟语气考什么</h2></div>
+  <p class="sub">PETS-3 对虚拟语气的考查集中在“形式选择”与“真假判断”两件事上。先建立全局框架，再逐块突破。</p>
+  <div class="ovs">
+    <a class="ov" href="#s-if"><span class="no">01</span><h3>if 条件句三类</h3><p>与现在、过去、将来事实相反的基本形式；省略 if 的倒装与 unless。</p><span class="go">进入考点 →</span></a>
+    <a class="ov" href="#s-mix"><span class="no">02</span><h3>混合与含蓄条件</h3><p>主从句时间不一致的错综时间条件句；没有 if 却暗含条件的结构。</p><span class="go">进入考点 →</span></a>
+    <a class="ov" href="#s-wish"><span class="no">03</span><h3>wish 系列</h3><p>wish、would rather、if only、as if / as though 后的虚拟形式。</p><span class="go">进入考点 →</span></a>
+    <a class="ov" href="#s-sug"><span class="no">04</span><h3>建议、命令、要求</h3><p>(should) + 动词原形：宾语、主语、表语、同位语从句四类。</p><span class="go">进入考点 →</span></a>
+    <a class="ov" href="#s-other"><span class="no">05</span><h3>It is time 与其他</h3><p>It is (high) time、lest / in case、目的状语、祝愿与让步虚拟。</p><span class="go">进入考点 →</span></a>
+    <a class="ov" href="#s-modal"><span class="no">06</span><h3>情态动词 + have done</h3><p>本应该、本能够、本不必、本想做：责备、遗憾与未实现的计划。</p><span class="go">进入考点 →</span></a>
+    <a class="ov" href="#s-modal"><span class="no">07</span><h3>特殊结构与固定表达</h3><p>What if、Suppose、If need be、but that、as it were 等。</p><span class="go">进入考点 →</span></a>
+    <a class="ov" href="#s-quick"><span class="no">08</span><h3>速查表与易错对照</h3><p>16 条公式速查，12 组高频错误一页看完。</p><span class="go">进入考点 →</span></a>
+  </div>
+  <div class="pt" style="margin-top:16px">
+    <h3><span class="idx">★</span>三步判断法：虚拟语气题怎么做</h3>
+    <ul class="rules">
+      <li><b>第一步 判真假：</b>看句子表达的是真实情况，还是与事实相反的假设、愿望或建议。真实条件用陈述语气（主将从现），与事实相反才用虚拟。</li>
+      <li><b>第二步 定时间：</b>分别判断从句和主句对应的时间——现在（did / were）、过去（had done）、将来（did / were to do / should do）。混合条件要分别判断。</li>
+      <li><b>第三步 套形式：</b>主句用 would / could / might / should + do（或 have done）；建议命令要求类用 (should) + 动词原形；wish、would rather 等按各自表格选择。</li>
+    </ul>
+    <div class="tip"><span class="tag">口诀</span>真假先分清，时间各自定；主句 would 加原形，过去完成 have done。</div>
+  </div>
+</section>
+
+<section id="s-if">
+  <div class="sh"><span class="n">SECTION 01</span><h2>if 条件句的三类虚拟</h2></div>
+  <p class="sub">if 引导的非真实条件句是虚拟语气的核心。判断“与什么时间的事实相反”，直接套用下表；省略 if 时用倒装。</p>
+
+  <article class="pt" id="p01">
+    <h3><span class="idx">01</span>三种基本形式：现在 / 过去 / 将来</h3>
+    <div class="tw"><table class="t">
+      <thead><tr><th>时间</th><th>if 从句</th><th>主句</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td>与现在相反</td><td>did / were</td><td>would / could / might / should + do</td><td class="e">If I <b>were</b> you, I <b>would accept</b> his offer.</td></tr>
+        <tr><td>与过去相反</td><td>had done</td><td>would / could / might / should + have done</td><td class="e">If I <b>had seen</b> you yesterday, I <b>would have said</b> hello to you.</td></tr>
+        <tr><td>与将来相反</td><td>did / were；were to do；should do</td><td>would / could / might / should + do</td><td class="e">If it <b>rained</b> tomorrow, the sports meeting <b>would be</b> put off.</td></tr>
+      </tbody>
+    </table></div>
+    <h4>与现在事实相反</h4>
+    <div class="ex"><p class="e">If I <b>were</b> you, I <b>would accept</b> his offer.</p><p class="c">如果我是你，我会接受他的提议。（我并不是你）</p></div>
+    <div class="ex"><p class="e">If he <b>had</b> enough money, he <b>would buy</b> a car.</p><p class="c">他要是有足够的钱，就会买辆车。（实际没有）</p></div>
+    <div class="ex"><p class="e">If it <b>were not</b> for the Internet, our life <b>would be</b> quite different.</p><p class="c">要不是互联网，我们的生活会很不一样。</p></div>
+    <h4>与过去事实相反</h4>
+    <div class="ex"><p class="e">If I <b>had seen</b> you yesterday, I <b>would have said</b> hello to you.</p><p class="c">昨天要是看见你，我就跟你打招呼了。（实际没看见）</p></div>
+    <div class="ex"><p class="e">If you <b>had listened</b> to the doctor, you <b>wouldn't have got</b> worse.</p><p class="c">你要是听了医生的话，病情就不会加重。</p></div>
+    <div class="ex"><p class="e">If it <b>hadn't been</b> for your help, I <b>couldn't have finished</b> the work on time.</p><p class="c">要不是你的帮助，我不可能按时完成工作。</p></div>
+    <h4>与将来事实相反（可能性很小或纯属假设）</h4>
+    <div class="ex"><p class="e">If it <b>rained</b> tomorrow, the sports meeting <b>would be</b> put off.</p><p class="c">万一明天下雨，运动会就会推迟。</p></div>
+    <div class="ex"><p class="e">If he <b>were to come</b> tomorrow, I <b>would tell</b> him the news.</p><p class="c">他要是明天来，我就告诉他这个消息。</p></div>
+    <div class="ex"><p class="e">If you <b>should fail</b> this time, you <b>could try</b> again.</p><p class="c">万一这次失败，你可以再试一次。</p></div>
+    <ul class="rules">
+      <li><b>be 动词：</b>无论主语是第几人称，虚拟条件句中一律用 <b>were</b>，不用 was。</li>
+      <li><b>主句情态动词：</b>would 会 / 愿意，could 能够，might 可能，should 应该；否定直接在情态动词后加 not（wouldn't / couldn't）。</li>
+      <li><b>将来虚拟的三种从句形式：</b>一般过去时 did / were；were to do；should do，三者都可表示“可能性极小”。</li>
+    </ul>
+    <div class="warn"><span class="tag">易错</span>① if 从句中不能用 would 表虚拟：<span class="e">✗ If he would come tomorrow…</span>；② 主句不能用 were / had done 代替 would do / would have done；③ <span class="e">If you would like to…</span>（委婉请求）、<span class="e">If you will…</span>（意愿）属于陈述语气，不是虚拟。</div>
+    <div class="tip"><span class="tag">辨析</span>真实条件句：<span class="e">If it rains tomorrow, we will stay at home.</span>（可能真下，主将从现）　虚拟条件句：<span class="e">If it rained tomorrow, we would stay at home.</span>（可能性很小，用虚拟）</div>
+  </article>
+
+  <article class="pt" id="p02">
+    <h3><span class="idx">02</span>省略 if 的倒装与 unless</h3>
+    <p class="lead">当 if 从句中有 were、had（助动词）、should 时，可以省略 if，把这三个词提到主语前面，构成部分倒装。</p>
+    <div class="ex"><p class="e"><b>Were I</b> in your position, I would think it over.</p><p class="c">= If I were in your position, …　如果我处在你的位置，我会仔细考虑。</p></div>
+    <div class="ex"><p class="e"><b>Had he taken</b> my advice, he wouldn't have failed the exam.</p><p class="c">= If he had taken my advice, …　他要是听了我的劝告，就不会考试不及格。</p></div>
+    <div class="ex"><p class="e"><b>Should it rain</b> tomorrow, we would stay at home.</p><p class="c">= If it should rain tomorrow, …　万一明天下雨，我们就待在家里。</p></div>
+    <div class="ex"><p class="e"><b>Were it not</b> for the sun, nothing could live on the earth.</p><p class="c">= If it were not for the sun, …　要不是太阳，地球上就没有生命。</p></div>
+    <div class="ex"><p class="e"><b>Had it not been</b> for the traffic jam, we would have arrived earlier.</p><p class="c">= If it had not been for the traffic jam, …　要不是堵车，我们早就到了。</p></div>
+    <ul class="rules">
+      <li><b>倒装方式：</b>Were / Had / Should + 主语 + 其他成分；只限这三个词，实义动词不能提前。</li>
+      <li><b>否定位置：</b>not 留在原位，不能提到主语前。</li>
+      <li><b>unless：</b>unless = if … not，在虚拟条件句中同样用虚拟形式。</li>
+    </ul>
+    <div class="ex"><p class="e">Unless you <b>were</b> careful, you <b>would make</b> mistakes.</p><p class="c">除非你小心，否则就会出错。（= If you were not careful, …）</p></div>
+    <div class="warn"><span class="tag">易错</span><span class="e">✗ Had not it been for…</span> → <span class="e">✓ Had it not been for…</span>；<span class="e">✗ Weren't it for…</span> → <span class="e">✓ Were it not for…</span>。not 必须放在主语之后。</div>
+    <div class="tip"><span class="tag">提示</span>“Were it not for …”与“Had it not been for …”是写作高分句型，分别对应现在与过去：<span class="e">Were it not for your help, I would fail.</span> / <span class="e">Had it not been for your help, I would have failed.</span></div>
+  </article>
+</section>
+
+<section id="s-mix">
+  <div class="sh"><span class="n">SECTION 02</span><h2>混合虚拟与含蓄条件</h2></div>
+  <p class="sub">考试最常设陷阱的两类：主从句时间不一致，以及句中根本没有 if 从句。</p>
+
+  <article class="pt" id="p03">
+    <h3><span class="idx">03</span>错综时间条件句（混合虚拟）</h3>
+    <p class="lead">当 if 从句与主句所指的时间不一致时，不能套用同一套形式，而要“各看各的时间状语”。</p>
+    <div class="ex"><p class="e">If you <b>had followed</b> my advice, you <b>wouldn't be</b> in trouble now.</p><p class="c">你要是当初听了我的劝告，现在就不会有麻烦了。（从句过去，主句现在）</p></div>
+    <div class="ex"><p class="e">If I <b>were</b> you, I <b>would have apologized</b> to her yesterday.</p><p class="c">如果我是你，昨天就向她道歉了。（从句现在，主句过去）</p></div>
+    <div class="ex"><p class="e">If he <b>had worked</b> harder at school, he <b>would be</b> a manager now.</p><p class="c">要是他当年在学校更用功，现在就是经理了。（从句过去，主句现在）</p></div>
+    <div class="ex"><p class="e">If she <b>were</b> more careful, she <b>wouldn't have made</b> such a mistake yesterday.</p><p class="c">她要是更细心些，昨天就不会犯这样的错误。（从句现在，主句过去）</p></div>
+    <ul class="rules">
+      <li><b>判断依据：</b>从句或主句中出现 <b>now / today / at present</b>，该分句按现在处理；出现 <b>yesterday / last night / at that time</b>，该分句按过去处理。</li>
+      <li><b>常见组合：</b>从句 had done + 主句 would do（过去→现在）；从句 did / were + 主句 would have done（现在→过去）。</li>
+    </ul>
+    <div class="tip"><span class="tag">方法</span>先圈出每个分句的时间状语，再分别套公式；不要因为从句是 had done 就把主句也写成 would have done。</div>
+  </article>
+
+  <article class="pt" id="p04">
+    <h3><span class="idx">04</span>含蓄条件句：没有 if 的虚拟</h3>
+    <p class="lead">条件不通过 if 从句表达，而藏在介词短语、连词或上下文里，但主句仍用虚拟形式。</p>
+    <div class="ex"><p class="e"><b>Without</b> your help, I <b>would have failed</b> the exam.</p><p class="c">要不是你的帮助，我考试就失败了。（= If it had not been for your help, …）</p></div>
+    <div class="ex"><p class="e"><b>But for</b> the heavy rain, we <b>would have arrived</b> earlier.</p><p class="c">要不是那场大雨，我们早就到了。</p></div>
+    <div class="ex"><p class="e">I was ill that day; <b>otherwise</b> I <b>would have attended</b> the meeting.</p><p class="c">我那天病了，否则我就参加会议了。</p></div>
+    <div class="ex"><p class="e">He <b>would have come</b> to the party, <b>but</b> he was too busy.</p><p class="c">他本来会来参加聚会的，但他太忙了。</p></div>
+    <div class="ex"><p class="e"><b>A wise man</b> wouldn't do such a thing.</p><p class="c">聪明人是不会做这种事的。（名词短语暗含条件：如果他是聪明人）</p></div>
+    <div class="ex"><p class="e"><b>Given</b> more time, we <b>could have done</b> it better.</p><p class="c">要是多给些时间，我们本可以做得更好。（分词短语暗含条件）</p></div>
+    <div class="ex"><p class="e"><b>But that</b> you helped me, I <b>would have failed</b>.</p><p class="c">要不是你帮我，我就失败了。（but that + 陈述句）</p></div>
+    <ul class="rules">
+      <li><b>without / but for：</b>“要不是……”，后接名词、代词或动名词。</li>
+      <li><b>otherwise / or / or else：</b>“否则”，前面通常是陈述事实，后面用虚拟主句。</li>
+      <li><b>but：</b>连接转折分句，but 之后是真实情况，之前用虚拟主句。</li>
+      <li><b>其他：</b>名词短语、分词短语、不定式短语、上下文都可暗含条件；but that 后接陈述句。</li>
+    </ul>
+    <div class="warn"><span class="tag">易错</span>含蓄条件句没有 if 从句，但主句仍须用虚拟形式；时间判断看语境：<span class="e">Without air, no living thing could live.</span>（现在） / <span class="e">Without your help, I would have failed.</span>（过去）。</div>
+    <div class="tip"><span class="tag">提示</span>but for = without（要不是）；but that + 从句 = if it had not been for the fact that…；写作中“But for your help, I would have failed.”是经典高分句。</div>
+  </article>
+</section>
+
+<section id="s-wish">
+  <div class="sh"><span class="n">SECTION 03</span><h2>wish 系列：愿望、宁愿与比拟</h2></div>
+  <p class="sub">wish、if only、would rather、as if / as though 后面的从句都表示“与事实不符”，时间判断方法与 if 条件句从句一致：现在用 did / were，过去用 had done，将来用 would / could + do。</p>
+
+  <article class="pt" id="p05">
+    <h3><span class="idx">05</span>wish / if only 后的虚拟</h3>
+    <div class="tw"><table class="t">
+      <thead><tr><th>时间</th><th>从句形式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td>与现在相反</td><td>did / were</td><td class="e">I wish I <b>knew</b> his address.</td></tr>
+        <tr><td>与过去相反</td><td>had done</td><td class="e">I wish I <b>had gone</b> to the party last night.</td></tr>
+        <tr><td>与将来相反</td><td>would / could + do</td><td class="e">I wish it <b>would</b> stop raining.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="ex"><p class="e">I wish I <b>knew</b> his address.</p><p class="c">我真希望知道他的地址。（实际不知道）</p></div>
+    <div class="ex"><p class="e">I wish I <b>were</b> ten years younger.</p><p class="c">我真希望自己年轻十岁。</p></div>
+    <div class="ex"><p class="e">I wish I <b>had gone</b> to the party last night.</p><p class="c">我真希望昨晚去参加聚会了。（实际没去）</p></div>
+    <div class="ex"><p class="e">I wish it <b>would</b> stop raining.</p><p class="c">真希望雨能停。（对将来或现状的不满）</p></div>
+    <div class="ex"><p class="e">I <b>wish</b> you <b>wouldn't</b> interrupt me while I'm speaking.</p><p class="c">我希望你说话时别打断我。</p></div>
+    <div class="ex"><p class="e"><b>If only</b> I <b>had</b> more time!</p><p class="c">要是我有更多时间就好了！（与现在相反）</p></div>
+    <div class="ex"><p class="e"><b>If only</b> he <b>had listened</b> to me!</p><p class="c">他要是听我的就好了！（与过去相反）</p></div>
+    <div class="ex"><p class="e"><b>If only</b> she <b>would</b> come to see me!</p><p class="c">要是她能来看我就好了！（与将来相反）</p></div>
+    <ul class="rules">
+      <li><b>wish + 从句：</b>与现在事实相反用 did / were；与过去事实相反用 had done；对将来或现状不满用 would / could + do。</li>
+      <li><b>wish + 双宾语：</b><span class="e">I wish you good luck.</span> 表祝愿，不用虚拟。</li>
+      <li><b>if only：</b>意为“要是……就好了”，用法与 wish 相同，常用于感叹句，与 wish 一样按时间选形式。</li>
+    </ul>
+    <div class="warn"><span class="tag">易错</span>wish 从句中不用 would have done 表示过去；<span class="e">✗ I wish I would have gone.</span> → <span class="e">✓ I wish I had gone.</span>；wish 后表将来只能用 would / could + do，不能用 will。</div>
+  </article>
+
+  <article class="pt" id="p06">
+    <h3><span class="idx">06</span>would rather 与 would sooner</h3>
+    <p class="lead">would rather / would sooner / would just as soon 表示“宁愿”，后接从句时用虚拟语气；后接动词原形时不涉及虚拟。</p>
+    <div class="ex"><p class="e">I would rather you <b>didn't tell</b> him the truth.</p><p class="c">我宁愿你不告诉他真相。（现在或将来）</p></div>
+    <div class="ex"><p class="e">I would rather you <b>had told</b> me earlier.</p><p class="c">我宁愿你早点告诉我。（过去）</p></div>
+    <div class="ex"><p class="e">I would rather <b>stay</b> at home than go out.</p><p class="c">我宁愿待在家里也不愿出去。（接动词原形，非虚拟）</p></div>
+    <div class="ex"><p class="e">I would rather <b>have gone</b> with them.</p><p class="c">我宁愿当时跟他们一起去了。（与过去相反）</p></div>
+    <ul class="rules">
+      <li><b>would rather + 从句：</b>现在或将来用 did / were；过去用 had done。</li>
+      <li><b>would rather do than do：</b>宁愿做……而不愿做……，接动词原形。</li>
+      <li><b>would rather have done：</b>宁愿当时做了（实际没做），表对过去的遗憾。</li>
+    </ul>
+    <div class="tip"><span class="tag">对比</span>would rather do sth. 与 would rather sb. did sth. 一字之差：前者主语自己“宁愿做”，后者“宁愿别人做”，后者才用虚拟。</div>
+  </article>
+
+  <article class="pt" id="p07">
+    <h3><span class="idx">07</span>as if / as though 后的虚拟</h3>
+    <div class="ex"><p class="e">He speaks English <b>as if</b> he <b>were</b> an American.</p><p class="c">他说英语好像他是美国人似的。（与现在相反）</p></div>
+    <div class="ex"><p class="e">She talks <b>as though</b> she <b>had known</b> him for years.</p><p class="c">她谈起他来好像认识他多年了。（与过去相反）</p></div>
+    <div class="ex"><p class="e">He acted <b>as if</b> nothing <b>had happened</b>.</p><p class="c">他表现得好像什么都没发生过。</p></div>
+    <div class="ex"><p class="e">It looks <b>as if</b> it <b>is going to</b> rain.</p><p class="c">看起来好像要下雨了。（事实可能性大，用陈述语气）</p></div>
+    <ul class="rules">
+      <li><b>与现在相反：</b>用 did / were；<b>与过去相反：</b>用 had done。</li>
+      <li><b>真实情况：</b>如果所说情况是事实或很可能发生，则用陈述语气。</li>
+      <li><b>as if to do：</b><span class="e">He opened his mouth as if to say something.</span>（好像要说什么，非虚拟从句）</li>
+    </ul>
+    <div class="warn"><span class="tag">易错</span>as if 从句中 be 动词同样用 were；不能因为主语是 he 而写成 was。</div>
+  </article>
+</section>
+
+<section id="s-sug">
+  <div class="sh"><span class="n">SECTION 04</span><h2>建议、命令、要求类：(should) + 动词原形</h2></div>
+  <p class="sub">这是 PETS-3 考查频率最高的虚拟语气形式之一，核心特征是“should 可省略，动词永远用原形，不受人称和时态影响”。</p>
+
+  <article class="pt" id="p08">
+    <h3><span class="idx">08</span>四类从句与高频动词</h3>
+    <div class="chips">
+      <span class="chip hot">suggest 建议</span><span class="chip hot">advise 劝告</span><span class="chip hot">propose 提议</span><span class="chip hot">recommend 推荐</span><span class="chip hot">demand 要求</span><span class="chip hot">require 要求</span><span class="chip hot">request 请求</span><span class="chip hot">insist 坚持</span><span class="chip hot">order 命令</span><span class="chip hot">command 命令</span><span class="chip">urge 敦促</span><span class="chip">ask 要求</span><span class="chip">desire 渴望</span><span class="chip">prefer 宁愿</span>
+    </div>
+    <h4>① 宾语从句：主语 + 动词 + that + 主语 + (should) + 动词原形</h4>
+    <div class="ex"><p class="e">The doctor suggested that he <b>(should) give up</b> smoking at once.</p><p class="c">医生建议他立刻戒烟。</p></div>
+    <div class="ex"><p class="e">The manager demanded that the report <b>(should) be finished</b> before Friday.</p><p class="c">经理要求报告在周五前完成。（被动用 be done）</p></div>
+    <div class="ex"><p class="e">The teacher insisted that we <b>(should) hand in</b> our homework on time.</p><p class="c">老师坚持要我们按时交作业。</p></div>
+    <h4>② 主语从句：It is + 形容词 / 名词 + that + 主语 + (should) + 动词原形</h4>
+    <div class="ex"><p class="e">It is necessary that every student <b>(should) attend</b> the lecture on time.</p><p class="c">每个学生都有必要按时参加讲座。</p></div>
+    <div class="ex"><p class="e">It is important that everyone <b>(should) be</b> present at the meeting.</p><p class="c">每个人都出席这次会议很重要。</p></div>
+    <h4>③ 表语从句：主语 + be + 名词 + that + 主语 + (should) + 动词原形</h4>
+    <div class="ex"><p class="e">My suggestion is that we <b>(should) start</b> early tomorrow morning.</p><p class="c">我的建议是我们明天一早就出发。</p></div>
+    <div class="ex"><p class="e">His only request was that the letter <b>(should) be sent</b> at once.</p><p class="c">他唯一的请求是这封信立刻寄出。</p></div>
+    <h4>④ 同位语从句：名词 + that + 主语 + (should) + 动词原形</h4>
+    <div class="ex"><p class="e">The suggestion that we <b>(should) put off</b> the meeting was accepted.</p><p class="c">推迟会议的建议被采纳了。</p></div>
+    <div class="ex"><p class="e">The order that all the soldiers <b>(should) stay</b> where they were came from the general.</p><p class="c">全体士兵原地待命的命令来自将军。</p></div>
+    <ul class="rules">
+      <li><b>核心形式：</b>(should) + 动词原形；should 可以省略，省略后动词仍用原形，不随主语变化。</li>
+      <li><b>被动形式：</b>(should) + be + 过去分词，如 <span class="e">(should) be finished</span>。</li>
+      <li><b>否定形式：</b>(should) not + 动词原形，如 <span class="e">(should) not be late</span>。</li>
+      <li><b>形容词家族：</b>necessary、important、essential、vital、urgent、natural、strange、odd、desirable、advisable、better 等。</li>
+      <li><b>名词家族：</b>suggestion、advice、proposal、recommendation、order、command、request、requirement、demand、insistence、decision 等。</li>
+    </ul>
+    <div class="warn"><span class="tag">易错</span>① 时态不呼应：主句是 suggested / demanded，从句仍用原形，不用过去式；② 被动不丢 be：<span class="e">✗ that the report finished</span> → <span class="e">✓ that the report (should) be finished</span>；③ 从句主语是第三人称单数时不能加 -s：<span class="e">✗ that he gives up</span>。</div>
+  </article>
+
+  <article class="pt" id="p09">
+    <h3><span class="idx">09</span>suggest 与 insist 的双重含义</h3>
+    <p class="lead">suggest 表“建议”用虚拟；表“暗示、表明”用陈述语气。insist 表“坚持要求”用虚拟；表“坚持说、坚持认为”用陈述语气。</p>
+    <div class="ex"><p class="e">His pale face suggested that he <b>was</b> seriously ill.</p><p class="c">他苍白的脸色表明他病得不轻。（表明 → 陈述语气）</p></div>
+    <div class="ex"><p class="e">The doctor suggested that he <b>(should) be</b> operated on at once.</p><p class="c">医生建议他立刻做手术。（建议 → 虚拟）</p></div>
+    <div class="ex"><p class="e">He insisted that he <b>had</b> nothing to do with it.</p><p class="c">他坚持说自己与那件事无关。（坚持认为 → 陈述语气）</p></div>
+    <div class="ex"><p class="e">He insisted that we <b>(should) leave</b> at once.</p><p class="c">他坚持要我们立刻离开。（坚持要求 → 虚拟）</p></div>
+    <ul class="rules">
+      <li><b>判断技巧：</b>把主句动词换成“建议 / 要求”能讲通 → 虚拟；换成“表明 / 认为 / 说”能讲通 → 陈述。</li>
+      <li><b>同类动词：</b>order 命令、command 命令、advise 劝告一般只用虚拟；propose 提议 / 求婚时需按语境判断。</li>
+    </ul>
+    <div class="tip"><span class="tag">高频</span>PETS-3 阅读理解与完形中经常出现“suggested that he was…”的陈述用法，不要一见 suggest 就选动词原形。</div>
+  </article>
+</section>
+
+<section id="s-other">
+  <div class="sh"><span class="n">SECTION 05</span><h2>特殊句型与固定表达</h2></div>
+  <p class="sub">这些句型形式固定、考点集中，记住形式即可快速得分。</p>
+
+  <article class="pt" id="p10">
+    <h3><span class="idx">10</span>It is (high) time that… 与 It is + 形容词 + that…</h3>
+    <div class="ex"><p class="e">It is high time that we <b>took</b> this problem seriously.</p><p class="c">我们该认真对待这个问题了。</p></div>
+    <div class="ex"><p class="e">It is time that we <b>should take</b> action.</p><p class="c">我们该采取行动了。（should 不可省略，后接动词原形）</p></div>
+    <div class="ex"><p class="e">It is a pity that he <b>should make</b> such a silly mistake.</p><p class="c">真遗憾，他竟犯了这样愚蠢的错误。（should 表“竟然”）</p></div>
+    <div class="ex"><p class="e">It is strange that she <b>should have left</b> without saying goodbye.</p><p class="c">奇怪的是她竟然不辞而别。（对过去的事感到惊讶，用 should have done）</p></div>
+    <ul class="rules">
+      <li><b>It is (high / about) time that + 主语 + 一般过去时：</b>最常考，动词用过去式（be 用 were）。</li>
+      <li><b>It is time that + 主语 + should + 动词原形：</b>should 不能省略，也不能换成 would。</li>
+      <li><b>It is a pity / a shame / strange / surprising / natural that + 主语 + should + 动词原形：</b>should 表“竟然、居然”，可省略；对已发生的事用 should have done。</li>
+      <li><b>It is necessary / important / essential that…：</b>用 (should) + 动词原形，见考点 08。</li>
+    </ul>
+    <div class="warn"><span class="tag">易错</span>It is high time that 从句中不用现在时或 will；<span class="e">✗ It is high time we take…</span> → <span class="e">✓ It is high time we took…</span>。</div>
+  </article>
+
+  <article class="pt" id="p11">
+    <h3><span class="idx">11</span>lest / in case / for fear that 与目的状语</h3>
+    <div class="ex"><p class="e">Take an umbrella <b>lest</b> it <b>should rain</b>.</p><p class="c">带把伞，以防下雨。</p></div>
+    <div class="ex"><p class="e">He spoke in a low voice <b>for fear that</b> he <b>should wake</b> the baby.</p><p class="c">他低声说话，生怕吵醒孩子。</p></div>
+    <div class="ex"><p class="e">She hid the money <b>in case</b> it <b>should be stolen</b>.</p><p class="c">她把钱藏起来，以防被偷。</p></div>
+    <div class="ex"><p class="e">She got up early <b>so that</b> she <b>could catch</b> the first bus.</p><p class="c">她起得很早，以便能赶上头班车。（目的状语从句用 could / might + do）</p></div>
+    <div class="ex"><p class="e">He wrote the address down <b>in order that</b> he <b>might not forget</b> it.</p><p class="c">他把地址记下来，以免忘记。</p></div>
+    <ul class="rules">
+      <li><b>lest / for fear that / in case：</b>“以防、以免、生怕”，从句用 (should) + 动词原形；should 可省略，不可用 will / would。</li>
+      <li><b>so that / in order that：</b>目的状语从句中常用 could / might / should + 动词原形，不用 will / can。</li>
+      <li><b>in case 的真实用法：</b>现代英语中 in case 从句也可用一般现在时或过去时表真实可能性，但考试中虚拟形式 (should) do 更规范。</li>
+    </ul>
+    <div class="tip"><span class="tag">区分</span>so that 引导目的状语（从句含情态动词，表目的）与结果状语（陈述事实，表结果）：<span class="e">He got up early so that he could catch the bus.</span>（目的） / <span class="e">He got up early, so that he caught the bus.</span>（结果）</div>
+  </article>
+
+  <article class="pt" id="p12">
+    <h3><span class="idx">12</span>祝愿、让步与其他固定表达</h3>
+    <div class="ex"><p class="e"><b>Long live</b> the people's Republic of China!</p><p class="c">中华人民共和国万岁！（祝愿，动词原形）</p></div>
+    <div class="ex"><p class="e"><b>May</b> you <b>succeed</b> in your new job!</p><p class="c">祝你在新工作中取得成功！</p></div>
+    <div class="ex"><p class="e"><b>Be it</b> ever so late, we must go on.</p><p class="c">无论多晚，我们都必须继续。（= Though it may be ever so late）</p></div>
+    <div class="ex"><p class="e"><b>Come what may</b>, we will stick to our plan.</p><p class="c">无论发生什么，我们都将坚持计划。</p></div>
+    <div class="ex"><p class="e"><b>Be that as it may</b>, we have to make a decision now.</p><p class="c">即便如此，我们现在也得做决定。</p></div>
+    <div class="ex"><p class="e"><b>If need be</b>, we can ask the teacher for help.</p><p class="c">如有必要，我们可以请老师帮忙。</p></div>
+    <div class="ex"><p class="e"><b>What if</b> it <b>rained</b> tomorrow?</p><p class="c">要是明天下雨怎么办？（what if + 虚拟，表假设）</p></div>
+    <div class="ex"><p class="e"><b>Suppose</b> he <b>came</b> late; what would you do?</p><p class="c">假设他迟到了，你会怎么办？</p></div>
+    <div class="ex"><p class="e">He is, <b>as it were</b>, a walking dictionary.</p><p class="c">他可以说是本活字典。（as it were 插入语，“可以说是”，非真实从句）</p></div>
+    <ul class="rules">
+      <li><b>祝愿：</b>Long live…、May + 主语 + 动词原形、God bless you 等用动词原形。</li>
+      <li><b>让步：</b>Be it ever so…、Come what may、Be that as it may 等用动词原形或倒装，表“无论……”。</li>
+      <li><b>If need be：</b>“如有必要”，固定虚拟形式。</li>
+      <li><b>What if / Suppose / Supposing：</b>后接虚拟语气，表假设；What if 还可表建议（<span class="e">What if we go by bus?</span>）。</li>
+    </ul>
+  </article>
+</section>
+
+<section id="s-modal">
+  <div class="sh"><span class="n">SECTION 06</span><h2>情态动词 + have done：未实现的过去</h2></div>
+  <p class="sub">“情态动词 + have done”表达对过去行为的评价：本应该、本可以、本不必、本来可能、肯定做了、不可能做了。它属于虚拟语气在情态上的延伸，PETS-3 常与 if 虚拟条件句一起考。</p>
+
+  <article class="pt" id="p13">
+    <h3><span class="idx">13</span>九组核心结构</h3>
+    <div class="tw"><table class="t">
+      <thead><tr><th>结构</th><th>含义</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td>should / ought to have done</td><td>本应该做而未做（责备）</td><td class="e">You <b>should have told</b> me earlier.</td></tr>
+        <tr><td>shouldn't / oughtn't to have done</td><td>本不该做却做了</td><td class="e">You <b>shouldn't have said</b> that to her.</td></tr>
+        <tr><td>could have done</td><td>本能够做而未做</td><td class="e">We <b>could have finished</b> it on time.</td></tr>
+        <tr><td>couldn't have done</td><td>不可能做了（否定推测）</td><td class="e">He <b>couldn't have seen</b> me; I was at home.</td></tr>
+        <tr><td>needn't have done</td><td>本不必做却做了</td><td class="e">You <b>needn't have waited</b> for me.</td></tr>
+        <tr><td>might have done</td><td>本来可能做（未做）</td><td class="e">She <b>might have come</b>, but she was busy.</td></tr>
+        <tr><td>must have done</td><td>一定做了（肯定推测）</td><td class="e">The ground is wet; it <b>must have rained</b> last night.</td></tr>
+        <tr><td>can't / couldn't have done</td><td>不可能做了（否定推测）</td><td class="e">He <b>can't have finished</b> the work so soon.</td></tr>
+        <tr><td>would have done</td><td>本来会做（虚拟主句）</td><td class="e">I <b>would have called</b> you, but I lost my phone.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="ex"><p class="e">You <b>should have told</b> me earlier; I could have helped you.</p><p class="c">你本应该早点告诉我，我本来可以帮你的。</p></div>
+    <div class="ex"><p class="e">You <b>shouldn't have said</b> that to her. She was really hurt.</p><p class="c">你本不该对她说那样的话，她真的很受伤。</p></div>
+    <div class="ex"><p class="e">We <b>could have finished</b> it on time, but we wasted too much time.</p><p class="c">我们本可以按时完成，但我们浪费了太多时间。</p></div>
+    <div class="ex"><p class="e">You <b>needn't have waited</b> for me; I came back by taxi.</p><p class="c">你本不必等我，我打车回来了。</p></div>
+    <div class="ex"><p class="e">She <b>might have come</b>, but she was busy with her work.</p><p class="c">她本来可能来，但她忙于工作。</p></div>
+    <div class="ex"><p class="e">The ground is wet; it <b>must have rained</b> last night.</p><p class="c">地面湿了，昨晚一定下过雨。</p></div>
+    <div class="ex"><p class="e">He <b>can't have finished</b> the work so soon.</p><p class="c">他不可能这么快就完成了工作。</p></div>
+    <div class="ex"><p class="e">I <b>would have called</b> you, but I lost my phone.</p><p class="c">我本来会给你打电话的，但我手机丢了。</p></div>
+    <ul class="rules">
+      <li><b>should have done</b> 与 <b>ought to have done</b> 同义，都含责备、遗憾；否定形式表“本不该”。</li>
+      <li><b>needn't have done</b> 表“做了但没必要”；<b>didn't need to do</b> 表“没必要做，也没做”，注意区分。</li>
+      <li><b>must have done</b> 只用于肯定句；否定推测用 can't / couldn't have done，不用 mustn't have done。</li>
+      <li><b>could have done</b> 既可表“本能够（未做）”，也可表“可能做了”的推测，需看语境。</li>
+    </ul>
+    <div class="warn"><span class="tag">易错</span>needn't have done 与 didn't need to do 混用；must have done 的否定形式误用 mustn't；should have done 后接过去分词而非原形。</div>
+  </article>
+
+  <article class="pt" id="p14">
+    <h3><span class="idx">14</span>原计划未实现与“本想做”</h3>
+    <div class="ex"><p class="e">We <b>were to have met</b> at the station at 8, but he didn't come.</p><p class="c">我们原本约定 8 点在车站见面，但他没来。</p></div>
+    <div class="ex"><p class="e">I <b>was going to have called</b> you, but I forgot.</p><p class="c">我本来打算给你打电话的，但我忘了。</p></div>
+    <div class="ex"><p class="e">I <b>would like to have gone</b> with you, but I had no time.</p><p class="c">我本想和你一起去，但我没时间。</p></div>
+    <div class="ex"><p class="e">I <b>had intended</b> to help you, but I was too busy.</p><p class="c">我本打算帮你，但我太忙了。</p></div>
+    <div class="ex"><p class="e">He <b>had hoped</b> to visit the museum, but it was closed.</p><p class="c">他本希望参观博物馆，但博物馆关门了。</p></div>
+    <ul class="rules">
+      <li><b>was / were to have done：</b>原计划做某事但未实现；<b>was / were to do</b> 则表示按计划要做。</li>
+      <li><b>would like / would have liked to have done：</b>本想做而未做。</li>
+      <li><b>hope / intend / plan / mean / expect / want + to have done：</b>本希望、本打算、本计划做而未做；也常用过去完成时 had hoped / had intended + to do。</li>
+    </ul>
+    <div class="tip"><span class="tag">口诀</span>“过去式 + to have done” = 过去本想做却没做；看到 but 后面的真实情况，就能确定前面是虚拟。</div>
+  </article>
+</section>
+
+<section id="s-quick">
+  <div class="sh"><span class="n">QUICK REFERENCE</span><h2>速查表：16 条公式一页记牢</h2></div>
+  <p class="sub">考前最后十分钟，只看这张表。</p>
+  <div class="tw"><table class="t">
+    <thead><tr><th>考点</th><th>形式</th><th>例句</th></tr></thead>
+    <tbody>
+      <tr><td>与现在相反</td><td>If + did / were, … would do</td><td class="e">If I <b>were</b> you, I <b>would go</b>.</td></tr>
+      <tr><td>与过去相反</td><td>If + had done, … would have done</td><td class="e">If he <b>had come</b>, I <b>would have told</b> him.</td></tr>
+      <tr><td>与将来相反</td><td>If + did / were to do / should do, … would do</td><td class="e">If it <b>should rain</b>, we <b>would stay</b> in.</td></tr>
+      <tr><td>省略 if 倒装</td><td>Were / Had / Should + 主语 …</td><td class="e"><b>Had I known</b> it, I would have told you.</td></tr>
+      <tr><td>混合虚拟</td><td>从句、主句各按各的时间</td><td class="e">If I <b>had studied</b> hard, I <b>would be</b> a doctor now.</td></tr>
+      <tr><td>含蓄条件</td><td>without / but for / otherwise / but / 名词短语</td><td class="e"><b>But for</b> your help, I <b>would have failed</b>.</td></tr>
+      <tr><td>wish / if only</td><td>现在 did / were；过去 had done；将来 would / could do</td><td class="e">I wish I <b>hadn't said</b> that.</td></tr>
+      <tr><td>would rather + 从句</td><td>现在 / 将来 did；过去 had done</td><td class="e">I'd rather you <b>didn't go</b>.</td></tr>
+      <tr><td>as if / as though</td><td>现在 did / were；过去 had done</td><td class="e">He talks as if he <b>had been</b> there.</td></tr>
+      <tr><td>建议命令要求</td><td>(should) + 动词原形</td><td class="e">He suggested that we <b>(should) start</b> early.</td></tr>
+      <tr><td>It is time</td><td>that + 主语 + did；或 should + 动词原形</td><td class="e">It is time we <b>left</b>.</td></tr>
+      <tr><td>lest / for fear that / in case</td><td>(should) + 动词原形</td><td class="e">Take an umbrella lest it <b>should rain</b>.</td></tr>
+      <tr><td>should 表“竟然”</td><td>It is strange that … should do</td><td class="e">It is strange that he <b>should be</b> late.</td></tr>
+      <tr><td>should have done</td><td>本应该做而未做</td><td class="e">You <b>should have told</b> me.</td></tr>
+      <tr><td>needn't have done</td><td>本不必做却做了</td><td class="e">You <b>needn't have waited</b>.</td></tr>
+      <tr><td>原计划未实现</td><td>was / were to have done；had hoped to do</td><td class="e">We <b>were to have met</b> at 8.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="s-trap">
+  <div class="sh"><span class="n">TRAPS</span><h2>易错对照：12 组高频错误</h2></div>
+  <p class="sub">左边是考场常见错句，右边是正确形式。逐条朗读一遍，形成语感。</p>
+  <div class="tg">
+    <div class="trap"><p class="t"><b>01</b>条件句 be 动词</p><p class="x">If I <span>was</span> you, I would accept it.</p><p class="v">If I <span>were</span> you, I would accept it.</p></div>
+    <div class="trap"><p class="t"><b>02</b>从句误用 would</p><p class="x">If he <span>would come</span> tomorrow, I would tell him.</p><p class="v">If he <span>came</span> tomorrow, I would tell him.</p></div>
+    <div class="trap"><p class="t"><b>03</b>主从句时态不匹配</p><p class="x">If I had seen you, I <span>would say</span> hello.</p><p class="v">If I had seen you, I <span>would have said</span> hello.</p></div>
+    <div class="trap"><p class="t"><b>04</b>混合条件忽略 now</p><p class="x">If you had listened, you <span>wouldn't have been</span> in trouble now.</p><p class="v">If you had listened, you <span>wouldn't be</span> in trouble now.</p></div>
+    <div class="trap"><p class="t"><b>05</b>倒装否定位置</p><p class="x"><span>Had not it been</span> for your help, I would have failed.</p><p class="v"><span>Had it not been</span> for your help, I would have failed.</p></div>
+    <div class="trap"><p class="t"><b>06</b>suggest 表“表明”误用虚拟</p><p class="x">His face suggested that he <span>be</span> ill.</p><p class="v">His face suggested that he <span>was</span> ill.</p></div>
+    <div class="trap"><p class="t"><b>07</b>建议类从句时态呼应错误</p><p class="x">The doctor suggested that he <span>gave up</span> smoking.</p><p class="v">The doctor suggested that he <span>(should) give up</span> smoking.</p></div>
+    <div class="trap"><p class="t"><b>08</b>建议类被动丢 be</p><p class="x">He demanded that the report <span>finished</span> before Friday.</p><p class="v">He demanded that the report <span>(should) be finished</span> before Friday.</p></div>
+    <div class="trap"><p class="t"><b>09</b>wish 表过去误用 would have done</p><p class="x">I wish I <span>would have gone</span> with them.</p><p class="v">I wish I <span>had gone</span> with them.</p></div>
+    <div class="trap"><p class="t"><b>10</b>It is time 从句形式</p><p class="x">It is high time we <span>take</span> action.</p><p class="v">It is high time we <span>took</span> action.</p></div>
+    <div class="trap"><p class="t"><b>11</b>needn't have done 与 didn't need to</p><p class="x">You <span>needn't have waited</span> for me, but you didn't.</p><p class="v">You <span>needn't have waited</span> for me, but you did.</p></div>
+    <div class="trap"><p class="t"><b>12</b>must have done 的否定</p><p class="x">He <span>mustn't have finished</span> the work so soon.</p><p class="v">He <span>can't have finished</span> the work so soon.</p></div>
+  </div>
+</section>
+
+<section id="s-quiz">
+  <div class="sh"><span class="n">PRACTICE</span><h2>精练：20 题当堂自测</h2></div>
+  <p class="sub">点击选项即可判分，答完后自动显示答案与解析。建议限时 12 分钟完成。</p>
+  <div class="qb"><div class="sc">得分 <b id="score">0</b> / 20</div><div class="grow"></div><button id="reset" type="button">重做全部</button></div>
+  <div id="qlist"></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="fin">
+    <div>
+      <b>PETS-3 语法专项 · 虚拟语气考点全解</b>
+      <p>本页为单文件静态页面，无外部依赖，可离线打开、打印或投屏讲解。建议先看考点地图建立框架，再逐卡突破，最后用 20 题精练检验。</p>
+    </div>
+    <div class="fmeta">14 考点卡片 · 100+ 例句<br>16 条速查 · 12 组易错 · 20 题精练</div>
+  </div>
+</footer>
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var DATA=[
+    {q:"If I ___ you, I would not accept the job.",o:["am","was","were","had been"],a:2,e:"与现在事实相反，be 动词一律用 were。"},
+    {q:"If you had taken my advice, you ___ in trouble now.",o:["wouldn't be","wouldn't have been","won't be","aren't"],a:0,e:"错综时间条件句：从句与过去相反用 had done，主句有 now，与现在相反用 would + 动词原形。"},
+    {q:"___ it not for the doctor's help, the boy would have died.",o:["If","Were","Had","Should"],a:2,e:"完整形式为 If it had not been for the doctor's help，省略 if 后 had 提前，即 Had it not been for…。"},
+    {q:"I wish I ___ to the party last night; I had a terrible time.",o:["didn't go","hadn't gone","wouldn't go","haven't gone"],a:1,e:"wish 后与过去事实相反，用 had done。"},
+    {q:"The doctor suggested that he ___ smoking at once.",o:["gives up","gave up","give up","would give up"],a:2,e:"suggest 表“建议”，从句用 (should) + 动词原形，should 可省略。"},
+    {q:"His pale face suggested that he ___ seriously ill.",o:["be","should be","was","would be"],a:2,e:"suggest 在此表“暗示、表明”，用陈述语气，不用虚拟。"},
+    {q:"It is high time that we ___ this problem seriously.",o:["take","took","will take","would take"],a:1,e:"It is high time that + 主语 + 一般过去时（或 should + 动词原形，should 不可省）。"},
+    {q:"But for your timely help, we ___ the project on time.",o:["wouldn't finish","couldn't have finished","can't finish","didn't finish"],a:1,e:"But for 表“要不是”，此处指过去，主句用 could / would + have done。"},
+    {q:"He speaks English as if he ___ in America for years.",o:["lives","lived","had lived","would live"],a:2,e:"as if 从句与过去事实相反（他并未在美国住过多年），用 had done。"},
+    {q:"If only I ___ the answer to the question!",o:["know","knew","have known","will know"],a:1,e:"if only 表与现在事实相反的愿望，用一般过去时。"},
+    {q:"You ___ me the news earlier; I could have helped you.",o:["should tell","should have told","must tell","need tell"],a:1,e:"should have done 表“本应该做而未做”，含责备或遗憾。"},
+    {q:"I would rather you ___ anything about it for the time being.",o:["don't say","didn't say","won't say","hadn't said"],a:1,e:"would rather + 从句，现在或将来用一般过去时；for the time being 表现在。"},
+    {q:"It is necessary that every student ___ the lecture on time.",o:["attends","attended","attend","would attend"],a:2,e:"It is necessary that + 主语 + (should) + 动词原形。"},
+    {q:"___ you should fail again, don't lose heart.",o:["If","Should","Were","Had"],a:1,e:"Should you fail = If you should fail，省略 if 后 should 提到主语前。"},
+    {q:"Without water, no living thing ___ on the earth.",o:["can live","could live","will live","lived"],a:1,e:"without 引出含蓄条件，与现在事实相反，主句用 could + 动词原形。"},
+    {q:"The manager demanded that the report ___ before Friday.",o:["is finished","was finished","be finished","would be finished"],a:2,e:"demand 后从句用 (should) + 动词原形，此处为被动 (should) be finished。"},
+    {q:"We ___ at the station at 8, but he didn't come.",o:["were to meet","were to have met","would meet","met"],a:1,e:"were / was to have done 表示原计划做某事但未能实现。"},
+    {q:"Take an umbrella lest it ___ rain.",o:["will","would","should","can"],a:2,e:"lest 引导的从句用 (should) + 动词原形。"},
+    {q:"I ___ you yesterday, but I was too busy.",o:["would have called","would call","had called","called"],a:0,e:"but 引出真实情况，前一分句为含蓄条件，与过去相反用 would have done。"},
+    {q:"It is a pity that he ___ such a silly mistake.",o:["makes","made","should make","would make"],a:2,e:"It is a pity / a shame that… 从句用 should + 动词原形，表“竟然”。"}
+  ];
+  var L=["A","B","C","D"], box=document.getElementById("qlist"), sc=document.getElementById("score"), done=0, score=0;
+  function render(){
+    box.innerHTML=""; done=0; score=0; sc.textContent="0";
+    DATA.forEach(function(it,i){
+      var d=document.createElement("div"); d.className="q";
+      var opts=it.o.map(function(t,k){return '<button type="button" class="opt" data-k="'+k+'"><b>'+L[k]+'.</b><span>'+t+'</span></button>';}).join("");
+      d.innerHTML='<div class="qh"><span class="qn">'+(i+1)+'</span><p class="qt">'+it.q+'</p></div><div class="opts">'+opts+'</div><div class="exp"><b>答案：'+L[it.a]+'</b>　'+it.e+'</div>';
+      box.appendChild(d);
+      Array.prototype.forEach.call(d.querySelectorAll(".opt"),function(b){
+        b.addEventListener("click",function(){
+          if(d.classList.contains("done"))return;
+          d.classList.add("done");
+          var k=+b.getAttribute("data-k");
+          Array.prototype.forEach.call(d.querySelectorAll(".opt"),function(x,j){x.disabled=true;if(j===it.a)x.classList.add("correct");});
+          if(k!==it.a){b.classList.add("wrong");}else{score++;sc.textContent=score;}
+          done++;
+        });
+      });
+    });
+  }
+  render();
+  document.getElementById("reset").addEventListener("click",render);
+  var links=Array.prototype.slice.call(document.querySelectorAll(".toc a"));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"));});
+  function onScroll(){
+    var y=window.pageYOffset+110, cur=0;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle("on",i===cur);});
+    document.getElementById("totop").classList.toggle("show",window.pageYOffset>500);
+  }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  document.getElementById("totop").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+})();
+</script>
+</body>
+</html>
