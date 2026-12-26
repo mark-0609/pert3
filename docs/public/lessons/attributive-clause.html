@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PETS 3 定语从句考点全解</title>
+<style>
+:root{
+  --ink:#17223a; --ink2:#4a566b; --muted:#7c8698; --line:#e4e8f0; --line2:#eef1f6;
+  --bg:#f5f6f9; --card:#ffffff;
+  --blue:#2456c9; --blue-d:#1a3f96; --blue-l:#eef3fd; --blue-l2:#dbe6fb;
+  --teal:#0e7a7a; --teal-l:#e6f4f3;
+  --amber:#a1620a; --amber-l:#fdf3e3;
+  --red:#b02a2a; --red-l:#fbeaea;
+  --green:#1c6b3c; --green-l:#e8f4ec;
+  --radius:14px;
+  --shadow:0 1px 2px rgba(23,34,58,.04), 0 8px 24px rgba(23,34,58,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.en{font-family:Georgia,"Times New Roman","Songti SC",serif;letter-spacing:.1px}
+.zh-serif{font-family:"Songti SC","STSong","SimSun",Georgia,serif}
+
+/* ---------- header ---------- */
+header.top{background:linear-gradient(135deg,#16264d 0%,#1e3a7a 55%,#2456c9 100%);color:#fff;padding:44px 0 30px;position:relative;overflow:hidden}
+header.top::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 65%)}
+header.top::before{content:"";position:absolute;left:-80px;bottom:-160px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(120,180,255,.18),transparent 65%)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:2px;color:#bcd0ff;font-weight:600}
+.kicker b{background:#ffb84d;color:#3a2400;border-radius:4px;padding:1px 7px;letter-spacing:1px;font-size:12px}
+header.top h1{font-size:38px;line-height:1.25;margin:14px 0 10px;font-weight:700;letter-spacing:1px}
+header.top h1 small{display:block;font-size:16px;font-weight:400;color:#c9d8ff;margin-top:8px;letter-spacing:.5px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;position:relative;z-index:2}
+.hero-meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:5px 13px;border-radius:999px;font-size:13px;color:#e8efff}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:26px;align-items:end;position:relative;z-index:2}
+.formula-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:18px 20px;backdrop-filter:blur(4px)}
+.formula-card .label{font-size:12px;letter-spacing:2px;color:#bcd0ff;font-weight:600}
+.formula-card .f1{font-family:Georgia,serif;font-size:19px;margin:8px 0 4px;color:#fff}
+.formula-card .f1 em{font-style:normal;color:#ffd98a;border-bottom:1px dashed #ffd98a}
+.formula-card .f2{font-size:13.5px;color:#cfdcff;line-height:1.7}
+
+/* ---------- layout ---------- */
+.layout{display:grid;grid-template-columns:236px minmax(0,1fr);gap:34px;padding:34px 0 70px;align-items:start}
+nav.toc{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 12px;box-shadow:var(--shadow);font-size:13.5px}
+nav.toc .t{font-size:12px;letter-spacing:2px;color:var(--muted);font-weight:700;padding:0 8px 8px}
+nav.toc a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink2);line-height:1.45;border-left:3px solid transparent}
+nav.toc a:hover{background:var(--blue-l);color:var(--blue-d);text-decoration:none}
+nav.toc a.sec{font-weight:700;color:var(--ink);margin-top:8px}
+nav.toc a.sec:first-of-type{margin-top:0}
+nav.toc a.sub{padding-left:20px;font-size:12.5px;color:var(--ink2)}
+nav.toc a.active{background:var(--blue-l);color:var(--blue-d);border-left-color:var(--blue)}
+nav.toc .num{display:inline-block;width:22px;color:var(--blue);font-weight:700;font-size:12px}
+
+main{min-width:0}
+section.block{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;margin-bottom:22px;box-shadow:var(--shadow);scroll-margin-top:16px}
+.sec-head{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--line2);padding-bottom:12px;margin-bottom:20px}
+.sec-head .no{font-family:Georgia,serif;font-size:26px;color:var(--blue);font-weight:700;line-height:1}
+.sec-head h2{font-size:23px;margin:0;letter-spacing:.5px}
+.sec-head .en-sub{font-size:13px;color:var(--muted);letter-spacing:1px;margin-left:auto;font-family:Georgia,serif}
+h3{font-size:18px;margin:26px 0 10px;letter-spacing:.3px;display:flex;align-items:center;gap:9px}
+h3::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--blue);flex:none}
+h4{font-size:15.5px;margin:18px 0 8px;color:var(--blue-d)}
+p{margin:8px 0}
+.lead{color:var(--ink2);font-size:15.5px}
+
+/* ---------- examples ---------- */
+.ex{margin:10px 0;padding:12px 16px;background:#fafbfd;border:1px solid var(--line2);border-radius:10px}
+.ex .row{display:flex;gap:10px;align-items:flex-start;padding:3px 0}
+.ex .tag{flex:none;font-size:12px;font-weight:700;border-radius:5px;padding:1px 7px;margin-top:3px;line-height:1.6}
+.ex .en{font-size:16px;line-height:1.65}
+.ex .zh{font-size:13.5px;color:var(--ink2);font-family:"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:0}
+.tag.ok{background:var(--green-l);color:var(--green)}
+.tag.no{background:var(--red-l);color:var(--red)}
+.tag.q{background:var(--amber-l);color:var(--amber)}
+.ex.bad{border-color:#f3d2d2;background:#fdf7f7}
+.ex.good{border-color:#cfe8d8;background:#f8fcf9}
+mark{background:linear-gradient(transparent 55%, #ffe08a 55%);color:inherit;font-weight:600;padding:0 1px}
+.hl{color:var(--blue-d);font-weight:600}
+.err{color:var(--red);font-weight:600;text-decoration:line-through;text-decoration-color:rgba(176,42,42,.5)}
+
+/* ---------- tables ---------- */
+.tbl-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff;min-width:640px}
+th{background:var(--blue-l);color:var(--blue-d);text-align:left;padding:11px 14px;font-weight:700;border-bottom:1px solid var(--blue-l2);white-space:nowrap}
+td{padding:10px 14px;border-bottom:1px solid var(--line2);vertical-align:top}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafcff}
+td .en{font-size:15px}
+.tbl-wrap.small table{min-width:520px}
+code{font-family:Consolas,"SF Mono",Menlo,monospace;background:#f1f3f8;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:.92em;color:var(--blue-d)}
+.formula{font-family:Georgia,serif;background:var(--blue-l);border-left:4px solid var(--blue);padding:10px 16px;border-radius:0 10px 10px 0;margin:12px 0;font-size:16px;color:var(--ink)}
+.formula b{color:var(--blue-d)}
+
+/* ---------- callouts ---------- */
+.tip{display:flex;gap:12px;padding:14px 16px;border-radius:12px;margin:14px 0;font-size:14.5px;line-height:1.75}
+.tip .ic{flex:none;width:26px;height:26px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;margin-top:2px}
+.tip .bd{min-width:0}
+.tip .bd b.t{display:block;font-size:14px;margin-bottom:2px}
+.tip.key{background:var(--blue-l);border:1px solid var(--blue-l2)}
+.tip.key .ic{background:var(--blue);color:#fff}
+.tip.key b.t{color:var(--blue-d)}
+.tip.warn{background:var(--amber-l);border:1px solid #f3dfc0}
+.tip.warn .ic{background:var(--amber);color:#fff}
+.tip.warn b.t{color:var(--amber)}
+.tip.diff{background:var(--teal-l);border:1px solid #c5e4e2}
+.tip.diff .ic{background:var(--teal);color:#fff}
+.tip.diff b.t{color:var(--teal)}
+.tip.err{background:var(--red-l);border:1px solid #f3d2d2}
+.tip.err .ic{background:var(--red);color:#fff}
+.tip.err b.t{color:var(--red)}
+
+/* ---------- overview grid ---------- */
+.ov-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
+.ov{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff;transition:.2s}
+.ov:hover{border-color:var(--blue-l2);box-shadow:0 6px 18px rgba(36,86,201,.08)}
+.ov .ov-t{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;margin-bottom:4px}
+.ov .ov-t i{font-style:normal;width:24px;height:24px;border-radius:7px;background:var(--blue-l);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;font-family:Georgia,serif}
+.ov p{font-size:13.5px;color:var(--ink2);margin:0}
+.stars{color:#e0a52e;letter-spacing:1px;font-size:12px;margin-left:auto;white-space:nowrap}
+
+/* ---------- two-col compare ---------- */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.cmp .col{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.cmp .col h5{margin:0 0 8px;font-size:15px;display:flex;align-items:center;gap:7px}
+.cmp .col h5 span{font-size:11.5px;padding:1px 8px;border-radius:999px;font-weight:700}
+.cmp .col.a{border-top:3px solid var(--blue)}
+.cmp .col.a h5 span{background:var(--blue-l);color:var(--blue-d)}
+.cmp .col.b{border-top:3px solid var(--teal)}
+.cmp .col.b h5 span{background:var(--teal-l);color:var(--teal)}
+.cmp .col ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink2)}
+.cmp .col li{margin:5px 0}
+.cmp .col .en{color:var(--ink)}
+
+/* ---------- flow ---------- */
+.flow{display:flex;flex-direction:column;gap:0;margin:16px 0}
+.flow .step{display:grid;grid-template-columns:92px 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.flow .step + .step{margin-top:10px}
+.flow .k{background:var(--blue-l);color:var(--blue-d);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px;padding:12px 8px;text-align:center}
+.flow .v{padding:11px 16px;font-size:14.5px}
+.flow .v b{color:var(--blue-d)}
+.flow .v .en{font-size:15px}
+
+/* ---------- exercises ---------- */
+.q-item{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0;background:#fff}
+.q-item .q{font-size:15.5px;margin-bottom:8px}
+.q-item .q .idx{display:inline-block;min-width:26px;font-weight:700;color:var(--blue);font-family:Georgia,serif}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 18px;font-size:15px;margin:6px 0 4px 26px}
+.opts span{color:var(--ink2)}
+.opts span b{color:var(--ink);font-weight:600;margin-right:4px}
+details{margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+details summary{cursor:pointer;color:var(--blue);font-size:13.5px;font-weight:600;list-style:none;display:inline-flex;align-items:center;gap:6px;user-select:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"＋";display:inline-block;width:18px;height:18px;line-height:17px;text-align:center;border-radius:5px;background:var(--blue-l);font-size:12px;color:var(--blue)}
+details[open] summary::before{content:"－"}
+details .ans{margin-top:10px;padding:12px 14px;background:#fafbfd;border:1px solid var(--line2);border-radius:10px;font-size:14.5px}
+details .ans .k{color:var(--green);font-weight:700}
+.ans-key{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 22px;font-size:14.5px;margin:10px 0}
+.ans-key div{padding:6px 10px;border-radius:8px;background:#fafbfd;border:1px solid var(--line2)}
+.ans-key b{color:var(--blue);font-family:Georgia,serif}
+
+/* ---------- footer ---------- */
+footer{color:var(--muted);font-size:13px;text-align:center;padding:10px 0 40px}
+.toTop{position:fixed;right:22px;bottom:26px;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(36,86,201,.35);font-size:18px;z-index:20;border:none;cursor:pointer}
+.toTop:hover{background:var(--blue-d)}
+
+@media (max-width:980px){
+  .layout{grid-template-columns:1fr;gap:18px}
+  nav.toc{position:static;max-height:none;display:flex;flex-wrap:wrap;gap:2px}
+  nav.toc .t{width:100%}
+  nav.toc a{display:inline-block}
+  nav.toc a.sub{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .ov-grid,.cmp{grid-template-columns:1fr}
+  header.top h1{font-size:29px}
+}
+@media (max-width:620px){
+  section.block{padding:20px 16px}
+  .opts{grid-template-columns:1fr}
+  .ans-key{grid-template-columns:1fr}
+  .flow .step{grid-template-columns:74px 1fr}
+  header.top h1{font-size:25px}
+  .sec-head .en-sub{display:none}
+}
+@media print{
+  nav.toc,.toTop{display:none}
+  body{background:#fff}
+  .layout{display:block}
+  section.block{box-shadow:none;break-inside:avoid}
+  header.top{background:#16264d !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  details{display:block}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker"><b>PETS</b> 全国英语等级考试 · 第三级</div>
+        <h1>定语从句考点全解
+          <small>Attributive Clauses — 关系词选择 · 特殊结构 · 易错辨析 · 真题式训练</small>
+        </h1>
+        <div class="hero-meta">
+          <span>覆盖 25+ 个考点</span>
+          <span>60+ 组对比例句</span>
+          <span>20 道随堂练习（含解析）</span>
+          <span>适用：PETS-3 笔试 / 口试</span>
+        </div>
+      </div>
+      <div class="formula-card">
+        <div class="label">核心公式 / CORE FORMULA</div>
+        <div class="f1">先行词 + <em>关系词</em> + 从句（缺什么补什么）</div>
+        <div class="f2">关系词 = 关系代词（which / that / who / whom / whose / as）+ 关系副词（when / where / why）</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap layout">
+
+<nav class="toc" id="toc">
+  <div class="t">目录 CONTENTS</div>
+  <a class="sec" href="#s1"><span class="num">01</span>考点地图与命题规律</a>
+  <a class="sec" href="#s2"><span class="num">02</span>核心概念：三步定位法</a>
+  <a class="sec" href="#s3"><span class="num">03</span>关系代词全解</a>
+  <a class="sub" href="#s3-1">3.1 who / whom / whose</a>
+  <a class="sub" href="#s3-2">3.2 which / that</a>
+  <a class="sub" href="#s3-3">3.3 只用 that / 只用 which</a>
+  <a class="sub" href="#s3-4">3.4 as 作关系代词</a>
+  <a class="sec" href="#s4"><span class="num">04</span>关系副词与抽象地点</a>
+  <a class="sub" href="#s4-1">4.1 when / where / why</a>
+  <a class="sub" href="#s4-2">4.2 the reason 类陷阱</a>
+  <a class="sub" href="#s4-3">4.3 抽象地点与先行词</a>
+  <a class="sec" href="#s5"><span class="num">05</span>限制性 vs 非限制性</a>
+  <a class="sub" href="#s5-1">5.1 形式与功能差异</a>
+  <a class="sub" href="#s5-2">5.2 逗号后 which / as</a>
+  <a class="sub" href="#s5-3">5.3 非限制性 that 禁区</a>
+  <a class="sec" href="#s6"><span class="num">06</span>“介词 + which / whom”</a>
+  <a class="sub" href="#s6-1">6.1 介词如何确定</a>
+  <a class="sub" href="#s6-2">6.2 固定搭配与例外</a>
+  <a class="sub" href="#s6-3">6.3 关系代词前置</a>
+  <a class="sec" href="#s7"><span class="num">07</span>way / 定语从句与同位语</a>
+  <a class="sec" href="#s8"><span class="num">08</span>whose 与“所属”表达</a>
+  <a class="sec" href="#s9"><span class="num">09</span>主谓一致与特殊结构</a>
+  <a class="sec" href="#s10"><span class="num">10</span>十个高频易错点</a>
+  <a class="sec" href="#s11"><span class="num">11</span>随堂训练（20 题）</a>
+  <a class="sec" href="#s12"><span class="num">12</span>答案与解析</a>
+  <a class="sec" href="#s13"><span class="num">13</span>备考清单</a>
+</nav>
+
+<main>
+
+<!-- ================= 01 ================= -->
+<section class="block" id="s1">
+  <div class="sec-head"><span class="no">01</span><h2>考点地图与命题规律</h2><span class="en-sub">Syllabus Map</span></div>
+  <p class="lead">定语从句是 PETS-3 语法与写作的必考内容，笔试中常见于单项选择、完形填空、短文改错与阅读长难句；口试与写作中，能否自然使用非限制性定语从句是“语言丰富度”的加分点。下表按考查频度排列，<span class="stars">★★★</span> 表示几乎每次必现。</p>
+  <div class="ov-grid">
+    <div class="ov"><div class="ov-t"><i>1</i>关系词的选择<span class="stars">★★★</span></div><p>给出先行词与从句，判断用 which / that / who / whose / when / where / why / as。</p></div>
+    <div class="ov"><div class="ov-t"><i>2</i>只用 that 的情形<span class="stars">★★★</span></div><p>最高级、序数词、不定代词、the only / the very、all / every / any / no 修饰时。</p></div>
+    <div class="ov"><div class="ov-t"><i>3</i>“介词 + which / whom”<span class="stars">★★★</span></div><p>介词由从句动词搭配、先行词搭配或句意决定；不能再用 that / who。</p></div>
+    <div class="ov"><div class="ov-t"><i>4</i>非限制性定语从句<span class="stars">★★★</span></div><p>逗号后不用 that；which 指代整句；as 与 which 的差别。</p></div>
+    <div class="ov"><div class="ov-t"><i>5</i>抽象地点与时间<span class="stars">★★</span></div><p>case / point / situation / stage / job 后 why 还是 where 的判断。</p></div>
+    <div class="ov"><div class="ov-t"><i>6</i>whose 的用法<span class="stars">★★</span></div><p>指人指物皆可；= of whom / of which；与 of which the + n. 的转换。</p></div>
+    <div class="ov"><div class="ov-t"><i>7</i>主谓一致<span class="stars">★★</span></div><p>从句谓语与先行词一致，不受从句插入成分干扰。</p></div>
+    <div class="ov"><div class="ov-t"><i>8</i>与同位语从句辨析<span class="stars">★★</span></div><p>that 是否充当成分、是否可换成 which。</p></div>
+    <div class="ov"><div class="ov-t"><i>9</i>固定结构<span class="stars">★★</span></div><p>the way 后接 that / in which / 省略；such…as / the same…as。</p></div>
+    <div class="ov"><div class="ov-t"><i>10</i>改错与写作<span class="stars">★★</span></div><p>关系词冗余、漏用、误用；写作中合并短句升级句式。</p></div>
+  </div>
+  <div class="tip key"><div class="ic">!</div><div class="bd"><b class="t">命题人最爱的四个“坑”</b>
+  ① 先行词是地点/时间，但从句缺宾语 → 仍用 which / that，不用 where / when；② 逗号之后出现 that；③ “介词 + that”；④ 先行词是 the reason，从句缺宾语却用 why。这四类在历年真题与模拟题中复现率最高。</div></div>
+</section>
+
+<!-- ================= 02 ================= -->
+<section class="block" id="s2">
+  <div class="sec-head"><span class="no">02</span><h2>核心概念：三步定位法</h2><span class="en-sub">Three-Step Method</span></div>
+  <p class="lead">做题时不要凭语感，按固定流程走：<b>先找先行词 → 再判断从句缺什么成分 → 最后按表选词</b>。三步走完，90% 的题目可直接锁定答案。</p>
+
+  <h3>第一步：圈出先行词</h3>
+  <p>先行词是关系词所修饰的对象，通常是紧挨关系词前的名词或代词，但要注意三种情况：</p>
+  <div class="ex">
+    <div class="row"><span class="tag q">A</span><div><div class="en">This is the book <mark>that</mark> I bought yesterday.</div><div class="zh">先行词 the book 紧邻关系词。</div></div></div>
+    <div class="row"><span class="tag q">B</span><div><div class="en">The house <mark>in which</mark> we live is very old.</div><div class="zh">先行词 the house 在介词短语之前，被 in which 隔开。</div></div></div>
+    <div class="row"><span class="tag q">C</span><div><div class="en">He is the only student <mark>who</mark> can answer the question.</div><div class="zh">先行词是 student，the only 只是修饰语，不影响关系词选择（但影响 that/who 的取舍规则）。</div></div></div>
+  </div>
+
+  <h3>第二步：判断从句缺什么成分</h3>
+  <p>把先行词代入从句，看从句是否完整。这是整个考点体系的分水岭：</p>
+  <div class="flow">
+    <div class="step"><div class="k">缺主语</div><div class="v">用 <b>who / which / that</b>（人用 who，物用 which，通用 that）<div class="en">The man <mark>who</mark> lives next door is a doctor. · The book <mark>which</mark> is on the desk is mine.</div></div></div>
+    <div class="step"><div class="k">缺宾语</div><div class="v">用 <b>whom / which / that</b>（可省略）<div class="en">The man <mark>(whom)</mark> you met is my uncle. · The book <mark>(which)</mark> I bought is new.</div></div></div>
+    <div class="step"><div class="k">缺定语</div><div class="v">用 <b>whose</b>（人、物皆可）<div class="en">The girl <mark>whose</mark> father is a teacher sits in front. · a room <mark>whose</mark> windows face south</div></div></div>
+    <div class="step"><div class="k">缺状语</div><div class="v">用 <b>when（时间）/ where（地点）/ why（原因）</b>，也可用“介词 + which”<div class="en">I still remember the day <mark>when</mark> we met. · the city <mark>where</mark> I was born</div></div></div>
+    <div class="step"><div class="k">不缺成分</div><div class="v">需考虑<b>非限制性 which 指代整句</b>、<b>as 引导的非限制性从句</b>或<b>同位语从句 that</b>。<div class="en">He passed the exam, <mark>which</mark> surprised us. · The news <mark>that</mark> he passed the exam is true.</div></div></div>
+  </div>
+
+  <div class="tip key"><div class="ic">✓</div><div class="bd"><b class="t">一句话口诀</b>
+  “缺人用 who，缺物用 which，缺宾用 whom，缺定用 whose，缺时用 when，缺地用 where，缺因用 why，什么都不缺用 that（同位语）或 which / as（指整句）。”</div></div>
+</section>
+
+<!-- ================= 03 ================= -->
+<section class="block" id="s3">
+  <div class="sec-head"><span class="no">03</span><h2>关系代词全解</h2><span class="en-sub">Relative Pronouns</span></div>
+  <p class="lead">关系代词在从句中代替先行词，并充当主语、宾语、定语。PETS-3 要求掌握 <b>who / whom / whose / which / that / as</b> 六个词的全部用法。</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>关系词</th><th>先行词</th><th>在从句中充当</th><th>可否省略</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td><b>who</b></td><td>人</td><td>主语、宾语</td><td>作宾语可省</td><td class="en">The girl <b>who</b> won the prize is my sister.</td></tr>
+        <tr><td><b>whom</b></td><td>人</td><td>宾语</td><td>可省</td><td class="en">The man <b>whom</b> you spoke to is our manager.</td></tr>
+        <tr><td><b>whose</b></td><td>人、物</td><td>定语</td><td>不可省</td><td class="en">I know a boy <b>whose</b> father is a pilot.</td></tr>
+        <tr><td><b>which</b></td><td>物、整句</td><td>主语、宾语</td><td>作宾语可省</td><td class="en">The film <b>which</b> we saw was moving.</td></tr>
+        <tr><td><b>that</b></td><td>人、物</td><td>主语、宾语</td><td>作宾语可省</td><td class="en">This is the pen <b>that</b> he lost.</td></tr>
+        <tr><td><b>as</b></td><td>人、物、整句</td><td>主语、宾语</td><td>不可省</td><td class="en">He is such a man <b>as</b> we all respect.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="s3-1">3.1 who / whom / whose</h3>
+  <p><b>who</b> 在从句中作主语或宾语（口语中作宾语常用 who 代替 whom）；<b>whom</b> 只作宾语，在“介词 + 关系代词”结构中必须用 whom；<b>whose</b> 作定语，后面必须紧跟名词。</p>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The woman <mark>who</mark> teaches us English comes from Canada.</div><div class="zh">作主语，不可用 whom。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The woman <mark>whom / who</mark> we met at the gate is a famous writer.</div><div class="zh">作宾语，两者皆可，whom 更正式。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The woman <mark>to whom</mark> I spoke is our new neighbour.</div><div class="zh">介词后只能用 whom，不能用 who。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">The woman to who I spoke...</span></div><div class="zh">介词 to 之后不能用 who。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The girl <mark>whose</mark> eyes are blue is from Finland.</div><div class="zh">whose + 名词（eyes），在从句中作定语。</div></div></div>
+  </div>
+  <div class="tip diff"><div class="ic">≠</div><div class="bd"><b class="t">whose 与 of whom / of which 的转换</b>
+  <span class="en">the girl whose father is a doctor = the girl <b>of whom</b> the father is a doctor</span><br>
+  <span class="en">the house whose windows face south = the house <b>of which</b> the windows face south = the house <b>the windows of which</b> face south</span><br>
+  转换时注意：of whom 只能指人，of which 只能指物；<code>of which the + 名词</code> 与 <code>the + 名词 + of which</code> 两种语序都成立。</div></div>
+
+  <h3 id="s3-2">3.2 which / that</h3>
+  <p>两者指物时大多可互换，但以下三类情形存在强制分工：</p>
+  <div class="cmp">
+    <div class="col a"><h5>只能用 that <span>强制</span></h5>
+      <ul>
+        <li>先行词为 <b>all / everything / anything / nothing / something / little / much / none</b> 等不定代词</li>
+        <li>先行词被 <b>the only / the very / the same / the last / the first</b> 或最高级、序数词修饰</li>
+        <li>先行词既有人又有物</li>
+        <li>主句以 <b>who / which</b> 开头，避免重复</li>
+        <li>先行词被 <b>every / any / no / some / all</b> 等限定词修饰</li>
+      </ul>
+    </div>
+    <div class="col b"><h5>只能用 which <span>强制</span></h5>
+      <ul>
+        <li>引导<b>非限制性</b>定语从句（逗号之后）</li>
+        <li>直接放在<b>介词之后</b>（in which / for which / on which）</li>
+        <li>指代<b>整个主句</b>或主句的一部分内容</li>
+        <li>先行词本身是 <b>that</b> 或指示代词时（避免重复）</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">This is the best film <mark>that</mark> I have ever seen.</div><div class="zh">最高级修饰先行词 → 用 that。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">All <mark>that</mark> we need is a quiet room.</div><div class="zh">先行词是 all → 用 that。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The only thing <mark>that</mark> matters is your attitude.</div><div class="zh">the only 修饰 → 用 that。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He talked about the people and the places <mark>that</mark> he had visited.</div><div class="zh">先行词兼有人和物 → 只能用 that。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He lives in a house <mark>in which</mark> there is a big garden.</div><div class="zh">介词之后 → 只能用 which。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">He lives in a house in that there is a big garden.</span></div><div class="zh">介词后不能用 that。</div></div></div>
+  </div>
+
+  <h3 id="s3-3">3.3 只用 that 的六种情形（速记表）</h3>
+  <div class="tbl-wrap small">
+    <table>
+      <thead><tr><th>情形</th><th>典型信号词</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td>不定代词作先行词</td><td>all, everything, anything, nothing, something, little, much, none</td><td class="en">There is nothing <b>that</b> can stop him.</td></tr>
+        <tr><td>最高级 / 序数词修饰</td><td>the best, the first, the last, the only, the very</td><td class="en">This is the first letter <b>that</b> I received from her.</td></tr>
+        <tr><td>既有人又有物</td><td>people and things</td><td class="en">The teacher and the books <b>that</b> you mentioned are here.</td></tr>
+        <tr><td>避免与 who / which 重复</td><td>Who…? Which…?</td><td class="en">Who is the man <b>that</b> is standing at the door?</td></tr>
+        <tr><td>every / any / no / some / all 修饰</td><td>every student, any book, no problem</td><td class="en">Every student <b>that</b> comes late must explain why.</td></tr>
+        <tr><td>先行词是 that / those</td><td>that, those</td><td class="en">What is that <b>that</b> you are holding?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip warn"><div class="ic">!</div><div class="bd"><b class="t">注意“只能用 that”并非绝对</b>
+  当先行词是 <b>one / ones / those</b> 指人，或先行词为 <b>he / she / they</b> 等代词时，用 <b>who</b> 更自然：<span class="en">He who laughs last laughs best.</span> 另外，在非限制性从句中，上述情形仍不能用 that。</div></div>
+
+  <h3 id="s3-4">3.4 as 作关系代词</h3>
+  <p><b>as</b> 引导限制性定语从句时，通常与 <b>such / the same / as / so</b> 呼应，构成固定结构：</p>
+  <div class="formula"><b>such + n. + as + 从句</b>（as 在从句中作主语或宾语，意为“像……这样的”）<br><b>the same + n. + as + 从句</b>（意为“和……一样的”）<br><b>as + adj. + as</b>（比较结构，非定语从句）</div>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He is such a kind man <mark>as</mark> everyone likes to help.</div><div class="zh">as 在从句中作 likes 的宾语，指人。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">This is the same watch <mark>as</mark> I lost yesterday.</div><div class="zh">as 作 lost 的宾语：同一类型的表。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">This is the same watch <mark>that</mark> I lost yesterday.</div><div class="zh">that 指同一块表（就是昨天丢的那块）。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">As we all know, the earth moves around the sun.</div><div class="zh">as 引导非限制性从句，指代整个主句，位置灵活。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">He is such a man that everyone likes to help.</span></div><div class="zh">此处 that 引导结果状语从句，意为“他是这样一个人，以至于大家都喜欢帮他”，语义不通。</div></div></div>
+  </div>
+</section>
+
+<!-- ================= 04 ================= -->
+<section class="block" id="s4">
+  <div class="sec-head"><span class="no">04</span><h2>关系副词与抽象地点</h2><span class="en-sub">Relative Adverbs</span></div>
+  <p class="lead">关系副词在从句中作状语，等于“介词 + which”。判断时看从句缺的是不是状语：若缺主语或宾语，即使先行词是时间、地点，也必须用关系代词。</p>
+
+  <h3 id="s4-1">4.1 when / where / why 的基本用法</h3>
+  <div class="tbl-wrap small">
+    <table>
+      <thead><tr><th>关系副词</th><th>先行词</th><th>等价形式</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td><b>when</b></td><td>时间名词：time, day, year, moment, period 等</td><td>on / in / at / during + which</td><td class="en">I'll never forget the day <b>when</b> I joined the club.</td></tr>
+        <tr><td><b>where</b></td><td>地点名词：place, city, village, house 等</td><td>in / at / on / to + which</td><td class="en">This is the village <b>where</b> I grew up.</td></tr>
+        <tr><td><b>why</b></td><td>原因名词：reason</td><td>for which</td><td class="en">The reason <b>why</b> he was late is unknown.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">I still remember the day <mark>when</mark> we first met.</div><div class="zh">从句 we first met 成分完整，缺时间状语 → when。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">I still remember the day <mark>which / that</mark> we spent together in Beijing.</div><div class="zh">spend 缺宾语 → 用 which / that，不可用 when。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">I still remember the day when we spent together.</span></div><div class="zh">spent 后缺宾语，when 不能作宾语。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">This is the factory <mark>where</mark> my father works.</div><div class="zh">works 为不及物动词，从句不缺宾语 → where。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">This is the factory <mark>which / that</mark> we visited last week.</div><div class="zh">visit 缺宾语 → which / that。</div></div></div>
+  </div>
+
+  <h3 id="s4-2">4.2 the reason 类陷阱</h3>
+  <p>先行词是 <b>the reason</b> 时，必须看从句缺什么：缺原因状语用 <b>why</b>；缺主语或宾语用 <b>which / that</b>。</p>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The reason <mark>why</mark> he was absent is that he was ill.</div><div class="zh">从句 he was absent 完整，缺原因状语 → why。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The reason <mark>which / that</mark> he gave for being absent was not true.</div><div class="zh">gave 缺宾语 → which / that；此处不可用 why。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">The reason why he gave was not true.</span></div><div class="zh">why 无法作 gave 的宾语。</div></div></div>
+    <div class="row"><span class="tag q">注</span><div><div class="en">The reason <mark>why</mark> he was late was <mark>that</mark> he missed the bus.</div><div class="zh">why 引导定语从句，第二个 that 引导表语从句，注意区分。</div></div></div>
+  </div>
+
+  <h3 id="s4-3">4.3 抽象地点与特殊先行词</h3>
+  <p>有些先行词本身不是具体地点，但表示“抽象的位置、阶段、情况”，后面仍可用 <b>where</b>（= in which / at which）：</p>
+  <div class="tbl-wrap small">
+    <table>
+      <thead><tr><th>先行词</th><th>含义</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td>case</td><td>情况、案例</td><td class="en">There are cases <b>where</b> the rules do not apply.</td></tr>
+        <tr><td>point</td><td>地步、程度</td><td class="en">He has reached a point <b>where</b> he can't go on.</td></tr>
+        <tr><td>stage</td><td>阶段</td><td class="en">We have reached the stage <b>where</b> a decision must be made.</td></tr>
+        <tr><td>situation</td><td>处境、形势</td><td class="en">The situation <b>where</b> he found himself was dangerous.</td></tr>
+        <tr><td>job / position</td><td>职位</td><td class="en">He applied for a position <b>where</b> he could use his English.</td></tr>
+        <tr><td>atmosphere</td><td>氛围</td><td class="en">The atmosphere <b>where</b> children grow up matters.</td></tr>
+        <tr><td>activity / business</td><td>活动、业务</td><td class="en">He is engaged in an activity <b>where</b> teamwork is essential.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip warn"><div class="ic">!</div><div class="bd"><b class="t">抽象地点仍要判断成分</b>
+  若从句缺主语或宾语，即便先行词是 case / situation，也必须用 which / that：<span class="en">The case <b>which</b> he mentioned is serious.</span>（mentioned 缺宾语）。</div></div>
+</section>
+
+<!-- ================= 05 ================= -->
+<section class="block" id="s5">
+  <div class="sec-head"><span class="no">05</span><h2>限制性 vs 非限制性定语从句</h2><span class="en-sub">Restrictive &amp; Non-restrictive</span></div>
+  <p class="lead">有无逗号不仅改变形式，更改变语义与关系词的选择范围。PETS-3 单项选择与短文改错中，逗号是最高频的“题眼”。</p>
+
+  <h3 id="s5-1">5.1 形式与功能差异</h3>
+  <div class="cmp">
+    <div class="col a"><h5>限制性定语从句 <span>无逗号</span></h5>
+      <ul>
+        <li>是先行词的<b>必要修饰</b>，去掉后句意不完整</li>
+        <li>可用关系词：who / whom / whose / which / that / when / where / why</li>
+        <li>作宾语时关系词<b>可省略</b></li>
+        <li>译为先译从句：“……的”</li>
+        <li class="en">The students <b>who</b> study hard will pass.</li>
+      </ul>
+    </div>
+    <div class="col b"><h5>非限制性定语从句 <span>有逗号</span></h5>
+      <ul>
+        <li>是先行词的<b>补充说明</b>，去掉后句意仍完整</li>
+        <li>可用关系词：who / whom / whose / which / as / when / where（<b>不用 that</b>）</li>
+        <li>关系词<b>不可省略</b></li>
+        <li>译为并列分句：“并且/因为/但是……”</li>
+        <li class="en">The students, <b>who</b> study hard, will pass.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ex">
+    <div class="row"><span class="tag q">辨</span><div><div class="en">His brother <mark>who</mark> lives in Beijing is a doctor.</div><div class="zh">限制性：他可能有多个兄弟，指“住在北京的那个”。</div></div></div>
+    <div class="row"><span class="tag q">辨</span><div><div class="en">His brother, <mark>who</mark> lives in Beijing, is a doctor.</div><div class="zh">非限制性：他只有一个兄弟，顺便说明其居住地。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The book, <mark>which</mark> I bought yesterday, is very interesting.</div><div class="zh">逗号后只能用 which，不能用 that。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">The book, that I bought yesterday, is very interesting.</span></div><div class="zh">非限制性从句中 that 不可用。</div></div></div>
+  </div>
+
+  <h3 id="s5-2">5.2 逗号后 which 指代整句，as 指代整句</h3>
+  <p>非限制性从句中，<b>which</b> 可以指代前面整个主句或主句的一部分；<b>as</b> 同样可指代整句，但有固定位置和语义色彩。</p>
+  <div class="tbl-wrap small">
+    <table>
+      <thead><tr><th>对比项</th><th>which</th><th>as</th></tr></thead>
+      <tbody>
+        <tr><td>位置</td><td>只能放在主句<b>之后</b></td><td>可放<b>句首、句中、句尾</b></td></tr>
+        <tr><td>语义</td><td>“这一点”，可表<b>因果、结果</b>，常与 happen / surprise / mean 连用</td><td>“正如……”，表<b>方式、依据</b>，常与 know / see / expect / report / say / mention 连用</td></tr>
+        <tr><td>固定表达</td><td class="en">…, which surprised us.</td><td class="en">As is known to all, … / As we expected, …</td></tr>
+        <tr><td>例句</td><td class="en">He passed the exam, <b>which</b> made his parents happy.</td><td class="en"><b>As</b> we all know, the earth is round.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">She was late for school, <mark>which</mark> made the teacher angry.</div><div class="zh">which 指代“她上学迟到”这件事，在从句中作主语。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en"><mark>As</mark> is reported in the newspaper, the meeting has been put off.</div><div class="zh">as 置于句首，指代后面整个主句。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">Which is known to us all, English is useful.</span></div><div class="zh">which 不能置于句首指代整句。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">He was late, as made the teacher angry.</span></div><div class="zh">表因果结果用 which，不用 as。</div></div></div>
+  </div>
+  <div class="tip key"><div class="ic">✓</div><div class="bd"><b class="t">常见 as 固定句式（背下来直接用）</b>
+  <span class="en">As is known to all, … · As we all know, … · As is reported, … · As is mentioned above, … · As is often the case, … · As is expected, … · As I see it, …</span></div></div>
+
+  <h3 id="s5-3">5.3 非限制性从句中 that 的禁区</h3>
+  <p>以下四类结构都<b>不能</b>用 that：逗号之后、介词之后、指代整句、先行词本身为 that / those 时。</p>
+  <div class="ex">
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">I met him in 2010, that was a turning point in my life.</span></div><div class="zh">应为 which / when。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">I met him in 2010, <mark>which</mark> was a turning point in my life.</div><div class="zh">which 在从句中作主语。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">The reason for that he left is clear.</span></div><div class="zh">介词 for 后不能用 that，应为 for which。</div></div></div>
+  </div>
+</section>
+
+<!-- ================= 06 ================= -->
+<section class="block" id="s6">
+  <div class="sec-head"><span class="no">06</span><h2>“介词 + which / whom”结构</h2><span class="en-sub">Preposition + Relative Pronoun</span></div>
+  <p class="lead">这是 PETS-3 语法题中区分度最高的考点。介词不能凭感觉，必须找到依据；同时牢记：介词之后<b>只能用 which（物）或 whom（人）</b>，不能用 that 或 who。</p>
+
+  <h3 id="s6-1">6.1 介词确定的三种依据</h3>
+  <div class="flow">
+    <div class="step"><div class="k">依据一</div><div class="v"><b>从句动词的固定搭配</b>（把先行词代入动词短语）<div class="en">This is the pen <mark>with which</mark> he wrote the letter.（write with the pen）</div><div class="en">The girl <mark>with whom</mark> I talked is my cousin.（talk with sb.）</div></div></div>
+    <div class="step"><div class="k">依据二</div><div class="v"><b>先行词的固定搭配</b><div class="en">I'll never forget the day <mark>on which</mark> we met.（on the day）</div><div class="en">He explained the reason <mark>for which</mark> he was late.（for the reason）</div></div></div>
+    <div class="step"><div class="k">依据三</div><div class="v"><b>句意与语境</b>（多为抽象关系：for, with, without, about, from, to, by）<div class="en">The speed <mark>at which</mark> light travels is amazing.</div><div class="en">This is the problem <mark>about which</mark> we are arguing.</div></div></div>
+  </div>
+  <div class="tbl-wrap small">
+    <table>
+      <thead><tr><th>常见搭配</th><th>关系代词</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td>in which</td><td>which</td><td class="en">the room <b>in which</b> he lives = the room <b>where</b> he lives</td></tr>
+        <tr><td>on which</td><td>which</td><td class="en">the day <b>on which</b> he arrived = the day <b>when</b> he arrived</td></tr>
+        <tr><td>at which</td><td>which</td><td class="en">the speed <b>at which</b> the car runs</td></tr>
+        <tr><td>for which</td><td>which</td><td class="en">the reason <b>for which</b> he left = the reason <b>why</b> he left</td></tr>
+        <tr><td>with whom / to whom</td><td>whom</td><td class="en">the person <b>to whom</b> you spoke = the person <b>whom</b> you spoke <b>to</b></td></tr>
+        <tr><td>from whom / about whom</td><td>whom</td><td class="en">the teacher <b>from whom</b> I learned a lot</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="s6-2">6.2 固定短语与“介词后置”的转换</h3>
+  <p>若从句动词是<b>不及物动词 + 介词</b>构成的固定短语（look after, take care of, listen to, depend on, pay attention to 等），介词通常<b>留在原位</b>，关系词用 which / that / whom，也可整体前置为“介词 + which / whom”。</p>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">This is the baby <mark>whom</mark> she looks after.</div><div class="zh">look after 为固定短语，after 后置。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">This is the baby <mark>after whom</mark> she looks.</div><div class="zh">较正式，考试中两种写法都正确。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">This is the baby after that she looks.</span></div><div class="zh">介词后不能用 that。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The book <mark>which</mark> I paid attention to is useful.</div><div class="zh">pay attention to 中 to 留在句尾。</div></div></div>
+  </div>
+  <div class="tip warn"><div class="ic">!</div><div class="bd"><b class="t">易错：介词不可丢，也不可重复</b>
+  <span class="en"><span class="err">The pen with which he wrote the letter with is mine.</span></span>（介词重复）<br>
+  <span class="en"><span class="err">The pen which he wrote the letter is mine.</span></span>（介词缺失）</div></div>
+
+  <h3 id="s6-3">6.3 关系代词前置：the + 名词 + of which / of whom</h3>
+  <div class="formula">the + 名词 + <b>of which / of whom</b>　＝　<b>whose</b> + 名词　＝　<b>of which / of whom</b> + the + 名词</div>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He lives in a room <mark>whose window</mark> faces south.</div><div class="zh">最常用。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He lives in a room <mark>the window of which</mark> faces south.</div><div class="zh">正式书面语。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He lives in a room <mark>of which the window</mark> faces south.</div><div class="zh">同义转换，语序不同。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">There are two doctors here, <mark>both of whom</mark> come from Canada.</div><div class="zh">不定代词 + of whom 结构，常用于非限制性从句。</div></div></div>
+  </div>
+  <div class="tip diff"><div class="ic">≠</div><div class="bd"><b class="t">数量词 + of which / whom</b>
+  常见：<span class="en">both of whom, all of which, none of which, most of which, each of whom, some of whom, the majority of whom</span>。注意不能用 <span class="err">both of them</span> 代替（后者是独立分句，需用分号或 and 连接）。</div></div>
+</section>
+
+<!-- ================= 07 ================= -->
+<section class="block" id="s7">
+  <div class="sec-head"><span class="no">07</span><h2>the way 后的定语从句 &amp; 定语从句与同位语从句</h2><span class="en-sub">The Way &amp; Appositive Clauses</span></div>
+
+  <h3>7.1 the way 后的三种形式</h3>
+  <div class="formula"><b>the way + (that) + 从句</b>　｜　<b>the way + in which + 从句</b>　｜　<b>the way + 从句（省略）</b></div>
+  <p>三者意思相同，that 与 in which 可互换；<b>the way 后不能用 how</b>，因为 how 不能引导定语从句。</p>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">I don't like the way <mark>that</mark> he speaks to his mother.</div><div class="zh">that 作方式状语，可省略。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">I don't like the way <mark>in which</mark> he speaks to his mother.</div><div class="zh">in which 最正式。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">I don't like the way <mark>he speaks</mark> to his mother.</div><div class="zh">省略关系词，口语常用。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">I don't like the way how he speaks to his mother.</span></div><div class="zh">the way 后不可用 how。</div></div></div>
+  </div>
+  <p>但若从句缺主语或宾语，the way 后仍用 which / that：<span class="en">The way <mark>which / that</mark> he suggested is practical.</span>（suggested 缺宾语）</p>
+
+  <h3>7.2 定语从句 vs 同位语从句</h3>
+  <p>两者都跟在名词后、都由 that 引导，区别在于 <b>that 是否在从句中充当成分</b>：定语从句的 that 代替先行词作主语/宾语；同位语从句的 that 只起连接作用，不作成分，且不能换成 which。</p>
+  <div class="cmp">
+    <div class="col a"><h5>定语从句 <span>that 作成分</span></h5>
+      <ul>
+        <li>先行词是<b>具体名词</b>（book, man, news…）</li>
+        <li>that 可换成 which（指物）</li>
+        <li>that 作宾语时可省略</li>
+        <li class="en">The news <b>that</b> he told me is true.</li>
+        <li>他告诉我的那个消息是真的（that 作 told 的宾语）</li>
+      </ul>
+    </div>
+    <div class="col b"><h5>同位语从句 <span>that 不作成分</span></h5>
+      <ul>
+        <li>先行词多为<b>抽象名词</b>：news, fact, idea, hope, promise, suggestion, belief, doubt, order, message</li>
+        <li>that 不可换成 which</li>
+        <li>that 不可省略</li>
+        <li class="en">The news <b>that</b> he won the game is true.</li>
+        <li>他赢得比赛这个消息是真的（that 不作成分）</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ex">
+    <div class="row"><span class="tag q">辨</span><div><div class="en">The fact <mark>that</mark> she passed the exam surprised us all.</div><div class="zh">同位语从句：that 不作成分，解释 fact 的内容。</div></div></div>
+    <div class="row"><span class="tag q">辨</span><div><div class="en">The fact <mark>that</mark> she told us surprised us all.</div><div class="zh">定语从句：that 作 told 的宾语。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">The news which he won the game is true.</span></div><div class="zh">同位语从句不能用 which。</div></div></div>
+  </div>
+</section>
+
+<!-- ================= 08 ================= -->
+<section class="block" id="s8">
+  <div class="sec-head"><span class="no">08</span><h2>whose 与“所属”表达</h2><span class="en-sub">Possessive Relative</span></div>
+  <p class="lead"><b>whose</b> 表示“……的”，指人指物均可，后面必须紧跟名词，在从句中作定语。其位置相当于形容词，不能单独使用。</p>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The man <mark>whose</mark> car was stolen reported it to the police.</div><div class="zh">whose 指人，whose car 作从句主语。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The house <mark>whose</mark> roof is red belongs to Mr. Smith.</div><div class="zh">whose 指物，= the roof of which。</div></div></div>
+    <div class="row"><span class="tag no">误</span><div><div class="en"><span class="err">The man whose was stolen reported it to the police.</span></div><div class="zh">whose 后缺名词。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The woman <mark>whose</mark> children are still at school is looking for a job.</div><div class="zh">whose + 复数名词，不影响主谓一致。</div></div></div>
+  </div>
+  <div class="tip key"><div class="ic">✓</div><div class="bd"><b class="t">whose 的替换公式</b>
+  指人：<span class="en">whose = of whom</span>；指物：<span class="en">whose = of which</span>。<br>
+  <span class="en">the girl whose hair is long = the girl the hair of whom is long = the girl of whom the hair is long</span></div></div>
+</section>
+
+<!-- ================= 09 ================= -->
+<section class="block" id="s9">
+  <div class="sec-head"><span class="no">09</span><h2>主谓一致与特殊结构</h2><span class="en-sub">Agreement &amp; Special Structures</span></div>
+
+  <h3>9.1 主谓一致</h3>
+  <p>定语从句的谓语动词与<b>先行词</b>保持人称和数的一致，不受从句中插入的介词短语或修饰语影响。</p>
+  <div class="ex">
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The number of students <mark>who are</mark> absent today is five.</div><div class="zh">先行词 students 为复数 → are。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He is one of the students <mark>who have</mark> passed the exam.</div><div class="zh">先行词是 students → have。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">He is the only one of the students <mark>who has</mark> passed the exam.</div><div class="zh">the only one 限定 → 先行词是 one → has。</div></div></div>
+    <div class="row"><span class="tag ok">正</span><div><div class="en">The teacher, together with his students, <mark>is</mark> visiting the museum.</div><div class="zh">together with 不影响主谓一致。</div></div></div>
+  </div>
+
+  <h3>9.2 特殊结构</h3>
+  <div class="tbl-wrap small">
+    <table>
+      <thead><tr><th>结构</th><th>说明</th><th>例句</th></tr></thead>
+      <tbody>
+        <tr><td>as + 形容词/副词 + as</td><td>比较结构，非定语从句</td><td class="en">He runs as fast as his brother does.</td></tr>
+        <tr><td>such … as / the same … as</td><td>as 引导定语从句</td><td class="en">I have the same book <b>as</b> you have.</td></tr>
+        <tr><td>so … that / such … that</td><td>结果状语从句</td><td class="en">It was so hot <b>that</b> we stayed indoors.</td></tr>
+        <tr><td>It is / was … that</td><td>强调句，去掉 It is…that 后句子仍完整</td><td class="en">It was in Beijing <b>that</b> I met him.</td></tr>
+        <tr><td>there be 结构中的定语从句</td><td>关系词作主语时常用 that</td><td class="en">There is a book on the desk <b>that</b> belongs to me.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip diff"><div class="ic">≠</div><div class="bd"><b class="t">强调句 vs 定语从句</b>
+  <span class="en">It was the day <b>when</b> we met.</span>（定语从句：day 后缺时间状语，去掉 It was…that 不成立）<br>
+  <span class="en">It was on the day <b>that</b> we met.</span>（强调句：去掉 It was…that 得 On the day we met，成立）</div></div>
+
+  <h3>9.3 写作升级：用定语从句合并短句</h3>
+  <div class="ex">
+    <div class="row"><span class="tag q">原</span><div><div class="en">I met a foreigner. He helped me a lot.</div></div></div>
+    <div class="row"><span class="tag ok">升</span><div><div class="en">I met a foreigner <mark>who</mark> helped me a lot.</div></div></div>
+    <div class="row"><span class="tag q">原</span><div><div class="en">This is a small town. I was born there.</div></div></div>
+    <div class="row"><span class="tag ok">升</span><div><div class="en">This is a small town <mark>where</mark> I was born.</div></div></div>
+    <div class="row"><span class="tag q">原</span><div><div class="en">He failed the exam. It made his father angry.</div></div></div>
+    <div class="row"><span class="tag ok">升</span><div><div class="en">He failed the exam, <mark>which</mark> made his father angry.</div></div></div>
+  </div>
+</section>
+
+<!-- ================= 10 ================= -->
+<section class="block" id="s10">
+  <div class="sec-head"><span class="no">10</span><h2>十个高频易错点</h2><span class="en-sub">Top Ten Errors</span></div>
+  <div class="ex">
+    <div class="row"><span class="tag no">1</span><div><div class="en"><span class="err">The reason why he gave is wrong.</span> → The reason <mark>which / that</mark> he gave is wrong.</div><div class="zh">gave 缺宾语，不能用 why。</div></div></div>
+    <div class="row"><span class="tag no">2</span><div><div class="en"><span class="err">This is the place where we visited.</span> → This is the place <mark>which / that</mark> we visited.</div><div class="zh">visited 缺宾语。</div></div></div>
+    <div class="row"><span class="tag no">3</span><div><div class="en"><span class="err">The book, that I bought, is new.</span> → The book, <mark>which</mark> I bought, is new.</div><div class="zh">逗号后不用 that。</div></div></div>
+    <div class="row"><span class="tag no">4</span><div><div class="en"><span class="err">The house in that he lives is old.</span> → The house <mark>in which</mark> he lives is old.</div><div class="zh">介词后不用 that。</div></div></div>
+    <div class="row"><span class="tag no">5</span><div><div class="en"><span class="err">I don't like the way how he talks.</span> → I don't like the way <mark>that / in which</mark> he talks.</div><div class="zh">the way 后不用 how。</div></div></div>
+    <div class="row"><span class="tag no">6</span><div><div class="en"><span class="err">The man whose was here is my uncle.</span> → The man <mark>who was</mark> here is my uncle.</div><div class="zh">whose 后必须接名词。</div></div></div>
+    <div class="row"><span class="tag no">7</span><div><div class="en"><span class="err">All which we need is time.</span> → All <mark>that</mark> we need is time.</div><div class="zh">先行词是 all。</div></div></div>
+    <div class="row"><span class="tag no">8</span><div><div class="en"><span class="err">He passed the exam, that made us happy.</span> → He passed the exam, <mark>which</mark> made us happy.</div><div class="zh">指代整句用 which。</div></div></div>
+    <div class="row"><span class="tag no">9</span><div><div class="en"><span class="err">The students who studies hard will succeed.</span> → The students who <mark>study</mark> hard will succeed.</div><div class="zh">主谓一致看先行词。</div></div></div>
+    <div class="row"><span class="tag no">10</span><div><div class="en"><span class="err">This is the factory which my father works.</span> → This is the factory <mark>where</mark> my father works.</div><div class="zh">works 不及物，从句不缺宾语，用 where。</div></div></div>
+  </div>
+</section>
+
+<!-- ================= 11 ================= -->
+<section class="block" id="s11">
+  <div class="sec-head"><span class="no">11</span><h2>随堂训练（20 题）</h2><span class="en-sub">Practice</span></div>
+  <p class="lead">先独立完成，再对照第 12 部分答案。题目难度按 PETS-3 单项选择与完形填空真题设置。</p>
+  <div id="quiz"></div>
+</section>
+
+<!-- ================= 12 ================= -->
+<section class="block" id="s12">
+  <div class="sec-head"><span class="no">12</span><h2>答案与解析</h2><span class="en-sub">Answers &amp; Explanations</span></div>
+  <div class="ans-key" id="answerKey"></div>
+  <div id="explanations"></div>
+</section>
+
+<!-- ================= 13 ================= -->
+<section class="block" id="s13">
+  <div class="sec-head"><span class="no">13</span><h2>备考清单</h2><span class="en-sub">Checklist</span></div>
+  <p class="lead">按以下顺序复习，两周内可形成稳定的解题反射。</p>
+  <div class="tbl-wrap small">
+    <table>
+      <thead><tr><th>阶段</th><th>任务</th><th>达标标准</th></tr></thead>
+      <tbody>
+        <tr><td>第 1 天</td><td>背熟关系词表与“三步定位法”</td><td>能在 10 秒内判断从句缺什么成分</td></tr>
+        <tr><td>第 2–3 天</td><td>专练“只用 that / 只用 which”</td><td>六种 that 情形脱口而出</td></tr>
+        <tr><td>第 4–5 天</td><td>专练“介词 + which / whom”</td><td>能说明每个介词的选择依据</td></tr>
+        <tr><td>第 6–7 天</td><td>专练非限制性从句与 as / which</td><td>能区分“因果结果”与“正如”</td></tr>
+        <tr><td>第 8–9 天</td><td>专练抽象地点与 the reason 类</td><td>不再凭“地点/原因”机械选 where / why</td></tr>
+        <tr><td>第 10 天</td><td>重做本页 20 题 + 错题整理</td><td>正确率 ≥ 90%</td></tr>
+        <tr><td>第 11–14 天</td><td>写作仿写：每篇用 2–3 个定语从句</td><td>非限制性从句使用自然、无逗号错误</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip key"><div class="ic">✓</div><div class="bd"><b class="t">最后三句叮嘱</b>
+  ① 先看从句缺什么，再看先行词是什么；② 逗号、介词之后永远不用 that；③ 关系词能省则省，但非限制性从句绝不能省。</div></div>
+</section>
+
+<footer>PETS-3 定语从句考点全解 · 共 13 个模块 · 建议打印或收藏</footer>
+</main>
+</div>
+
+<button class="toTop" id="toTop" aria-label="返回顶部">↑</button>
+
+<script>
+(function(){
+  var quiz = [
+    {q:"The old man ___ lives next door is a famous writer.", o:["which","who","whom","whose"], a:1, e:"先行词 the old man 指人，且在从句中作 lives 的主语，用 who。"},
+    {q:"This is the best novel ___ I have ever read.", o:["which","what","that","as"], a:2, e:"先行词被最高级 the best 修饰，关系代词只能用 that。"},
+    {q:"I still remember the day ___ I first came to this city.", o:["which","that","when","where"], a:2, e:"从句 I first came to this city 成分完整，缺时间状语，用 when（= on which）。"},
+    {q:"The reason ___ he gave for being late sounded reasonable.", o:["why","which","when","where"], a:1, e:"gave 缺宾语，不能用 why；先行词 the reason 指物，用 which / that。"},
+    {q:"He lives in a house ___ windows face south.", o:["which","whose","that","where"], a:1, e:"从句缺定语修饰 windows，用 whose（= the windows of which）。"},
+    {q:"She was late for the meeting, ___ made her boss unhappy.", o:["that","as","which","what"], a:2, e:"逗号后指代整个主句，且在从句中作主语，用 which。"},
+    {q:"___ is known to all, the earth moves around the sun.", o:["Which","That","As","What"], a:2, e:"置于句首指代整个主句，用 as，构成 As is known to all 固定句式。"},
+    {q:"This is the factory ___ my father works.", o:["which","that","where","when"], a:2, e:"works 为不及物动词，从句不缺宾语，缺地点状语，用 where。"},
+    {q:"This is the factory ___ we visited last week.", o:["where","which","when","why"], a:1, e:"visited 缺宾语，用 which / that，不能用 where。"},
+    {q:"The book ___ I paid ten yuan is worth reading.", o:["which","for which","that","in which"], a:1, e:"pay ten yuan for the book，介词 for 前置，用 for which。"},
+    {q:"All ___ we need is a quiet room to study in.", o:["which","what","that","where"], a:2, e:"先行词是 all，关系代词只能用 that。"},
+    {q:"I don't like the way ___ he speaks to his parents.", o:["how","that","what","which"], a:1, e:"the way 后可用 that / in which 或省略，但不能用 how。"},
+    {q:"The girl ___ father is a doctor sits in front of me.", o:["who","whose","whom","which"], a:1, e:"从句缺定语修饰 father，用 whose。"},
+    {q:"He is the only student ___ can solve the problem.", o:["which","who","whom","whose"], a:1, e:"先行词 student 指人，the only 修饰时习惯用 who（也可用 that）。"},
+    {q:"The news ___ he told me yesterday is not true.", o:["that","which","what","as"], a:0, e:"从句 told 缺直接宾语，先行词 the news 指物；此题为定语从句，that / which 均可，选项中只有 that 正确。"},
+    {q:"This is the same watch ___ I lost last week.", o:["which","that","as","what"], a:2, e:"the same … as 表示“同一类型的表”；用 that 则表示“就是那块表”。"},
+    {q:"There are 50 students in our class, ___ come from the countryside.", o:["most of them","most of whom","most of which","most of who"], a:1, e:"介词 of 后指人用 whom；most of them 是独立分句，不能直接跟在逗号后。"},
+    {q:"The reason ___ he was absent was that he had a bad cold.", o:["which","that","why","when"], a:2, e:"从句 he was absent 完整，缺原因状语，用 why（= for which）。"},
+    {q:"The teacher, together with his students, ___ visiting the museum now.", o:["are","is","were","have been"], a:1, e:"主语是 the teacher，together with 不影响主谓一致，用 is。"},
+    {q:"We have reached a point ___ a change is needed.", o:["which","that","where","when"], a:2, e:"point 在此表示抽象地点“地步”，从句成分完整，用 where。"}
+  ];
+  var letters = ["A","B","C","D"];
+  var quizBox = document.getElementById("quiz");
+  var keyBox = document.getElementById("answerKey");
+  var expBox = document.getElementById("explanations");
+  quiz.forEach(function(item, i){
+    var opts = item.o.map(function(t, k){
+      return '<span><b>' + letters[k] + '.</b>' + t + '</span>';
+    }).join('');
+    var d = document.createElement("div");
+    d.className = "q-item";
+    d.innerHTML = '<div class="q"><span class="idx">' + (i+1) + '.</span><span class="en">' + item.q + '</span></div>'
+      + '<div class="opts en">' + opts + '</div>'
+      + '<details><summary>查看答案与解析</summary><div class="ans"><span class="k">答案：' + letters[item.a] + '</span>　' + item.e + '</div></details>';
+    quizBox.appendChild(d);
+
+    var kd = document.createElement("div");
+    kd.innerHTML = '<b>' + (i+1) + '.</b> ' + letters[item.a];
+    keyBox.appendChild(kd);
+
+    var ed = document.createElement("div");
+    ed.className = "q-item";
+    ed.style.padding = "10px 14px";
+    ed.innerHTML = '<div style="font-size:14.5px"><b style="color:var(--blue);font-family:Georgia,serif">' + (i+1) + '.</b> <span class="k" style="color:var(--green);font-weight:700">' + letters[item.a] + '</span>　' + item.e + '</div>';
+    expBox.appendChild(ed);
+  });
+
+  // TOC active state
+  var links = Array.prototype.slice.call(document.querySelectorAll("nav.toc a"));
+  var targets = links.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+  function onScroll(){
+    var pos = window.scrollY + 120;
+    var cur = 0;
+    targets.forEach(function(t, i){ if(t && t.offsetTop <= pos) cur = i; });
+    links.forEach(function(a, i){ a.classList.toggle("active", i === cur); });
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+
+  var top = document.getElementById("toTop");
+  top.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+})();
+</script>
+</body>
+</html>

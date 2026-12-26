@@ -1,0 +1,1131 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PETS 3 宾语从句全考点精讲 · 考纲全覆盖</title>
+<style>
+:root{
+  --navy:#1a2b4c; --navy-2:#243b66; --ink:#1f2329; --sub:#5b6675;
+  --bg:#f4f2ec; --paper:#ffffff; --line:#e4dfd3; --line-2:#cfc7b6;
+  --gold:#b8893a; --gold-soft:#fbf3e3;
+  --red:#c2452d; --red-soft:#fdf0ec;
+  --blue:#2f5d8a; --blue-soft:#eef4fa;
+  --green:#2e7d5b; --green-soft:#ecf6f0;
+  --purple:#6b4a8a; --purple-soft:#f3eef8;
+  --shadow:0 1px 2px rgba(26,43,76,.06), 0 8px 24px -12px rgba(26,43,76,.18);
+  --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",Georgia,"Times New Roman",serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular",Consolas,"Courier New",monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans); color:var(--ink); background:var(--bg);
+  font-size:15.5px; line-height:1.8; -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background-image:linear-gradient(rgba(26,43,76,.025) 1px, transparent 1px),linear-gradient(90deg, rgba(26,43,76,.025) 1px, transparent 1px);
+  background-size:28px 28px;
+}
+a{color:inherit;text-decoration:none}
+::selection{background:#f3d9a4;color:#1a2b4c}
+
+/* ---------- 进度条 ---------- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),#e0b768);z-index:999;transition:width .1s linear}
+
+/* ---------- 布局 ---------- */
+.layout{position:relative;z-index:1;display:grid;grid-template-columns:264px minmax(0,1fr);gap:0;max-width:1440px;margin:0 auto}
+aside.toc{
+  position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:26px 18px 40px 26px;
+  background:linear-gradient(180deg,#16243f 0%,#1a2b4c 55%,#20345a 100%);color:#dbe3f0;
+  scrollbar-width:thin;scrollbar-color:#3a4f78 transparent;
+}
+aside.toc::-webkit-scrollbar{width:6px}
+aside.toc::-webkit-scrollbar-thumb{background:#3a4f78;border-radius:3px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.brand .seal{width:38px;height:38px;border-radius:8px;background:linear-gradient(145deg,#c99a4c,#a3742c);display:grid;place-items:center;color:#fff;font-weight:800;font-family:Georgia,serif;font-size:17px;letter-spacing:.5px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.brand h1{font-size:17px;font-weight:700;letter-spacing:.5px;color:#fff;line-height:1.3}
+.brand h1 small{display:block;font-size:11px;font-weight:500;color:#9fb0cc;letter-spacing:1.5px;margin-top:1px}
+.toc-sub{font-size:12px;color:#8fa2c2;margin:8px 0 18px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.09)}
+.toc-group{margin-bottom:16px}
+.toc-group-title{font-size:11px;letter-spacing:2px;color:#7f93b5;text-transform:uppercase;margin-bottom:6px;padding-left:8px}
+.toc a{display:flex;align-items:baseline;gap:8px;padding:5px 8px;border-radius:6px;font-size:13.2px;color:#c9d4e6;line-height:1.45;transition:background .15s,color .15s}
+.toc a .num{font-family:Georgia,serif;font-size:12px;color:#7f93b5;min-width:20px;font-weight:600}
+.toc a:hover{background:rgba(255,255,255,.07);color:#fff}
+.toc a.active{background:rgba(200,154,76,.18);color:#f3d9a4}
+.toc a.active .num{color:#e0b768}
+.toc-foot{margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.09);font-size:11.5px;color:#7f93b5;line-height:1.7}
+
+main{padding:0 46px 90px;min-width:0}
+
+/* ---------- 封面 ---------- */
+.cover{
+  margin:0 -46px 0;padding:58px 46px 46px;background:
+    radial-gradient(900px 340px at 88% -10%, rgba(200,154,76,.20), transparent 60%),
+    linear-gradient(160deg,#1a2b4c 0%,#21365d 60%,#1b2c4f 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.cover::after{content:"";position:absolute;right:-60px;bottom:-90px;width:340px;height:340px;border:1px solid rgba(255,255,255,.08);border-radius:50%;box-shadow:0 0 0 40px rgba(255,255,255,.03),0 0 0 90px rgba(255,255,255,.02)}
+.cover .eyebrow{font-size:12px;letter-spacing:3px;color:#e0b768;font-weight:600;margin-bottom:14px}
+.cover h1{font-family:var(--serif);font-size:42px;font-weight:800;line-height:1.25;letter-spacing:1px;margin-bottom:12px}
+.cover h1 em{font-style:normal;color:#f0c878}
+.cover .lead{font-size:15.5px;color:#c3d0e6;max-width:720px;line-height:1.85}
+.cover .stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:12px 18px;min-width:118px;backdrop-filter:blur(4px)}
+.stat b{display:block;font-family:Georgia,serif;font-size:26px;color:#f0c878;line-height:1.1}
+.stat span{font-size:12px;color:#a9b9d4;letter-spacing:.5px}
+.cover .hint{margin-top:26px;font-size:13px;color:#8fa2c2;display:flex;align-items:center;gap:8px}
+.cover .hint kbd{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:4px;padding:1px 7px;font-family:var(--mono);font-size:11.5px;color:#e6ecf7}
+
+/* ---------- 章节 ---------- */
+section.chapter{margin-top:46px;scroll-margin-top:18px}
+.chapter-head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.chapter-no{flex:none;width:44px;height:44px;border-radius:10px;background:var(--navy);color:#f0c878;display:grid;place-items:center;font-family:Georgia,serif;font-size:19px;font-weight:700;box-shadow:0 6px 14px -6px rgba(26,43,76,.5)}
+.chapter-head h2{font-family:var(--serif);font-size:27px;font-weight:800;letter-spacing:.5px;color:var(--navy);line-height:1.3}
+.chapter-desc{color:var(--sub);font-size:14px;margin:0 0 18px 58px;line-height:1.75}
+.tag-pill{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.3px;vertical-align:middle}
+.pill-hot{background:var(--red-soft);color:var(--red)}
+.pill-core{background:var(--gold-soft);color:var(--gold)}
+.pill-new{background:var(--blue-soft);color:var(--blue)}
+.pill-adv{background:var(--purple-soft);color:var(--purple)}
+.pill-ok{background:var(--green-soft);color:var(--green)}
+
+/* ---------- 卡片 ---------- */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:16px;box-shadow:var(--shadow);position:relative}
+.card h3{font-size:16.5px;font-weight:700;color:var(--navy);margin-bottom:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card h3 .idx{font-family:Georgia,serif;color:var(--gold);font-size:14px}
+.card h4{font-size:14.5px;font-weight:700;color:var(--navy-2);margin:14px 0 6px;padding-left:10px;border-left:3px solid var(--gold);line-height:1.4}
+.card p{margin-bottom:8px}
+.card p:last-child{margin-bottom:0}
+.muted{color:var(--sub);font-size:13.5px}
+.card ul,.card ol{padding-left:22px;margin:6px 0 8px}
+.card li{margin-bottom:5px}
+.card li::marker{color:var(--gold)}
+code.en{font-family:var(--serif);font-size:15.5px;background:#f7f4ec;border:1px solid #ece6d6;border-radius:4px;padding:1px 6px;color:#2a2f3a;white-space:normal}
+b.hl{color:var(--red);font-weight:700}
+b.hl-b{color:var(--blue);font-weight:700}
+.zh{color:var(--sub);font-size:13.5px}
+
+/* 双栏 */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+
+/* 提示框 */
+.callout{border-radius:10px;padding:13px 16px 13px 46px;margin:12px 0;position:relative;font-size:14px;line-height:1.75;border:1px solid transparent}
+.callout::before{position:absolute;left:14px;top:11px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;font-family:var(--sans)}
+.callout strong{font-weight:700}
+.co-tip{background:var(--green-soft);border-color:#cfe6d9;color:#1f4d38}
+.co-tip::before{content:"诀";background:var(--green)}
+.co-warn{background:var(--red-soft);border-color:#f3d2c8;color:#7a2a1a}
+.co-warn::before{content:"坑";background:var(--red)}
+.co-note{background:var(--blue-soft);border-color:#cfe0f0;color:#1d3c5c}
+.co-note::before{content:"注";background:var(--blue)}
+.co-exam{background:var(--gold-soft);border-color:#ecdcb8;color:#5e4415}
+.co-exam::before{content:"考";background:var(--gold)}
+.callout p{margin:0 0 4px}
+.callout p:last-child{margin:0}
+
+/* 公式 / 结构式 */
+.formula{background:var(--navy);color:#e9eef7;border-radius:10px;padding:14px 18px;font-family:Georgia,"Times New Roman",var(--serif);font-size:16px;letter-spacing:.3px;margin:10px 0;line-height:1.9;overflow-x:auto}
+.formula .k{color:#f0c878;font-weight:700}
+.formula .g{color:#9db4d6}
+.formula small{display:block;font-family:var(--sans);font-size:12px;color:#8fa2c2;letter-spacing:.5px;margin-top:2px}
+.formula.light{background:#f7f5ef;color:var(--ink);border:1px dashed var(--line-2)}
+.formula.light .k{color:var(--red)}
+.formula.light .g{color:var(--sub)}
+
+/* 例句 */
+.ex{border-left:3px solid var(--line-2);padding:2px 0 2px 14px;margin:8px 0}
+.ex .en{font-family:var(--serif);font-size:15.5px;color:#20242c}
+.ex .en b{color:var(--red);font-weight:700}
+.ex .zh{display:block;margin-top:1px}
+.ex.ok{border-left-color:var(--green)}
+.ex.bad{border-left-color:var(--red)}
+.ex.bad .en{color:#8a3a2a}
+.mark{display:inline-block;font-weight:800;margin-right:4px}
+.mark.y{color:var(--green)}
+.mark.n{color:var(--red)}
+
+/* 表格 */
+.tbl-wrap{overflow-x:auto;margin:10px 0;border-radius:10px;border:1px solid var(--line)}
+table.tbl{width:100%;border-collapse:collapse;font-size:13.8px;background:#fff;min-width:560px}
+table.tbl th{background:#f6f3ea;color:var(--navy);font-weight:700;text-align:left;padding:9px 12px;border-bottom:1px solid var(--line-2);white-space:nowrap;font-size:13px;letter-spacing:.3px}
+table.tbl td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.65}
+table.tbl tr:last-child td{border-bottom:none}
+table.tbl tr:nth-child(even) td{background:#fcfbf7}
+table.tbl td .en,table.tbl td code.en{font-family:var(--serif);background:none;border:none;padding:0;font-size:14.5px}
+table.tbl td b{color:var(--red)}
+
+/* 对比块 */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:10px 0}
+.vs>div{padding:12px 16px}
+.vs .a{background:var(--red-soft);border-right:1px solid var(--line)}
+.vs .b{background:var(--green-soft)}
+.vs .lab{font-size:11.5px;font-weight:800;letter-spacing:1px;margin-bottom:5px;display:block}
+.vs .a .lab{color:var(--red)}
+.vs .b .lab{color:var(--green)}
+.vs p{margin:0 0 4px;font-size:14px}
+.vs p:last-child{margin:0}
+.vs .en{font-family:var(--serif);font-size:14.8px}
+
+/* 考点网格卡片（总览） */
+.overview-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:12px;margin-top:6px}
+.ov{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative;overflow:hidden}
+.ov:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--gold)}
+.ov .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.ov .no{font-family:Georgia,serif;font-weight:700;color:var(--gold);font-size:13px}
+.ov h4{margin:0 0 4px;font-size:14.8px;color:var(--navy);font-weight:700}
+.ov p{font-size:12.8px;color:var(--sub);line-height:1.65;margin:0}
+.ov .star{font-size:11px;color:var(--gold);letter-spacing:1px}
+
+/* 目录横幅 */
+.map-banner{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 4px}
+.map-banner .mb{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:8px;padding:10px 14px}
+.map-banner .mb b{display:block;font-size:13px;color:var(--navy);margin-bottom:2px}
+.map-banner .mb span{font-size:12.3px;color:var(--sub);line-height:1.55;display:block}
+
+/* 测验 */
+.quiz-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.quiz-card .q{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:8px;line-height:1.7}
+.quiz-card .q .qn{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#f0c878;font-size:12px;font-family:Georgia,serif;margin-right:8px;vertical-align:2px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{display:flex;gap:8px;align-items:flex-start;background:#faf8f3;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;cursor:pointer;transition:all .15s;font-family:var(--serif)}
+.opt:hover{border-color:var(--gold);background:#fdf8ec}
+.opt .l{font-weight:800;color:var(--navy);font-family:Georgia,serif;flex:none}
+.opt.correct{background:var(--green-soft);border-color:var(--green);color:#1f4d38}
+.opt.wrong{background:var(--red-soft);border-color:var(--red);color:#7a2a1a}
+.opt.disabled{cursor:default}
+.quiz-card .exp{display:none;margin-top:10px;background:#f7f5ef;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:10px 14px;font-size:13.6px;line-height:1.75;color:#3d4654}
+.quiz-card .exp.show{display:block;animation:fade .3s}
+.quiz-card .exp b{color:var(--red)}
+.quiz-card .exp .ans{font-weight:700;color:var(--green)}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* 页脚 */
+footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line-2);color:var(--sub);font-size:12.8px;line-height:1.9}
+footer b{color:var(--navy)}
+.backtop{position:fixed;right:26px;bottom:26px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#f0c878;display:grid;place-items:center;font-size:18px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s;z-index:50}
+.backtop.show{opacity:1;pointer-events:auto}
+
+/* 响应式 */
+@media(max-width:1080px){
+  .layout{grid-template-columns:1fr}
+  aside.toc{position:relative;height:auto;max-height:none;padding:16px 20px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:flex-start}
+  .brand{width:100%}
+  .toc-sub{width:100%;margin:4px 0 8px;padding-bottom:8px}
+  .toc-group{display:flex;flex-wrap:wrap;gap:4px;margin:0}
+  .toc-group-title{display:none}
+  .toc a{padding:4px 8px;font-size:12.5px}
+  .toc-foot{display:none}
+  main{padding:0 20px 70px}
+  .cover{margin:0 -20px;padding:38px 20px 34px}
+  .cover h1{font-size:31px}
+}
+@media(max-width:720px){
+  .grid2,.grid3,.vs,.map-banner,.opts{grid-template-columns:1fr}
+  .vs .a{border-right:none;border-bottom:1px solid var(--line)}
+  .card{padding:16px 16px}
+  .chapter-head h2{font-size:21px}
+  .chapter-desc{margin-left:0}
+  .cover h1{font-size:26px}
+  .stat{min-width:96px;padding:9px 13px}
+  .stat b{font-size:21px}
+}
+@media print{
+  aside.toc,.backtop,#progress{display:none}
+  .layout{display:block}
+  main{padding:0}
+  .card{break-inside:avoid;box-shadow:none}
+  .quiz-card .exp{display:block}
+  body{background:#fff}
+  body::before{display:none}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div class="layout">
+<aside class="toc">
+  <div class="brand">
+    <div class="seal">P3</div>
+    <h1>宾语从句全考点<small>PETS 3 · 公共英语三级</small></h1>
+  </div>
+  <div class="toc-sub">依据 PETS 3 考试大纲编写 · 覆盖语法、考点、真题题型与易错点</div>
+  <div class="toc-group">
+    <div class="toc-group-title">总览</div>
+    <a href="#overview"><span class="num">00</span>考点地图与考情</a>
+    <a href="#basics"><span class="num">01</span>定义、结构、三要素</a>
+    <a href="#connectives"><span class="num">02</span>连接词全表</a>
+    <a href="#order"><span class="num">03</span>陈述语序与转换</a>
+  </div>
+  <div class="toc-group">
+    <div class="toc-group-title">九大考点</div>
+    <a href="#c1"><span class="num">①</span>that 引导</a>
+    <a href="#c2"><span class="num">②</span>whether / if 引导</a>
+    <a href="#c3"><span class="num">③</span>连接代词引导</a>
+    <a href="#c4"><span class="num">④</span>连接副词引导</a>
+    <a href="#c5"><span class="num">⑤</span>时态呼应</a>
+    <a href="#c6"><span class="num">⑥</span>it 作形式宾语</a>
+    <a href="#c7"><span class="num">⑦</span>简化与否定转移</a>
+    <a href="#c8"><span class="num">⑧</span>特殊结构</a>
+    <a href="#c9"><span class="num">⑨</span>易错辨析</a>
+  </div>
+  <div class="toc-group">
+    <div class="toc-group-title">题型与实战</div>
+    <a href="#patterns"><span class="num">A</span>五大题型解题法</a>
+    <a href="#verbank"><span class="num">B</span>高频动词词库</a>
+    <a href="#quiz"><span class="num">C</span>20 道实战测验</a>
+    <a href="#appendix"><span class="num">D</span>口诀速记卡</a>
+  </div>
+  <div class="toc-foot">PETS 3 语法专项 · 宾语从句<br>适用于笔试（语法填空 / 完形 / 阅读 / 改错 / 写作）</div>
+</aside>
+
+<main>
+<header class="cover">
+  <div class="eyebrow">PUBLIC ENGLISH TEST SYSTEM · LEVEL 3</div>
+  <h1>宾语从句 <em>全考点</em> 精讲</h1>
+  <p class="lead">宾语从句是 PETS 3 语法体系的枢纽：上承名词性从句，下接时态、语序、非谓语与写作句型。本手册按「定义 → 连接词 → 语序 → 时态 → 形式宾语 → 简化 → 易错」的逻辑完整拆解 9 大考点，配以词库、真题式例句与 20 道互动测验。</p>
+  <div class="stats">
+    <div class="stat"><b>9</b><span>核心考点</span></div>
+    <div class="stat"><b>3</b><span>连接词类别</span></div>
+    <div class="stat"><b>60+</b><span>高频动词 / 搭配</span></div>
+    <div class="stat"><b>20</b><span>实战测验题</span></div>
+    <div class="stat"><b>100%</b><span>考纲考点覆盖</span></div>
+  </div>
+  <div class="hint"><kbd>←</kbd><kbd>→</kbd> 目录导航　·　点击测验选项即时判分　·　支持打印</div>
+</header>
+
+<!-- ================= 00 总览 ================= -->
+<section class="chapter" id="overview">
+  <div class="chapter-head"><div class="chapter-no">00</div><h2>考点地图与 PETS 3 考情</h2></div>
+  <p class="chapter-desc">先建立全局认知：宾语从句在 PETS 3 中「怎么考、考多深、错在哪」。九个考点按「连接词 → 语序 → 时态 → 形式宾语 → 简化 → 特殊结构 → 辨析」递进排列，建议按顺序学习。</p>
+
+  <div class="map-banner">
+    <div class="mb"><b>语法填空 / 单项选择</b><span>考连接词选择（that / whether / what / how…）、语序、时态呼应、形式宾语 it。</span></div>
+    <div class="mb"><b>完形填空</b><span>在语篇中考查连接词逻辑（that 省略、whether 与 if、what 与 that）与动词搭配。</span></div>
+    <div class="mb"><b>短文改错 / 写作</b><span>考语序错误（疑问语序）、时态不一致、whether/if 混用、that 误加或漏加；写作中考查宾语从句句式升级。</span></div>
+  </div>
+
+  <div class="overview-grid">
+    <a class="ov" href="#c1"><div class="top"><span class="no">考点 01</span><span class="star">★★★</span></div><h4>that 引导的宾语从句</h4><p>that 无词义、不作成分、可省略；及物动词 / 介词 / 形容词后接 that 从句。</p></a>
+    <a class="ov" href="#c2"><div class="top"><span class="no">考点 02</span><span class="star">★★★★</span></div><h4>whether / if 引导</h4><p>「是否」之义；whether 与 if 的六组替换限制，是选择题最高频陷阱。</p></a>
+    <a class="ov" href="#c3"><div class="top"><span class="no">考点 03</span><span class="star">★★★★</span></div><h4>连接代词 what / who / which / whose</h4><p>在从句中充当主语、宾语、表语、定语；what = the thing(s) that。</p></a>
+    <a class="ov" href="#c4"><div class="top"><span class="no">考点 04</span><span class="star">★★★★</span></div><h4>连接副词 when / where / why / how</h4><p>在从句中作状语；how + adj./adv. 结构；与定语从句的关系副词区分。</p></a>
+    <a class="ov" href="#c5"><div class="top"><span class="no">考点 05</span><span class="star">★★★★★</span></div><h4>时态呼应</h4><p>主现从任意、主过从必过、客观真理永一现；could/would 表委婉不表过去。</p></a>
+    <a class="ov" href="#c6"><div class="top"><span class="no">考点 06</span><span class="star">★★★★</span></div><h4>it 作形式宾语</h4><p>find / think / make / consider + it + adj./n. + to do / that 从句。</p></a>
+    <a class="ov" href="#c7"><div class="top"><span class="no">考点 07</span><span class="star">★★★★</span></div><h4>宾语从句的简化与否定转移</h4><p>从句 → 不定式 / 动名词；think/believe/suppose 的否定前移与反意疑问句。</p></a>
+    <a class="ov" href="#c8"><div class="top"><span class="no">考点 08</span><span class="star">★★★</span></div><h4>特殊结构</h4><p>whatever / whoever 引导；介词后接从句；形容词后接从句；doubt 句型。</p></a>
+    <a class="ov" href="#c9"><div class="top"><span class="no">考点 09</span><span class="star">★★★★</span></div><h4>易错辨析</h4><p>that/what、whether/if、宾语从句/定语从句、语序、时态五大高频失分点。</p></a>
+  </div>
+
+  <div class="callout co-exam"><p><strong>PETS 3 命题规律：</strong>宾语从句极少单独出大题，而是「寄生」在语法填空、完形、改错和写作中。命题人最爱的四个切口是：<b>连接词二选一</b>（that/what、whether/if）、<b>疑问语序还原</b>、<b>主过从过</b>、<b>形式宾语 it</b>。</p></div>
+</section>
+
+<!-- ================= 01 基础 ================= -->
+<section class="chapter" id="basics">
+  <div class="chapter-head"><div class="chapter-no">01</div><h2>定义、结构与三大要素</h2></div>
+  <p class="chapter-desc">宾语从句（Object Clause）是在复合句中充当<strong>宾语</strong>的从句。它本质上是「一个完整的句子被降级为名词」，放在及物动词、介词或形容词之后。</p>
+
+  <div class="card">
+    <h3><span class="idx">1.1</span>定义与位置</h3>
+    <p>宾语从句在句中作动词、介词或形容词的宾语，其引导词必须是<b class="hl-b">陈述语序</b>。常见位置有三：</p>
+    <div class="formula">
+      ① 及物动词后：I know <span class="k">that he is right</span>.<br>
+      ② 介词后：We talked about <span class="k">whether we should go</span>.<br>
+      ③ 形容词后：I am sure <span class="k">that he will come</span>.
+    </div>
+    <div class="callout co-tip"><p><strong>一句话抓本质：</strong>宾语从句 = 连接词 + 主语 + 谓语 + 其他（<b>陈述语序</b>）。连接词是「胶水」，陈述语序是「底线」，时态是「纪律」。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">1.2</span>三大要素：连接词 · 语序 · 时态</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:110px">要素</th><th>核心规则</th><th>示例</th></tr>
+      <tr><td><b>连接词</b></td><td>三大家族：that / whether·if / 特殊疑问词（what, who, when, where, why, how…）。连接词有词义、在从句中作成分的必须保留，无词义的 that 可省。</td><td class="en">He asked <b>where</b> I lived.<br>I think (that) she is right.</td></tr>
+      <tr><td><b>语序</b></td><td>一律用陈述语序：<b>连接词 + 主语 + 谓语</b>。疑问词保留在句首，但后面不再倒装。</td><td class="en">Do you know <b>where he lives</b>?<br>✗ where does he live</td></tr>
+      <tr><td><b>时态</b></td><td>主句现在时 → 从句按实际需要；主句过去时 → 从句用相应过去时；客观真理永远一般现在时。</td><td class="en">He said <b>he was</b> busy.<br>The teacher said the earth <b>is</b> round.</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">1.3</span>与其它从句的边界</h3>
+    <div class="grid3">
+      <div>
+        <h4>宾语从句</h4>
+        <div class="ex"><span class="en">I know <b>that he will come</b>.</span><span class="zh">作动词 know 的宾语</span></div>
+      </div>
+      <div>
+        <h4>定语从句</h4>
+        <div class="ex"><span class="en">I know the man <b>who came</b>.</span><span class="zh">修饰先行词 the man</span></div>
+      </div>
+      <div>
+        <h4>状语从句</h4>
+        <div class="ex"><span class="en">I know him <b>because he is honest</b>.</span><span class="zh">表原因，修饰整个句子</span></div>
+      </div>
+    </div>
+    <div class="callout co-note"><p><strong>辨别口诀：</strong>看从句「缺什么、答什么」。从句缺主宾表 → 连接代词；从句缺状语 → 连接副词；从句什么也不缺且句意完整 → that；句意缺「是否」→ whether/if。</p></div>
+  </div>
+</section>
+
+<!-- ================= 02 连接词全表 ================= -->
+<section class="chapter" id="connectives">
+  <div class="chapter-head"><div class="chapter-no">02</div><h2>连接词全表（三大类别）</h2></div>
+  <p class="chapter-desc">连接词是宾语从句的「第一考点」。判断顺序：先看从句缺不缺成分，再看句意缺不缺「是否 / 什么 / 谁 / 何时 / 何地 / 为何 / 怎样」。</p>
+
+  <div class="card">
+    <h3><span class="idx">2.1</span>三类连接词总表</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th>类别</th><th>连接词</th><th>词义</th><th>在从句中充当</th><th>能否省略</th></tr>
+      <tr><td rowspan="1"><b>从属连词</b></td><td class="en">that</td><td>无词义</td><td>不作成分（只起连接作用）</td><td><b>可省</b>（动词后、口语中常省；介词后不可省）</td></tr>
+      <tr><td rowspan="1"><b>从属连词</b></td><td class="en">whether / if</td><td>是否</td><td>不作成分，表不确定</td><td>不可省</td></tr>
+      <tr><td rowspan="3"><b>连接代词</b></td><td class="en">what / who / whom / whose / which</td><td>什么 / 谁 / 谁（宾）/ 谁的 / 哪一个</td><td>主语、宾语、表语、定语</td><td>不可省</td></tr>
+      <tr><td class="en">whatever / whoever / whomever / whichever</td><td>无论什么 / 无论谁…</td><td>主语、宾语、表语</td><td>不可省</td></tr>
+      <tr><td class="en">连接代词 + 名词</td><td>什么… / 哪个…</td><td>复合成分</td><td>不可省</td></tr>
+      <tr><td rowspan="2"><b>连接副词</b></td><td class="en">when / where / why / how</td><td>何时 / 何地 / 为何 / 怎样</td><td>状语</td><td>不可省</td></tr>
+      <tr><td class="en">how + adj./adv.</td><td>多… / 多么…</td><td>状语（修饰形容词/副词）</td><td>不可省</td></tr>
+    </table></div>
+    <div class="callout co-exam"><p><strong>考点密度最高的一句：</strong>连接代词在从句中<b>作成分</b>（主、宾、表、定），连接副词在从句中<b>作状语</b>，that 和 whether/if <b>不作任何成分</b>。判断题干「从句缺不缺成分」是解题第一步。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">2.2</span>「缺什么补什么」三步判断法</h3>
+    <div class="formula light">
+      <span class="k">Step 1</span> 去掉连接词，看从句是否<b>缺主语 / 宾语 / 表语</b>？<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;→ 缺：用连接代词 <span class="k">what / who / whom / which / whose</span><br>
+      <span class="k">Step 2</span> 从句成分完整，看是否缺<b>状语（时间 / 地点 / 原因 / 方式）</b>？<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;→ 缺：用连接副词 <span class="k">when / where / why / how</span><br>
+      <span class="k">Step 3</span> 成分完整、状语也不缺，看句意是否缺<b>「是否」</b>？<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;→ 缺：用 <span class="k">whether / if</span>；不缺：用 <span class="k">that</span>
+    </div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I don't know <b>what</b> he said.</span><span class="zh">said 缺宾语 → what</span></div>
+      <div class="ex"><span class="en">I don't know <b>where</b> he lives.</span><span class="zh">成分完整、缺地点 → where</span></div>
+      <div class="ex"><span class="en">I don't know <b>whether</b> he will come.</span><span class="zh">成分完整、缺「是否」→ whether</span></div>
+      <div class="ex"><span class="en">I know <b>that</b> he is honest.</span><span class="zh">成分完整、不缺「是否」→ that</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">2.3</span>连接词「词义—成分」速查卡</h3>
+    <div class="grid3">
+      <div class="formula light" style="margin:0"><span class="k">what</span> 什么（主/宾/表）<br><span class="k">who</span> 谁（主/宾）<br><span class="k">whom</span> 谁（宾）<br><span class="k">whose</span> 谁的（定）<br><span class="k">which</span> 哪一个（主/宾/定）</div>
+      <div class="formula light" style="margin:0"><span class="k">when</span> 何时（时间状）<br><span class="k">where</span> 何地（地点状）<br><span class="k">why</span> 为何（原因状）<br><span class="k">how</span> 怎样（方式状）<br><span class="k">how + adj./adv.</span> 多…</div>
+      <div class="formula light" style="margin:0"><span class="k">that</span> 无义（不作成分）<br><span class="k">whether / if</span> 是否（不作成分）<br><span class="k">whatever</span> 无论什么<br><span class="k">whoever</span> 无论谁<br><span class="k">whichever</span> 无论哪个</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 语序 ================= -->
+<section class="chapter" id="order">
+  <div class="chapter-head"><div class="chapter-no">03</div><h2>陈述语序与疑问句转换</h2></div>
+  <p class="chapter-desc">宾语从句必须用<strong>陈述语序</strong>：连接词之后是「主语 + 谓语」，而不是「助动词 + 主语 + 动词」。这是改错题与写作题的头号失分点。</p>
+
+  <div class="card">
+    <h3><span class="idx">3.1</span>核心公式</h3>
+    <div class="formula">
+      <span class="k">连接词</span> + <span class="k">主语</span> + <span class="k">谓语</span> + 其他<br>
+      <small>连接词占据句首「疑问词」位置，但后面绝不倒装</small>
+    </div>
+    <div class="vs">
+      <div class="a"><span class="lab">✗ 错误（疑问语序）</span><p class="en">Do you know <b>where does he live</b>?</p><p class="en">I wonder <b>what is his name</b>.</p><p class="en">He asked <b>when did she leave</b>.</p></div>
+      <div class="b"><span class="lab">✓ 正确（陈述语序）</span><p class="en">Do you know <b>where he lives</b>?</p><p class="en">I wonder <b>what his name is</b>.</p><p class="en">He asked <b>when she left</b>.</p></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">3.2</span>四类疑问句 → 宾语从句的转换</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:130px">原句类型</th><th>转换规则</th><th>直接引语</th><th>间接引语 / 宾语从句</th></tr>
+      <tr><td><b>一般疑问句</b></td><td>去掉助动词 do/does/did，加 whether/if，还原主语 + 谓语</td><td class="en">Does he like music?</td><td class="en">I wonder <b>whether he likes</b> music.</td></tr>
+      <tr><td><b>特殊疑问句</b></td><td>保留疑问词，去掉助动词，还原陈述语序</td><td class="en">Where did you go?</td><td class="en">Tell me <b>where you went</b>.</td></tr>
+      <tr><td><b>选择疑问句</b></td><td>用 whether…or…，不用 if</td><td class="en">Is it red or blue?</td><td class="en">I don't know <b>whether it is red or blue</b>.</td></tr>
+      <tr><td><b>反意疑问句</b></td><td>用 whether/if 引导</td><td class="en">He is right, isn't he?</td><td class="en">I wonder <b>whether he is right</b>.</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">3.3</span>转换四步操作法（考场直接套）</h3>
+    <ol>
+      <li><b>定连接词：</b>一般疑问句用 whether/if；特殊疑问句保留疑问词；陈述句用 that。</li>
+      <li><b>去助动词：</b>去掉 do / does / did / is / are / was / were 等提前的助动词，还原时态与三单。</li>
+      <li><b>调语序：</b>按「连接词 + 主语 + 谓语」排列，人称、时态、时间状语同步调整。</li>
+      <li><b>查标点：</b>主句是陈述句用句号，主句是疑问句用问号，但从句内部永远陈述语序。</li>
+    </ol>
+    <div class="callout co-warn"><p><strong>典型陷阱：</strong>「What's wrong with you?」转从句时，what 作主语，语序本就不倒装 → <code class="en">I wonder what is wrong with you.</code>（✓）；切勿写成 <code class="en">what wrong with you is</code>。</p></div>
+  </div>
+</section>
+
+<!-- ================= 考点一 that ================= -->
+<section class="chapter" id="c1">
+  <div class="chapter-head"><div class="chapter-no">①</div><h2>that 引导的宾语从句 <span class="tag-pill pill-core">基础必考</span></h2></div>
+  <p class="chapter-desc">that 在宾语从句中只起连接作用，<strong>无词义、不充当任何成分</strong>。它是宾语从句的「默认连接词」：当从句成分完整、句意不缺「是否」时，一律用 that。</p>
+
+  <div class="card">
+    <h3><span class="idx">1.1</span>用法规则</h3>
+    <ul>
+      <li><b>位置：</b>及物动词后（know, think, say, believe, hope, hear, learn, find, feel, suppose…）。</li>
+      <li><b>可省略：</b>动词后的 that 在口语和非正式文体中常省略；<b>介词后</b>的 that 一般不省略（<code class="en">in that</code>、<code class="en">except that</code> 等固定搭配除外）。</li>
+      <li><b>不可省略的场合：</b>① 从句较短且主句谓语与从句间有插入成分时；② 两个并列 that 从句，第一个 that 可省、第二个 that 保留以示并列；③ 用于强调或避免歧义时。</li>
+    </ul>
+    <div class="formula">I think <span class="k">(that)</span> he is right.　<span class="g">→ 动词后 that 可省</span><br>I think <span class="k">(that)</span> he is right and <span class="k">that</span> she is wrong.　<span class="g">→ 第二个 that 保留</span><br>He was afraid <span class="k">that</span> he would fail.　<span class="g">→ 形容词后，that 可省</span></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">1.2</span>that 的「不可省」强化训练</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th>场景</th><th>例句</th><th>说明</th></tr>
+      <tr><td>介词后</td><td class="en">We are talking about <b>the fact that</b> he lied.</td><td>介词后须有先行词 the fact，再用 that 引导同位语从句；单纯介词后接 that 从句较少见</td></tr>
+      <tr><td>并列宾语从句</td><td class="en">He said (that) he was tired and <b>that</b> he wanted to rest.</td><td>第二个 that 不可省，否则并列关系不清</td></tr>
+      <tr><td>主句与从句被状语隔开</td><td class="en">He told me <b>that</b>, if I had time, I should help her.</td><td>插入语前后结构需清晰</td></tr>
+      <tr><td>避免歧义</td><td class="en">He promised <b>that</b> after the meeting he would call me.</td><td>that 明确从句起点</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">1.3</span>that 与 what 的「第一分辨」</h3>
+    <div class="vs">
+      <div class="a"><span class="lab">that：从句成分完整</span><p class="en">I know <b>that</b> he is a doctor.</p><p class="en">从句 he is a doctor 主谓表齐全 → that</p></div>
+      <div class="b"><span class="lab">what：从句缺主/宾/表</span><p class="en">I know <b>what</b> he is.</p><p class="en">从句 he is ___ 缺表语 → what</p></div>
+    </div>
+    <div class="callout co-exam"><p><strong>考法：</strong>题干给 <code class="en">I know ___ he said.</code> 与 <code class="en">I know ___ he is right.</code> 对比。前句 said 缺宾语 → what；后句成分完整 → that。</p></div>
+  </div>
+</section>
+
+<!-- ================= 考点二 whether/if ================= -->
+<section class="chapter" id="c2">
+  <div class="chapter-head"><div class="chapter-no">②</div><h2>whether / if 引导的宾语从句 <span class="tag-pill pill-hot">高频陷阱</span></h2></div>
+  <p class="chapter-desc">whether 与 if 均表示「是否」，<strong>不作成分</strong>，是宾语从句中唯一表示「不确定」的从属连词。二者在多数动词后可互换，但有<b>六种只能用 whether</b> 的情形，是选择题与改错题的核心考点。</p>
+
+  <div class="card">
+    <h3><span class="idx">2.1</span>基本用法与词义</h3>
+    <div class="formula">主语 + 谓语 + <span class="k">whether / if</span> + 主语 + 谓语 + 其他</div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I don't know <b>whether/if</b> he will come.</span><span class="zh">我不知道他是否会来。</span></div>
+      <div class="ex"><span class="en">She asked me <b>whether/if</b> I liked the film.</span><span class="zh">她问我是否喜欢这部电影。</span></div>
+    </div>
+    <p class="muted">注：whether / if 引导的从句<b>不能省略</b>；从句时态仍遵循「时态呼应」规则。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">2.2</span>只能用 whether、不能用 if 的六种情形 <span class="tag-pill pill-hot">必背</span></h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:56px">序号</th><th style="width:170px">情形</th><th>正确例句</th><th>错误 / 说明</th></tr>
+      <tr><td>①</td><td><b>介词之后</b></td><td class="en">It depends on <b>whether</b> he agrees.</td><td class="en">✗ depends on if he agrees</td></tr>
+      <tr><td>②</td><td><b>与 or not 直接连用</b></td><td class="en">I don't know <b>whether or not</b> she will come.</td><td class="en">✗ whether/if … or not 紧邻</td></tr>
+      <tr><td>③</td><td><b>后接不定式</b></td><td class="en">He hasn't decided <b>whether to go</b>.</td><td class="en">✗ if to go</td></tr>
+      <tr><td>④</td><td><b>位于句首</b></td><td class="en"><b>Whether</b> he will come is unknown.</td><td class="en">✗ If he will come is unknown</td></tr>
+      <tr><td>⑤</td><td><b>后接 or 引出的选择</b></td><td class="en">I wonder <b>whether</b> he is right <b>or</b> wrong.</td><td class="en">✗ if…or…（正式文体）</td></tr>
+      <tr><td>⑥</td><td><b>作同位语 / 表语</b>等名词性成分</td><td class="en">The question is <b>whether</b> we should go.</td><td class="en">✗ if we should go</td></tr>
+    </table></div>
+    <div class="callout co-tip"><p><strong>记忆口诀：</strong>「<b>介、或、不、首、选、表</b>」——介词后、or not 连用、不定式前、句首、选择 or、表语同位语，这六处只认 <b>whether</b>，不认 if。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">2.3</span>whether 与 if 的对比速览</h3>
+    <div class="vs">
+      <div class="a"><span class="lab">if 可用</span><p class="en">I wonder <b>if</b> he is at home.</p><p class="en">Tell me <b>if</b> you like it.</p><p class="muted">仅限动词后的宾语从句</p></div>
+      <div class="b"><span class="lab">whether 通用</span><p class="en">I wonder <b>whether</b> he is at home.</p><p class="en">It depends on <b>whether</b> he agrees.</p><p class="muted">所有名词性从句均可用</p></div>
+    </div>
+    <div class="callout co-warn"><p><strong>易混提醒：</strong>if 还有「如果」之义引导条件状语从句，whether 没有。看到 <code class="en">If he comes, I'll tell you.</code> 中 if = 如果，不是「是否」。</p></div>
+  </div>
+</section>
+
+<!-- ================= 考点三 连接代词 ================= -->
+<section class="chapter" id="c3">
+  <div class="chapter-head"><div class="chapter-no">③</div><h2>连接代词引导的宾语从句 <span class="tag-pill pill-hot">高频考点</span></h2></div>
+  <p class="chapter-desc">连接代词在从句中<strong>充当主语、宾语、表语或定语</strong>，有实际词义，不能省略。核心成员：what、who、whom、whose、which（以及 whatever、whoever、whichever）。</p>
+
+  <div class="card">
+    <h3><span class="idx">3.1</span>what —— 最高频连接代词</h3>
+    <div class="formula"><span class="k">what</span> = the thing(s) that…（所…的东西 / 事情），在从句中作主语、宾语或表语</div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I don't know <b>what</b> he wants.</span><span class="zh">作 wants 的宾语</span></div>
+      <div class="ex"><span class="en"><b>What</b> he said surprised me.</span><span class="zh">作 said 的宾语，整个从句作主语</span></div>
+      <div class="ex"><span class="en">He is not <b>what</b> he used to be.</span><span class="zh">作表语</span></div>
+      <div class="ex"><span class="en">Tell me <b>what</b> happened last night.</span><span class="zh">作主语</span></div>
+    </div>
+    <div class="callout co-note"><p><strong>what 与 that 的黄金判别：</strong>把连接词去掉后，从句<b>缺成分</b>→ what；从句<b>成分完整</b>→ that。例：<code class="en">I know ___ he said.</code>（said 缺宾语 → what）；<code class="en">I know ___ he is right.</code>（完整 → that）。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">3.2</span>who / whom / whose / which</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:90px">连接词</th><th>词义</th><th>从句中成分</th><th>例句</th></tr>
+      <tr><td class="en"><b>who</b></td><td>谁</td><td>主语 / 宾语（口语）</td><td class="en">Do you know <b>who</b> broke the window?</td></tr>
+      <tr><td class="en"><b>whom</b></td><td>谁</td><td>宾语（正式）</td><td class="en">I wonder <b>whom</b> he invited.</td></tr>
+      <tr><td class="en"><b>whose</b></td><td>谁的</td><td>定语（后接名词）</td><td class="en">Tell me <b>whose</b> book this is.</td></tr>
+      <tr><td class="en"><b>which</b></td><td>哪一个</td><td>主语 / 宾语 / 定语</td><td class="en">I can't decide <b>which</b> one I should choose.</td></tr>
+    </table></div>
+    <div class="callout co-tip"><p><strong>whose 与 which 的考点：</strong>whose 后必须紧跟名词（<code class="en">whose car</code>）；which 常与 one / of 连用（<code class="en">which of the two</code>）。若从句中缺「谁的」修饰名词 → whose；若缺「哪一个」→ which。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">3.3</span>whatever / whoever / whichever 引导的宾语从句</h3>
+    <p>这类词 = 「无论什么 / 无论谁 / 无论哪个」，引导宾语从句时既表泛指又起强调作用，相当于 anything that / anyone who。</p>
+    <div class="grid2">
+      <div class="ex"><span class="en">You can choose <b>whatever</b> you like.</span><span class="zh">无论你喜欢什么（= anything that）</span></div>
+      <div class="ex"><span class="en">I'll believe <b>whoever</b> tells the truth.</span><span class="zh">谁说实话我就信谁</span></div>
+      <div class="ex"><span class="en">Take <b>whichever</b> you want.</span><span class="zh">你想要哪个就拿哪个</span></div>
+      <div class="ex"><span class="en">She said <b>whatever</b> he did was right.</span><span class="zh">从句中作主语</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 考点四 连接副词 ================= -->
+<section class="chapter" id="c4">
+  <div class="chapter-head"><div class="chapter-no">④</div><h2>连接副词引导的宾语从句 <span class="tag-pill pill-core">常考</span></h2></div>
+  <p class="chapter-desc">连接副词在从句中<strong>作状语</strong>，表示时间、地点、原因、方式。从句本身成分完整，不缺主宾表，因此不能用连接代词。</p>
+
+  <div class="card">
+    <h3><span class="idx">4.1</span>四大连接副词</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:90px">连接词</th><th>词义</th><th>从句中成分</th><th>例句</th></tr>
+      <tr><td class="en"><b>when</b></td><td>何时</td><td>时间状语</td><td class="en">I don't know <b>when</b> the train leaves.</td></tr>
+      <tr><td class="en"><b>where</b></td><td>何地</td><td>地点状语</td><td class="en">Could you tell me <b>where</b> the station is?</td></tr>
+      <tr><td class="en"><b>why</b></td><td>为何</td><td>原因状语</td><td class="en">Nobody knows <b>why</b> he left.</td></tr>
+      <tr><td class="en"><b>how</b></td><td>怎样</td><td>方式状语</td><td class="en">I wonder <b>how</b> he solved the problem.</td></tr>
+    </table></div>
+    <div class="callout co-exam"><p><strong>考题信号词：</strong>主句谓语为 ask / wonder / know / tell / find out / decide / explain 时，后接从句极可能考连接副词。看到「方式」→ how；「地点」→ where；「原因」→ why；「时间」→ when。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">4.2</span>how + adj./adv. 结构（高频加分点）</h3>
+    <div class="formula"><span class="k">how</span> + 形容词 / 副词 + 主语 + 谓语…　<span class="g">→ 表示「多么… / 多…」</span></div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I don't know <b>how old</b> he is.</span><span class="zh">不知道他多大年纪</span></div>
+      <div class="ex"><span class="en">Tell me <b>how far</b> it is from here.</span><span class="zh">告诉我离这儿多远</span></div>
+      <div class="ex"><span class="en">Can you tell me <b>how often</b> the bus runs?</span><span class="zh">多久一班车</span></div>
+      <div class="ex"><span class="en">I wonder <b>how long</b> he has lived here.</span><span class="zh">他在这儿住多久了</span></div>
+    </div>
+    <div class="callout co-warn"><p><strong>易错：</strong>how 修饰形容词/副词时必须<b>紧跟其后</b>，不可写成 <code class="en">how he is old</code>；而 what 修饰名词：<code class="en">what color</code>、<code class="en">what size</code>。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">4.3</span>连接副词 vs 关系副词（定语从句）</h3>
+    <div class="vs">
+      <div class="a"><span class="lab">宾语从句（连接副词）</span><p class="en">I don't know <b>where</b> he lives.</p><p class="muted">从句本身独立，缺地点状语</p></div>
+      <div class="b"><span class="lab">定语从句（关系副词）</span><p class="en">This is the house <b>where</b> he lives.</p><p class="muted">有先行词 the house，where = in which</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 考点五 时态 ================= -->
+<section class="chapter" id="c5">
+  <div class="chapter-head"><div class="chapter-no">⑤</div><h2>时态呼应 <span class="tag-pill pill-hot">五星必考</span></h2></div>
+  <p class="chapter-desc">宾语从句的时态受主句谓语时态制约，核心是三条铁律：<strong>主现从任意、主过从必过、客观真理永一现</strong>。此外还有「could/would 表委婉不表过去」的例外。</p>
+
+  <div class="card">
+    <h3><span class="idx">5.1</span>三条铁律</h3>
+    <div class="formula">
+      ① 主句<span class="k">现在时</span>（一般现在 / 现在完成 / 一般将来）→ 从句<span class="k">按实际需要</span>用任何时态<br>
+      ② 主句<span class="k">过去时</span>（一般过去 / 过去进行）→ 从句用<span class="k">相应的过去时态</span><br>
+      ③ 从句表<span class="k">客观真理 / 自然规律 / 科学事实</span> → 永远用<span class="k">一般现在时</span>
+    </div>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:150px">主句时态</th><th>从句时态</th><th>例句</th></tr>
+      <tr><td>一般现在时</td><td>按实际（现在 / 过去 / 将来 / 完成）</td><td class="en">He says he <b>is</b> busy. / He says he <b>was</b> busy.</td></tr>
+      <tr><td>一般过去时</td><td>一般过去 / 过去进行 / 过去完成 / 过去将来</td><td class="en">He said he <b>was reading</b> then. / He said he <b>would come</b>.</td></tr>
+      <tr><td>过去进行时</td><td>相应过去时</td><td class="en">She was thinking that she <b>had made</b> a mistake.</td></tr>
+      <tr><td>客观真理</td><td>永远一般现在时（不受主句过去影响）</td><td class="en">The teacher told us the earth <b>moves</b> around the sun.</td></tr>
+    </table></div>
+    <div class="callout co-tip"><p><strong>记忆口诀：</strong>「主现从活，主过从过，真理不变」。做题先圈主句谓语动词的时态，再决定从句。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">5.2</span>时态对应的细分情形</h3>
+    <div class="grid2">
+      <div>
+        <h4>主句过去 → 从句过去将来</h4>
+        <div class="ex"><span class="en">He said he <b>would</b> come the next day.</span><span class="zh">would + 动词原形</span></div>
+        <h4>主句过去 → 从句过去完成</h4>
+        <div class="ex"><span class="en">She said she <b>had finished</b> the work.</span><span class="zh">从句动作先于主句</span></div>
+      </div>
+      <div>
+        <h4>主句过去 → 从句过去进行</h4>
+        <div class="ex"><span class="en">He told me he <b>was watching</b> TV at that time.</span><span class="zh">从句动作正在进行</span></div>
+        <h4>客观真理例外</h4>
+        <div class="ex"><span class="en">Our teacher said light <b>travels</b> faster than sound.</span><span class="zh">真理用现在时</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">5.3</span>三个「不表过去」的例外 <span class="tag-pill pill-hot">易错</span></h3>
+    <ol>
+      <li><b>could / would 表委婉请求：</b><code class="en">Could you tell me where the station <b>is</b>?</code>（不是 was）</li>
+      <li><b>从句表客观事实、格言：</b><code class="en">He said practice <b>makes</b> perfect.</code></li>
+      <li><b>从句表现在仍然存在的状态：</b><code class="en">He said he <b>is</b> a doctor.</code>（现在仍是）也可用 <code class="en">was</code>（强调当时）。</li>
+    </ol>
+    <div class="callout co-exam"><p><strong>PETS 3 考法：</strong>语法填空常给 <code class="en">He asked me where I ___ (live).</code> 若主句 asked 为过去，从句 live 要变 <b>lived</b>；但 <code class="en">He asked me where the library ___ (be).</code> 若指现在位置，口语中可用 <b>is</b>，书面严格遵循呼应用 <b>was</b>。考试以「主过从过」为准。</p></div>
+  </div>
+</section>
+
+<!-- ================= 考点六 形式宾语 ================= -->
+<section class="chapter" id="c6">
+  <div class="chapter-head"><div class="chapter-no">⑥</div><h2>it 作形式宾语 <span class="tag-pill pill-hot">高频</span></h2></div>
+  <p class="chapter-desc">当真正的宾语是<strong>不定式、动名词或 that 从句</strong>，且后面还有形容词/名词作宾补时，常用 <strong>it</strong> 占位作形式宾语，把真正的宾语后置，避免头重脚轻。</p>
+
+  <div class="card">
+    <h3><span class="idx">6.1</span>核心句型</h3>
+    <div class="formula">
+      <span class="k">主语</span> + <span class="k">谓语</span> + <span class="k">it</span> + <span class="k">形容词 / 名词</span> + <span class="k">to do / doing / that 从句</span><br>
+      <small>it 是形式宾语，真正的宾语是后面的不定式、动名词或从句；形容词/名词是宾补</small>
+    </div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I find <b>it</b> difficult <b>to learn</b> English well.</span><span class="zh">find it + adj. + to do</span></div>
+      <div class="ex"><span class="en">He thinks <b>it</b> his duty <b>to help</b> others.</span><span class="zh">think it + n. + to do</span></div>
+      <div class="ex"><span class="en">She made <b>it</b> clear <b>that</b> she would leave.</span><span class="zh">make it + adj. + that 从句</span></div>
+      <div class="ex"><span class="en">I consider <b>it</b> no use <b>crying</b> over spilt milk.</span><span class="zh">consider it + n. + doing</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">6.2</span>常接 it 作形式宾语的动词</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:120px">动词</th><th>常用搭配</th><th>例句</th></tr>
+      <tr><td class="en"><b>find</b></td><td>find it + adj. + to do / that…</td><td class="en">I find it hard to believe his story.</td></tr>
+      <tr><td class="en"><b>think</b></td><td>think it + adj./n. + to do</td><td class="en">I think it necessary to tell him the truth.</td></tr>
+      <tr><td class="en"><b>make</b></td><td>make it + adj. + to do / that…</td><td class="en">He made it possible for us to finish on time.</td></tr>
+      <tr><td class="en"><b>consider</b></td><td>consider it + adj./n. + to do / doing</td><td class="en">We consider it our duty to protect the environment.</td></tr>
+      <tr><td class="en"><b>feel</b></td><td>feel it + adj. + to do</td><td class="en">I feel it my honor to be here.</td></tr>
+      <tr><td class="en"><b>believe</b></td><td>believe it + adj. + to do</td><td class="en">I believe it right to tell the truth.</td></tr>
+      <tr><td class="en"><b>regard</b></td><td>regard it as + n./adj.</td><td class="en">I regard it as a great honor.</td></tr>
+      <tr><td class="en"><b>take</b></td><td>take it for granted that…</td><td class="en">Don't take it for granted that he will help you.</td></tr>
+      <tr><td class="en"><b>owe</b></td><td>owe it to sb. that…</td><td class="en">I owe it to you that I passed the exam.</td></tr>
+    </table></div>
+    <div class="callout co-tip"><p><strong>公式化记忆：</strong>「<b>find / think / make / consider / feel / believe + it + adj./n. + to do / that…</b>」；以及固定搭配「<b>take it for granted that</b>」「<b>owe it to sb. that</b>」「<b>see to it that</b>」。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">6.3</span>it 作形式宾语 vs 形式主语</h3>
+    <div class="vs">
+      <div class="a"><span class="lab">形式宾语 it</span><p class="en">I find <b>it</b> hard <b>to learn</b> English.</p><p class="muted">it 作 find 的宾语，真正宾语是 to learn…</p></div>
+      <div class="b"><span class="lab">形式主语 it</span><p class="en"><b>It</b> is hard <b>to learn</b> English.</p><p class="muted">it 作主语，真正主语是 to learn…</p></div>
+    </div>
+    <div class="callout co-warn"><p><strong>改错高频：</strong>学生常写 <code class="en">I find hard to learn English.</code>（漏 it）或 <code class="en">I find it hard learn English.</code>（漏 to）。正确：<b>I find it hard to learn English.</b></p></div>
+  </div>
+</section>
+
+<!-- ================= 考点七 简化与否定转移 ================= -->
+<section class="chapter" id="c7">
+  <div class="chapter-head"><div class="chapter-no">⑦</div><h2>宾语从句的简化与否定转移 <span class="tag-pill pill-adv">进阶</span></h2></div>
+  <p class="chapter-desc">宾语从句在写作中可以「简化」为不定式或动名词结构，使句子更简洁；同时 think/believe/suppose 等动词引导的从句存在「否定前移」与「反意疑问句」的特殊规则。</p>
+
+  <div class="card">
+    <h3><span class="idx">7.1</span>从句 → 不定式 / 动名词（简化）</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:150px">简化类型</th><th>原从句</th><th>简化后</th></tr>
+      <tr><td><b>主语 + 谓语相同</b>（I think / I hope / I believe…）</td><td class="en">I think that I can finish it.</td><td class="en">I think <b>to</b> finish it.（较少）<br>I hope <b>to</b> finish it.</td></tr>
+      <tr><td><b>疑问词 + 不定式</b></td><td class="en">I don't know what I should do.</td><td class="en">I don't know <b>what to do</b>.</td></tr>
+      <tr><td><b>疑问词 + 不定式</b></td><td class="en">Could you tell me how I can get there?</td><td class="en">Could you tell me <b>how to get</b> there?</td></tr>
+      <tr><td><b>whether + 不定式</b></td><td class="en">He hasn't decided whether he will go.</td><td class="en">He hasn't decided <b>whether to go</b>.</td></tr>
+      <tr><td><b>suggest / insist 等 + doing</b></td><td class="en">He suggested that we should start early.</td><td class="en">He suggested <b>starting</b> early.</td></tr>
+    </table></div>
+    <div class="callout co-note"><p><strong>简化条件：</strong>主句与从句<b>主语一致</b>，且从句谓语含 can / should / will 等情态动词时，常可简化为「疑问词 + to do」。<code class="en">I wonder what I should say.</code> → <code class="en">I wonder what to say.</code></p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">7.2</span>否定转移（否定前移）</h3>
+    <div class="formula">
+      主语 + <span class="k">think / believe / suppose / expect / imagine / guess</span> + <span class="k">not</span> + that 从句<br>
+      <small>形式上否定主句，意义上否定从句</small>
+    </div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I <b>don't think</b> he is right.</span><span class="zh">我认为他不对。（= I think he is not right.）</span></div>
+      <div class="ex"><span class="en">I <b>don't believe</b> she will come.</span><span class="zh">我相信她不会来。</span></div>
+      <div class="ex"><span class="en">He <b>doesn't suppose</b> they have arrived.</span><span class="zh">他猜想他们还没到。</span></div>
+      <div class="ex"><span class="en">I <b>don't imagine</b> he knows the answer.</span><span class="zh">我想他不知道答案。</span></div>
+    </div>
+    <div class="callout co-warn"><p><strong>注意：</strong>hope、wish、be afraid 等动词<b>不能</b>否定转移：<code class="en">I hope he won't come.</code>（✓）；<code class="en">I don't hope he will come.</code>（✗ 不自然）。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">7.3</span>否定转移句的反意疑问句</h3>
+    <p>当主句为 <code class="en">I think / believe / suppose + (that) 从句</code> 且主语为第一人称时，反意疑问句的助动词与主语<b>与从句保持一致</b>，且用<b>肯定</b>形式（因否定已前移）。</p>
+    <div class="grid2">
+      <div class="ex"><span class="en">I don't think he is right, <b>is he</b>?</span><span class="zh">从句 he is right → is he</span></div>
+      <div class="ex"><span class="en">I believe she can swim, <b>can't she</b>?</span><span class="zh">从句 she can swim → can't she</span></div>
+      <div class="ex"><span class="en">I don't suppose you have finished, <b>have you</b>?</span><span class="zh">从句 you have finished → have you</span></div>
+      <div class="ex"><span class="en">He thinks she is wrong, <b>isn't she</b>?</span><span class="zh">主语非第一人称时随主句</span></div>
+    </div>
+    <div class="callout co-exam"><p><strong>PETS 3 考法：</strong>单选与改错常考「<code class="en">I don't think he can do it, ___?</code>」→ 答 <b>can he</b>；若主句是 <code class="en">He doesn't think…</code>（主语第三人称），则随主句用 <b>does he</b>。</p></div>
+  </div>
+</section>
+
+<!-- ================= 考点八 特殊结构 ================= -->
+<section class="chapter" id="c8">
+  <div class="chapter-head"><div class="chapter-no">⑧</div><h2>特殊结构 <span class="tag-pill pill-new">拔高</span></h2></div>
+  <p class="chapter-desc">除常规「动词 + 从句」外，PETS 3 还会涉及形容词后接从句、介词后接从句、doubt 句型、so/such…that 与宾语从句的交叠、以及「疑问词 + ever」等特殊结构。</p>
+
+  <div class="card">
+    <h3><span class="idx">8.1</span>形容词后的宾语从句（be + adj. + that…）</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:150px">形容词</th><th>含义</th><th>例句</th></tr>
+      <tr><td class="en">sure / certain</td><td>确信</td><td class="en">I'm sure <b>that</b> he will succeed.</td></tr>
+      <tr><td class="en">afraid</td><td>担心 / 害怕</td><td class="en">I'm afraid <b>that</b> I can't help you.</td></tr>
+      <tr><td class="en">glad / pleased / sorry</td><td>高兴 / 抱歉</td><td class="en">I'm glad <b>that</b> you came.</td></tr>
+      <tr><td class="en">aware / conscious</td><td>意识到</td><td class="en">He was aware <b>that</b> he had made a mistake.</td></tr>
+      <tr><td class="en">confident / convinced</td><td>有信心 / 确信</td><td class="en">She is confident <b>that</b> she will win.</td></tr>
+    </table></div>
+    <div class="callout co-note"><p>这类形容词后的 that 从句，传统语法归为「形容词的宾语从句」，也有教材视为状语从句。考试中只要知道 <b>that 可省略</b> 且 <b>不用 what</b> 即可。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">8.2</span>介词后的宾语从句</h3>
+    <p>介词后一般接 <b>whether / 连接代词 / 连接副词</b> 引导的从句，<b>不接 that 从句</b>（除非有先行词 the fact / the idea 等）。</p>
+    <div class="grid2">
+      <div class="ex"><span class="en">It depends on <b>whether</b> he will agree.</span><span class="zh">介词 on + whether</span></div>
+      <div class="ex"><span class="en">I'm thinking about <b>what</b> he said.</span><span class="zh">介词 about + what</span></div>
+      <div class="ex"><span class="en">We talked about <b>where</b> to go.</span><span class="zh">介词 + 疑问词 + to do</span></div>
+      <div class="ex"><span class="en">She was praised for <b>what</b> she had done.</span><span class="zh">介词 for + what 从句</span></div>
+    </div>
+    <div class="callout co-warn"><p><strong>例外：</strong><code class="en">in that</code>（因为）、<code class="en">except that</code>（除了）、<code class="en">besides that</code>、<code class="en">but that</code> 等固定短语后可直接跟 that 从句，视为固定搭配。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">8.3</span>doubt 句型</h3>
+    <div class="formula light">
+      肯定句：I <span class="k">doubt</span> <span class="k">whether / if</span> + 从句　<span class="g">（怀疑是否…）</span><br>
+      否定 / 疑问句：I <span class="k">don't doubt</span> <span class="k">that</span> + 从句　<span class="g">（不怀疑… = 相信…）</span>
+    </div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I doubt <b>whether</b> he will come.</span><span class="zh">我怀疑他是否会来。</span></div>
+      <div class="ex"><span class="en">I don't doubt <b>that</b> he will come.</span><span class="zh">我不怀疑他会来。</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">8.4</span>其它特殊结构</h3>
+    <div class="grid2">
+      <div>
+        <h4>so / such…that 与宾语从句区分</h4>
+        <div class="ex"><span class="en">He is <b>so</b> tired <b>that</b> he can't walk.</span><span class="zh">结果状语从句（如此…以至于）</span></div>
+        <div class="ex"><span class="en">He said <b>that</b> he was so tired.</span><span class="zh">that 引导宾语从句</span></div>
+      </div>
+      <div>
+        <h4>疑问词 + ever 引导</h4>
+        <div class="ex"><span class="en">I'll take <b>whatever</b> you give me.</span><span class="zh">无论你给什么</span></div>
+        <div class="ex"><span class="en">She told me <b>whoever</b> came would be welcome.</span><span class="zh">无论谁来都欢迎</span></div>
+      </div>
+      <div>
+        <h4>it 句型：see to it that</h4>
+        <div class="ex"><span class="en">Please see to <b>it that</b> the door is locked.</span><span class="zh">务必确保门锁好</span></div>
+      </div>
+      <div>
+        <h4>宾语从句 + 插入语</h4>
+        <div class="ex"><span class="en">He is, <b>I think</b>, the best student in our class.</span><span class="zh">插入语不影响句子结构</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 考点九 易错辨析 ================= -->
+<section class="chapter" id="c9">
+  <div class="chapter-head"><div class="chapter-no">⑨</div><h2>易错辨析与高频失分点 <span class="tag-pill pill-hot">冲刺必看</span></h2></div>
+  <p class="chapter-desc">把前面八个考点的「坑」集中起来，用对比的方式一次性厘清。这六组辨析覆盖 PETS 3 宾语从句 90% 以上的错题来源。</p>
+
+  <div class="card">
+    <h3><span class="idx">9.1</span>that vs what</h3>
+    <div class="vs">
+      <div class="a"><span class="lab">that（不作成分）</span><p class="en">I know <b>that</b> he is right.</p><p class="en">从句完整：he is right</p></div>
+      <div class="b"><span class="lab">what（作成分）</span><p class="en">I know <b>what</b> he said.</p><p class="en">said 缺宾语，what 作 said 的宾语</p></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">9.2</span>whether vs if</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th>情形</th><th>whether</th><th>if</th></tr>
+      <tr><td>动词后宾语从句</td><td>✓</td><td>✓</td></tr>
+      <tr><td>介词后</td><td>✓</td><td>✗</td></tr>
+      <tr><td>与 or not 连用</td><td>✓</td><td>✗（whether/if…or not 紧邻时只用 whether）</td></tr>
+      <tr><td>后接不定式</td><td>✓ whether to do</td><td>✗</td></tr>
+      <tr><td>句首主语从句</td><td>✓</td><td>✗</td></tr>
+      <tr><td>表语 / 同位语从句</td><td>✓</td><td>✗</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">9.3</span>宾语从句 vs 定语从句</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:130px">维度</th><th>宾语从句</th><th>定语从句</th></tr>
+      <tr><td>功能</td><td>作动词 / 介词 / 形容词的宾语</td><td>修饰先行词（名词 / 代词）</td></tr>
+      <tr><td>引导词</td><td>that, whether, if, what, who, when, where, why, how…</td><td>关系代词 who, whom, whose, which, that；关系副词 when, where, why</td></tr>
+      <tr><td>是否缺先行词</td><td>不需要先行词</td><td>必须有先行词</td></tr>
+      <tr><td>例句</td><td class="en">I don't know <b>where</b> he lives.</td><td class="en">This is the house <b>where</b> he lives.</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">9.4</span>五大高频错误清单</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:56px">序号</th><th>错误类型</th><th>错误例句</th><th>正确例句</th></tr>
+      <tr><td>①</td><td>疑问语序</td><td class="en">✗ Do you know where does he live?</td><td class="en">✓ Do you know where he lives?</td></tr>
+      <tr><td>②</td><td>时态不呼应</td><td class="en">✗ He said he will come.</td><td class="en">✓ He said he would come.</td></tr>
+      <tr><td>③</td><td>that / what 混用</td><td class="en">✗ I know that he said is true.</td><td class="en">✓ I know what he said is true.</td></tr>
+      <tr><td>④</td><td>whether / if 误用</td><td class="en">✗ It depends on if he agrees.</td><td class="en">✓ It depends on whether he agrees.</td></tr>
+      <tr><td>⑤</td><td>漏形式宾语 it</td><td class="en">✗ I find hard to learn English.</td><td class="en">✓ I find it hard to learn English.</td></tr>
+    </table></div>
+    <div class="callout co-tip"><p><strong>考场检查清单：</strong>写完宾语从句，按「<b>连接词 → 语序 → 时态 → 形式宾语 → 标点</b>」五项逐一核对，可拦截绝大多数失分。</p></div>
+  </div>
+</section>
+
+<!-- ================= A 题型解题法 ================= -->
+<section class="chapter" id="patterns">
+  <div class="chapter-head"><div class="chapter-no">A</div><h2>PETS 3 五大题型解题法</h2></div>
+  <p class="chapter-desc">把考点落到题型：每种题型给出「识别信号 → 解题步骤 → 易错提醒」，考场上按流程走，避免凭语感。</p>
+
+  <div class="card">
+    <h3><span class="idx">A1</span>语法填空 / 单项选择：连接词四步定位</h3>
+    <ol>
+      <li><b>划从句：</b>找到谓语动词后的从句边界，确认它是宾语从句。</li>
+      <li><b>看去掉连接词后缺什么：</b>缺主/宾/表 → 连接代词；缺状语 → 连接副词；不缺成分 → whether/if 或 that。</li>
+      <li><b>看句意：</b>「是否」→ whether/if；「什么」→ what；「谁」→ who；「何地」→ where；「怎样」→ how。</li>
+      <li><b>看限制条件：</b>介词后 / or not / 不定式 / 句首 → 只能用 whether。</li>
+    </ol>
+    <div class="callout co-exam"><p><strong>示例：</strong><code class="en">Could you tell me ___ the library is?</code> 从句 the library is 缺表语（地点）→ 看似缺成分，实为「图书馆在哪里」表地点 → <b>where</b>。</p></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">A2</span>完形填空：连接词逻辑三看</h3>
+    <ul>
+      <li><b>看动词搭配：</b>know / wonder / ask / decide 后接疑问词；say / think / believe 后接 that。</li>
+      <li><b>看语义逻辑：</b>前后文若表不确定、选择、疑问 → whether；若表陈述事实 → that。</li>
+      <li><b>看成分缺失：</b>从句缺宾语且前文有动作对象 → what；不缺 → that。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">A3</span>短文改错：五查法</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:100px">检查项</th><th>常见错误</th><th>改正方向</th></tr>
+      <tr><td><b>语序</b></td><td>疑问语序（does he / is his name）</td><td>还原为陈述语序</td></tr>
+      <tr><td><b>连接词</b></td><td>that / what 混用；if 用于介词后</td><td>按成分与位置替换</td></tr>
+      <tr><td><b>时态</b></td><td>主过从现；客观真理误改</td><td>主过从过，真理不变</td></tr>
+      <tr><td><b>形式宾语</b></td><td>find / think 后漏 it</td><td>补 it，真正宾语后置</td></tr>
+      <tr><td><b>多余/漏词</b></td><td>从句中多出助动词 do/does/did；漏 that（并列时）</td><td>删助动词；补 that</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">A4</span>写作升级：用宾语从句替换简单句</h3>
+    <div class="vs">
+      <div class="a"><span class="lab">普通句</span><p class="en">The problem is very serious. We must solve it at once.</p></div>
+      <div class="b"><span class="lab">升级为宾语从句</span><p class="en">I believe <b>that</b> the problem is so serious <b>that</b> we must solve it at once.</p></div>
+    </div>
+    <div class="grid2">
+      <div class="ex"><span class="en">I think <b>it</b> necessary <b>that</b> everyone should take action.</span><span class="zh">形式宾语 + that 从句</span></div>
+      <div class="ex"><span class="en">We should be aware <b>of what</b> is happening around us.</span><span class="zh">介词 + what 从句</span></div>
+      <div class="ex"><span class="en">No one knows <b>whether</b> the plan will work.</span><span class="zh">whether 表不确定</span></div>
+      <div class="ex"><span class="en">What matters most is <b>that</b> we never give up.</span><span class="zh">what 从句作主语 + that 表语从句</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= B 高频动词词库 ================= -->
+<section class="chapter" id="verbank">
+  <div class="chapter-head"><div class="chapter-no">B</div><h2>高频动词与搭配词库</h2></div>
+  <p class="chapter-desc">宾语从句的「入口」是主句谓语动词。熟记以下动词的搭配倾向，完形与写作可直接调用。</p>
+
+  <div class="card">
+    <h3><span class="idx">B1</span>只接 that 从句（that 可省）</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:120px">动词</th><th>含义</th><th>例句</th></tr>
+      <tr><td class="en">say / tell</td><td>说 / 告诉</td><td class="en">He said (that) he was busy.</td></tr>
+      <tr><td class="en">think / believe</td><td>认为 / 相信</td><td class="en">I believe (that) she is honest.</td></tr>
+      <tr><td class="en">hope / wish</td><td>希望 / 但愿</td><td class="en">I hope (that) you will succeed.</td></tr>
+      <tr><td class="en">know / learn</td><td>知道 / 得知</td><td class="en">We learned (that) he had left.</td></tr>
+      <tr><td class="en">hear / see</td><td>听说 / 看到</td><td class="en">I heard (that) she got married.</td></tr>
+      <tr><td class="en">suppose / expect</td><td>猜想 / 期望</td><td class="en">I suppose (that) he is right.</td></tr>
+      <tr><td class="en">promise / agree</td><td>承诺 / 同意</td><td class="en">He promised (that) he would help.</td></tr>
+      <tr><td class="en">realize / notice</td><td>意识到 / 注意到</td><td class="en">I realized (that) I was wrong.</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">B2</span>常接「疑问词 / whether」从句</h3>
+    <div class="tbl-wrap"><table class="tbl">
+      <tr><th style="width:130px">动词</th><th>含义</th><th>例句</th></tr>
+      <tr><td class="en">ask / wonder</td><td>问 / 想知道</td><td class="en">I wonder whether he will come.</td></tr>
+      <tr><td class="en">know / decide</td><td>知道 / 决定</td><td class="en">I can't decide which one to choose.</td></tr>
+      <tr><td class="en">tell / show</td><td>告诉 / 展示</td><td class="en">Tell me how you did it.</td></tr>
+      <tr><td class="en">find out / discover</td><td>查明 / 发现</td><td class="en">We must find out who broke the vase.</td></tr>
+      <tr><td class="en">explain / describe</td><td>解释 / 描述</td><td class="en">He explained why he was late.</td></tr>
+      <tr><td class="en">discuss / consider</td><td>讨论 / 考虑</td><td class="en">They discussed whether to accept the offer.</td></tr>
+      <tr><td class="en">see / understand</td><td>明白 / 理解</td><td class="en">I don't understand what he means.</td></tr>
+      <tr><td class="en">remember / forget</td><td>记得 / 忘记</td><td class="en">I forget where I put my keys.</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3><span class="idx">B3</span>形式宾语高频动词 & 固定搭配</h3>
+    <div class="grid2">
+      <div class="formula light" style="margin:0"><span class="k">find / think / make / consider</span> + it + adj./n. + to do / that…<br><span class="k">feel / believe</span> + it + adj. + to do<br><span class="k">regard</span> + it as + n.</div>
+      <div class="formula light" style="margin:0"><span class="k">take it for granted that</span>… 想当然认为<br><span class="k">owe it to sb. that</span>… 归功于<br><span class="k">see to it that</span>… 确保<br><span class="k">make it clear that</span>… 明确表示</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C 测验 ================= -->
+<section class="chapter" id="quiz">
+  <div class="chapter-head"><div class="chapter-no">C</div><h2>20 道实战测验</h2></div>
+  <p class="chapter-desc">点击选项即时判分，答错自动显示解析。覆盖连接词、语序、时态、形式宾语、否定转移、whether/if 限制全部考点。</p>
+  <div id="quiz-list"></div>
+  <div class="callout co-tip" id="quiz-result" style="display:none"></div>
+</section>
+
+<!-- ================= D 口诀 ================= -->
+<section class="chapter" id="appendix">
+  <div class="chapter-head"><div class="chapter-no">D</div><h2>口诀速记卡</h2></div>
+  <p class="chapter-desc">考前最后十分钟，背这六条。</p>
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <h3><span class="idx">01</span>连接词口诀</h3>
+      <div class="formula light" style="margin:0">缺主宾表用代词，<br>缺状语用副词，<br>不缺成分 whether 或 that。</div>
+    </div>
+    <div class="card" style="margin:0">
+      <h3><span class="idx">02</span>whether 口诀</h3>
+      <div class="formula light" style="margin:0">「介、或、不、首、选、表」，<br>六处只用 whether 不用 if。</div>
+    </div>
+    <div class="card" style="margin:0">
+      <h3><span class="idx">03</span>语序口诀</h3>
+      <div class="formula light" style="margin:0">连接词在句首站，<br>后面主谓不倒装。</div>
+    </div>
+    <div class="card" style="margin:0">
+      <h3><span class="idx">04</span>时态口诀</h3>
+      <div class="formula light" style="margin:0">主现从活，主过从过，<br>客观真理永一现。</div>
+    </div>
+    <div class="card" style="margin:0">
+      <h3><span class="idx">05</span>形式宾语口诀</h3>
+      <div class="formula light" style="margin:0">find / think / make / consider，<br>it 占位、真宾后置。</div>
+    </div>
+    <div class="card" style="margin:0">
+      <h3><span class="idx">06</span>否定转移口诀</h3>
+      <div class="formula light" style="margin:0">think / believe / suppose，<br>否定前移，反意随从句。</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><b>PETS 3 宾语从句全考点精讲</b> · 覆盖定义与结构、三大连接词类别、陈述语序、时态呼应、形式宾语、简化与否定转移、特殊结构、易错辨析，以及五大题型解题法、高频动词词库与 20 道实战测验。</p>
+  <p>使用建议：先通读「考点地图」建立框架 → 逐节学习 9 大考点 → 做 20 题测验定位薄弱点 → 考前背「口诀速记卡」。<b>本页支持打印（Ctrl/Cmd + P），打印时自动展开全部测验解析。</b></p>
+</footer>
+</main>
+</div>
+<div class="backtop" id="backtop">↑</div>
+
+<script>
+/* ============ 测验数据 ============ */
+const QUIZ = [
+  {q:'I don\'t know ___ he will come to the party tonight.', opts:['that','whether','what','which'], ans:1,
+   exp:'句意缺「是否」，且从句成分完整 → whether。that 不表「是否」；what/which 需在从句中作成分。'},
+  {q:'Could you tell me ___ ?', opts:['where is the post office','where does the post office','where the post office is','the post office where is'], ans:2,
+   exp:'宾语从句必须用陈述语序：连接词 where + 主语 the post office + 谓语 is。A、C 为疑问语序，D 语序混乱。'},
+  {q:'He said that he ___ to Beijing the next week.', opts:['would go','goes','will go','has gone'], ans:0,
+   exp:'主句 said 为过去时，从句表示「过去将来」→ would go（主过从过）。'},
+  {q:'The teacher told us that the earth ___ around the sun.', opts:['moved','will move','is moving','moves'], ans:3,
+   exp:'从句表客观真理，不受主句过去时影响，永远用一般现在时 → moves。'},
+  {q:'I find ___ hard to learn English well.', opts:['that','it','this','what'], ans:1,
+   exp:'find + it + adj. + to do 结构，it 作形式宾语，真正宾语是 to learn English well。'},
+  {q:'It depends on ___ he will agree to the plan.', opts:['if','that','what','whether'], ans:3,
+   exp:'介词 on 之后只能用 whether，不能用 if；that 不表「是否」；what 需作成分。'},
+  {q:'I don\'t think he is right, ___ ?', opts:['do I','isn\'t he','is he','don\'t I'], ans:2,
+   exp:'I don\'t think + 从句，否定已前移，反意疑问句随从句且用肯定形式 → is he。'},
+  {q:'___ he said at the meeting surprised all of us.', opts:['What','That','Whether','Which'], ans:0,
+   exp:'从句 said 缺宾语，且整个从句作主语 → What（= the thing that）。That 不作成分。'},
+  {q:'She hasn\'t decided ___ to accept the offer.', opts:['if','that','what','whether'], ans:3,
+   exp:'后接不定式 to accept 时只能用 whether，不能用 if → whether to accept。'},
+  {q:'I wonder ___ the film is worth seeing.', opts:['that','what','whether','which'], ans:2,
+   exp:'wonder 后表不确定「是否」→ whether/if；此处用 whether 最稳妥。'},
+  {q:'He asked me ___ I had finished my homework.', opts:['that','what','if','which'], ans:2,
+   exp:'一般疑问句转宾语从句用 if/whether 表「是否」；主句 asked 过去，从句用过去完成 had finished。'},
+  {q:'We consider ___ our duty to protect the environment.', opts:['that','it','this','what'], ans:1,
+   exp:'consider + it + n. + to do 结构，it 作形式宾语，our duty 为宾补，to protect… 为真正宾语。'},
+  {q:'I doubt ___ he will keep his promise.', opts:['whether','that','what','which'], ans:0,
+   exp:'肯定句 doubt 后接 whether/if（怀疑是否）；否定句 don\'t doubt 后才接 that。'},
+  {q:'I don\'t doubt ___ he will keep his promise.', opts:['whether','if','that','what'], ans:2,
+   exp:'否定句 don\'t doubt 表「不怀疑 = 相信」，后接 that 从句。'},
+  {q:'He was afraid ___ he would fail the exam.', opts:['what','whether','which','that'], ans:3,
+   exp:'形容词 afraid 后接 that 从句（that 可省），从句成分完整 → that。'},
+  {q:'___ breaks the law will be punished.', opts:['Who','Whomever','Whoever','Whichever'], ans:2,
+   exp:'whoever = anyone who，在从句中作主语，引导主语从句；who 表特指「谁」，与「无论谁」语义不符。'},
+  {q:'Do you know ___ ?', opts:['what is his name','what his name is','what does his name','his name is what'], ans:1,
+   exp:'陈述语序：what + 主语 his name + 谓语 is → what his name is。'},
+  {q:'The question is ___ we should go or stay.', opts:['if','that','what','whether'], ans:3,
+   exp:'表语从句且与 or 连用表选择，只能用 whether，不能用 if。'},
+  {q:'I think ___ necessary that we should take action at once.', opts:['that','this','it','what'], ans:2,
+   exp:'think + it + adj. + that 从句，it 作形式宾语，necessary 为宾补，that 从句为真正宾语。'},
+  {q:'He made ___ clear that he would not change his mind.', opts:['it','that','this','what'], ans:0,
+   exp:'make it clear that… 固定结构，it 作形式宾语，that 从句为真正宾语。'}
+];
+
+/* ============ 渲染测验 ============ */
+(function(){
+  const list = document.getElementById('quiz-list');
+  const letters = ['A','B','C','D'];
+  let answered = 0, correct = 0;
+  QUIZ.forEach((item, i) => {
+    const card = document.createElement('div');
+    card.className = 'quiz-card';
+    let html = '<div class="q"><span class="qn">' + (i+1) + '</span>' + item.q + '</div><div class="opts">';
+    item.opts.forEach((o, j) => {
+      html += '<div class="opt" data-i="' + i + '" data-j="' + j + '"><span class="l">' + letters[j] + '.</span><span>' + o + '</span></div>';
+    });
+    html += '</div><div class="exp"><span class="ans">答案：' + letters[item.ans] + '</span>　' + item.exp + '</div>';
+    card.innerHTML = html;
+    list.appendChild(card);
+  });
+  list.addEventListener('click', function(e){
+    const opt = e.target.closest('.opt');
+    if(!opt) return;
+    const card = opt.closest('.quiz-card');
+    if(card.dataset.done) return;
+    card.dataset.done = '1';
+    const i = +opt.dataset.i, j = +opt.dataset.j;
+    const item = QUIZ[i];
+    const opts = card.querySelectorAll('.opt');
+    opts.forEach(o => {
+      o.classList.add('disabled');
+      if(+o.dataset.j === item.ans) o.classList.add('correct');
+    });
+    if(j !== item.ans) opt.classList.add('wrong');
+    card.querySelector('.exp').classList.add('show');
+    answered++;
+    if(j === item.ans) correct++;
+    if(answered === QUIZ.length){
+      const box = document.getElementById('quiz-result');
+      box.style.display = 'block';
+      let level = correct >= 18 ? '优秀，考点掌握扎实' : correct >= 14 ? '良好，个别细节需巩固' : correct >= 10 ? '及格，建议回看错题对应考点' : '需系统复习，按错题定位考点重学';
+      box.innerHTML = '<p><strong>测验完成：</strong>答对 <b>' + correct + ' / ' + QUIZ.length + '</b> 题，正确率 ' + Math.round(correct/QUIZ.length*100) + '% · ' + level + '。</p>';
+      box.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+  });
+})();
+
+/* ============ 滚动进度 & 目录高亮 ============ */
+(function(){
+  const bar = document.getElementById('progress');
+  const links = Array.from(document.querySelectorAll('aside.toc a'));
+  const targets = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const backtop = document.getElementById('backtop');
+  function onScroll(){
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max * 100) : 0) + '%';
+    backtop.classList.toggle('show', h.scrollTop > 600);
+    let idx = 0;
+    for(let k = 0; k < targets.length; k++){
+      if(targets[k].getBoundingClientRect().top <= 120) idx = k;
+    }
+    links.forEach((a, k) => a.classList.toggle('active', k === idx));
+  }
+  document.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  backtop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+})();
+</script>
+</body>
+</html>
